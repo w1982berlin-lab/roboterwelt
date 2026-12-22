@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RoboterWelt – die 3D-Welt der Roboter</title>
+  <meta name="description" content="Alle Informationen über Roboter: Rangliste der besten Roboter, Weltkarte der Roboter-Geburten und technische Daten.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Die 3D-Welt: ein drehbarer Globus hinter allen Seiten -->
+  <div id="globe" aria-label="Drehbarer 3D-Globus"></div>
+  <div id="vignette"></div>
+  <div id="scanlines"></div>
+
+  <header class="topbar">
+    <a class="logo" href="#/"><span class="logo-core"></span>ROBOTER<span class="dot">·</span>WELT</a>
+    <nav class="nav">
+      <a href="#/" data-route="top"><b>01</b>Top-Roboter</a>
+      <a href="#/karte" data-route="karte"><b>02</b>Geburtskarte</a>
+      <a href="#/technik" data-route="technik"><b>03</b>Technik</a>
+    </nav>
+    <span class="stand" id="stand"></span>
+  </header>
+
+  <main id="view"></main>
+
+  <div class="zoom-ctl interactive" aria-label="Globus-Steuerung">
+    <button id="zoomIn" title="Hineinzoomen">+</button>
+    <button id="zoomOut" title="Herauszoomen">−</button>
+    <button id="spinToggle" title="Drehung an/aus">⟳</button>
+  </div>
+
+  <div id="modal" hidden></div>
+  <div id="tooltip" role="tooltip"></div>
+
+  <!-- 3D-Globus-Bibliothek (three.js) -->
+  <script src="https://cdn.jsdelivr.net/npm/globe.gl@2.46.2/dist/globe.gl.min.js"></script>
+  <!-- Daten -->
+  <script src="data/robots.js"></script>
+  <script src="data/population.js"></script>
+  <script src="data/news.js"></script>
+  <!-- App -->
+  <script src="js/util.js"></script>
+  <script src="js/world.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/page-top.js"></script>
+  <script src="js/page-karte.js"></script>
+  <script src="js/page-technik.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+/* Hilfsfunktionen, Bewertung, Tooltip, 3D-Neigung, Detail-Fenster */
+(function () {
+  const U = {};
+
+  U.ROBOTS = Array.isArray(window.ROBOTS) ? window.ROBOTS : [];
+  U.EVENTS = (Array.isArray(window.ROBOT_EVENTS) ? window.ROBOT_EVENTS : [])
+    .filter(e => e && e.datum).sort((a, b) => a.datum.localeCompare(b.datum));
+  U.DENSITY = Array.isArray(window.ROBOT_DENSITY) ? window.ROBOT_DENSITY : [];
+  U.NEWS = Array.isArray(window.ROBOT_NEWS) ? window.ROBOT_NEWS : [];
+
+  // Text sicher in HTML einsetzen (auch News aus fremden Feeds)
+  U.esc = s => String(s == null ? "" : s)
+    .replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+  U.safeUrl = u => (typeof u === "string" && /^https?:\/\//i.test(u)) ? u : null;
+  U.link = (u, label) => {
+    const s = U.safeUrl(u);
+    return s ? `<a href="${U.esc(s)}" target="_blank" rel="noopener noreferrer">${U.esc(label || "Quelle ↗")}</a>` : "";
+  };
+
+  const nf1 = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 1 });
+  const nf0 = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 0 });
+  U.num = (v, d) => v == null || v === "" ? null : (d === 0 ? nf0 : nf1).format(v);
+  U.money = v => v == null ? null : new Intl.NumberFormat("de-DE", { style: "currency", currency: "USD", maximumFractionDigits: 0 }).format(v);
+  const MONTHS = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"];
+  U.MONTHS = MONTHS;
+  U.date = iso => {
+    if (!iso) return "";
+    const [y, m, d] = iso.split("-");
+    if (!m) return y;
+    return (d && d !== "01" ? Number(d) + ". " : "") + MONTHS[Number(m) - 1] + " " + y;
+  };
+
+  /* ---------- Bewertung: der beste Roboter steht automatisch oben ---------- */
+  U.WEIGHTS = { technik: 0.30, ki: 0.30, reife: 0.20, verfuegbarkeit: 0.20 };
+  U.score = r => {
+    const b = r.bewertung || {};
+    let s = 0;
+    for (const k in U.WEIGHTS) s += (Number(b[k]) || 0) * U.WEIGHTS[k];
+    return Math.round(s * 10);
+  };
+  U.ranked = () => U.ROBOTS
+    .filter(r => r.status !== "Eingestellt")
+    .map(r => ({ r, s: U.score(r) }))
+    .sort((a, b) => b.s - a.s || a.r.name.localeCompare(b.r.name))
+    .map((x, i) => Object.assign(x, { rank: i + 1 }));
+  U.byId = id => U.ROBOTS.find(r => r.id === id);
+
+  /* ---------- Technische Daten ---------- */
+  U.SPECS = [
+    { k: "hoehe_cm", l: "Höhe", u: "cm" },
+    { k: "gewicht_kg", l: "Gewicht", u: "kg" },
+    { k: "dof", l: "Freiheitsgrade", u: "DoF" },
+    { k: "hand_dof", l: "Hand-Freiheitsgrade", u: "DoF" },
+    { k: "nutzlast_kg", l: "Nutzlast", u: "kg" },
+    { k: "laufzeit_h", l: "Akkulaufzeit", u: "h" },
+    { k: "geschwindigkeit_kmh", l: "Geschwindigkeit", u: "km/h" }
+  ];
+  U.TEXT_SPECS = [
+    { k: "ki", l: "KI / Steuerung" }, { k: "sensoren", l: "Sensoren" }, { k: "antrieb", l: "Antrieb" }
+  ];
+  U.spec = (r, k) => (r.specs && r.specs[k] != null && r.specs[k] !== "") ? r.specs[k] : null;
+  // Offenheit: wie viele technische Daten hat der Hersteller veröffentlicht?
+  U.openness = r => {
+    const keys = U.SPECS.map(s => s.k).concat(U.TEXT_SPECS.map(s => s.k));
+    const known = keys.filter(k => U.spec(r, k) != null).length + (r.preis_usd != null ? 1 : 0);
+    return Math.round(known / (keys.length + 1) * 100);
+  };
+  U.LOCK = '<span class="lock" title="Vom Hersteller nicht veröffentlicht">🔒 nicht öffentlich</span>';
+  U.LOCK_SHORT = '<span class="lock" title="Vom Hersteller nicht veröffentlicht">🔒</span>';
+  U.fmtSpec = (r, s) => { const v = U.spec(r, s.k); return v == null ? U.LOCK : U.esc(U.num(v)) + " " + s.u; };
+
+  U.TYPE_ICON = { Humanoid: "🤖", Vierbeiner: "🐕", Industrie: "🦾", Service: "🛎️", Medizin: "⚕️" };
+  // Ereignis-Arten auf der Karte: max. 3 Farben (validierte Slots 1–3)
+  U.EVENT_GROUP = t => t === "Geburt" ? "geburt" : (t === "Update" ? "update" : "einsatz");
+  U.GROUPS = {
+    geburt:  { label: "Geburt – neuer Roboter vorgestellt", color: "#338ced" },
+    einsatz: { label: "Serienstart / erster Einsatz", color: "#e76624" },
+    update:  { label: "Update / neue Version", color: "#00a888" }
+  };
+
+  /* ---------- Tooltip ---------- */
+  const tt = () => document.getElementById("tooltip");
+  U.showTip = (html, ev) => {
+    const t = tt(); t.innerHTML = html; t.classList.add("show"); U.moveTip(ev);
+  };
+  U.moveTip = ev => {
+    const t = tt(); if (!ev) return;
+    const x = Math.min(ev.clientX + 14, innerWidth - t.offsetWidth - 10);
+    const y = Math.min(ev.clientY + 14, innerHeight - t.offsetHeight - 10);
+    t.style.left = x + "px"; t.style.top = y + "px";
+  };
+  U.hideTip = () => tt().classList.remove("show");
+
+  /* ---------- 3D-Neigung für Karten ---------- */
+  U.tilt = (root, max = 10) => {
+    root.querySelectorAll(".card, .tilt").forEach(card => {
+      if (card._tilt) return; card._tilt = true;
+      card.addEventListener("pointermove", e => {
+        const b = card.getBoundingClientRect();
+        const px = (e.clientX - b.left) / b.width, py = (e.clientY - b.top) / b.height;
+        card.style.transform = `perspective(900px) rotateY(${(px - .5) * max}deg) rotateX(${(.5 - py) * max}deg) translateZ(6px)`;
+        card.style.setProperty("--mx", px * 100 + "%"); card.style.setProperty("--my", py * 100 + "%");
+      });
+      card.addEventListener("pointerleave", () => { card.style.transform = ""; });
+    });
+  };
+
+  U.scoreRing = (s, size = 108) => {
+    const r = 46, c = 2 * Math.PI * r, off = c * (1 - s / 100);
+    return `<div class="score-ring" style="width:${size}px;height:${size}px">
+      <svg viewBox="0 0 108 108" aria-hidden="true">
+        <defs><linearGradient id="rg${s}" x1="0" x2="1"><stop offset="0" stop-color="#ffd36b"/><stop offset="1" stop-color="#4fd1ff"/></linearGradient></defs>
+        <circle cx="54" cy="54" r="${r}" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="8"/>
+        <circle cx="54" cy="54" r="${r}" fill="none" stroke="url(#rg${s})" stroke-width="8" stroke-linecap="round"
+          stroke-dasharray="${c}" stroke-dashoffset="${off}"/>
+      </svg>
+      <div class="num">${s}<small>PUNKTE</small></div></div>`;
+  };
+
+  /* ---------- Detail-Fenster ---------- */
+  U.openRobot = id => {
+    const r = U.byId(id); if (!r) return;
+    const s = U.score(r);
+    const rk = U.ranked().find(x => x.r.id === id);
+    const b = r.bewertung || {};
+    const evs = U.EVENTS.filter(e => e.robotId === id);
+    const m = document.getElementById("modal");
+    m.innerHTML = `
+      <div class="modal-card" role="dialog" aria-modal="true" aria-label="${U.esc(r.name)}">
+        <button class="close" aria-label="Schließen">✕</button>
+        <div class="eyebrow">${U.TYPE_ICON[r.typ] || ""} ${U.esc(r.typ)} · ${rk ? "Rang " + rk.rank : U.esc(r.status)}</div>
+        <div style="display:flex;gap:22px;align-items:center;margin-top:8px;flex-wrap:wrap">
+          ${U.scoreRing(s, 96)}
+          <div style="flex:1;min-width:220px">
+            <h2 style="font-family:var(--font-head);margin:0;font-size:30px">${U.esc(r.name)}</h2>
+            <div style="color:var(--text-secondary)">${U.esc(r.hersteller)} · ${U.esc(r.stadt || "")}${r.stadt ? ", " : ""}${U.esc(r.land)}</div>
+            <div class="badges" style="margin-top:10px">
+              <span class="badge status-${U.esc(r.status)}">${U.esc(r.status)}</span>
+              <span class="badge">Vorgestellt: ${U.esc(U.date(r.vorgestellt))}</span>
+              <span class="badge">Offenheit der Daten: ${U.openness(r)} %</span>
+            </div>
+          </div>
+        </div>
+        <p style="margin:18px 0 0">${U.esc(r.kurz || "")}</p>
+        ${r.neu ? `<p style="margin:8px 0 0;color:var(--glow)">⚡ ${U.esc(r.neu)}</p>` : ""}
+        <div class="modal-grid">
+          <div>
+            <h3 style="margin:0 0 8px">Technische Daten</h3>
+            <div class="spec-list">
+              ${U.SPECS.map(sp => `<div>${sp.l}</div><div>${U.fmtSpec(r, sp)}</div>`).join("")}
+              <div>Preis</div><div>${r.preis_usd != null ? U.esc(U.money(r.preis_usd)) : U.LOCK}</div>
+            </div>
+            ${U.TEXT_SPECS.map(sp => `<p style="font-size:13px;margin:10px 0 0"><span style="color:var(--text-secondary)">${sp.l}:</span> ${U.spec(r, sp.k) != null ? U.esc(U.spec(r, sp.k)) : U.LOCK}</p>`).join("")}
+          </div>
+          <div>
+            <h3 style="margin:0 0 8px">Bewertung (${s} Punkte)</h3>
+            ${[["technik", "Technik"], ["ki", "KI"], ["reife", "Reife"], ["verfuegbarkeit", "Verfügbarkeit"]].map(([k, l]) => `
+              <div class="rating-row"><span>${l} <small style="color:var(--text-muted)">×${U.WEIGHTS[k] * 100}%</small></span>
+              <div class="track"><div class="fill" style="width:${(Number(b[k]) || 0) * 10}%"></div></div><b>${U.esc(b[k] ?? "–")}</b></div>`).join("")}
+            <p class="source">Punkte = (Technik×30 % + KI×30 % + Reife×20 % + Verfügbarkeit×20 %) × 10</p>
+            ${evs.length ? `<h3 style="margin:18px 0 6px">Lebenslauf</h3>
+              ${evs.map(e => `<div style="font-size:13px;margin:6px 0"><span style="color:var(--text-muted)">${U.esc(U.date(e.datum))}</span> – ${U.esc(e.titel)} <span style="color:var(--text-muted)">(${U.esc(e.ort || "")})</span></div>`).join("")}` : ""}
+          </div>
+        </div>
+        <div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap">
+          <a class="btn" href="#/karte/${encodeURIComponent(r.id)}">🌍 Auf der Geburtskarte zeigen</a>
+          ${U.safeUrl(r.quelle) ? `<a class="btn ghost" href="${U.esc(r.quelle)}" target="_blank" rel="noopener noreferrer">Offizielle Quelle ↗</a>` : ""}
+        </div>
+      </div>`;
+    m.hidden = false;
+    const close = () => { m.hidden = true; m.innerHTML = ""; document.removeEventListener("keydown", onKey); };
+    const onKey = e => { if (e.key === "Escape") close(); };
+    document.addEventListener("keydown", onKey);
+    m.onclick = e => { if (e.target === m || e.target.closest(".close") || e.target.closest("a[href^='#']")) close(); };
+  };
+
+  window.U = U;
+})();
