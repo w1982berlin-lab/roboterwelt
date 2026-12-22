@@ -1,6 +1,6 @@
 /* Router: #/  #/karte  #/karte/<id>  #/technik */
 (function () {
-  const ROUTES = { "": ["top", window.PageTop], karte: ["karte", window.PageKarte], technik: ["technik", window.PageTechnik] };
+  const ROUTES = { "": ["top", window.PageTop], karte: ["karte", window.PageKarte], technik: ["technik", window.PageTechnik], news: ["news", window.PageNews] };
   let current = null;
 
   function go() {
@@ -21,6 +21,7 @@
     const stand = window.ROBOTS_STAND || (U.EVENTS.length ? U.EVENTS[U.EVENTS.length - 1].datum : "");
     document.getElementById("stand").textContent = stand ? "Datenstand: " + U.date(stand) : "";
     World.init();
+    Theme.init();
     addEventListener("hashchange", go);
     go();
   });

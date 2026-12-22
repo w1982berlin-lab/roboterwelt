@@ -133,15 +133,28 @@
   }
 
   function rankCard(x) {
-    const r = x.r;
+    const r = x.r, b = r.bewertung || {};
+    const spec = (k, u) => U.spec(r, k) != null ? `<b>${U.esc(U.num(U.spec(r, k)))}</b><small>${u}</small>` : `<b class="lk">🔒</b><small>${u}</small>`;
+    const news = U.newsFor(r.id);
     return `<article class="card ${x.rank <= 3 ? "top3" : ""}" data-id="${U.esc(r.id)}" tabindex="0">
       <div class="shine"></div>
       <div class="rank">#${x.rank}</div>
       <div class="badges"><span class="badge">${U.TYPE_ICON[r.typ] || ""} ${U.esc(r.typ)}</span><span class="badge status-${U.esc(r.status)}">${U.esc(r.status)}</span></div>
       <h4>${U.esc(r.name)}</h4>
-      <p class="maker">${U.esc(r.hersteller)} · ${U.esc(r.land)}</p>
+      <p class="maker">${U.esc(r.hersteller)}<br><span class="where">📍 ${U.esc(r.stadt ? r.stadt + ", " : "")}${U.esc(r.land)} · seit ${U.esc((r.vorgestellt || "").slice(0, 4))}</span></p>
       <div class="scorebar"><div class="track"><div class="fill" style="width:${x.s}%"></div></div><b>${x.s}</b></div>
+      <div class="spec-row">
+        <div>${spec("hoehe_cm", "cm")}</div><div>${spec("gewicht_kg", "kg")}</div><div>${spec("dof", "DoF")}</div><div>${spec("nutzlast_kg", "kg Last")}</div>
+      </div>
+      <div class="mini-ratings">
+        ${[["technik", "Technik"], ["ki", "KI"], ["reife", "Reife"], ["verfuegbarkeit", "Verfügb."]].map(([k, l]) =>
+          `<div><span>${l}</span><i><em style="width:${(Number(b[k]) || 0) * 10}%"></em></i><span>${U.esc(b[k] ?? "–")}</span></div>`).join("")}
+      </div>
+      <div class="price">${r.preis_usd != null ? "💰 Preis: <b>" + U.esc(U.money(r.preis_usd)) + "</b>" : '<span class="lock">🔒 Preis nicht öffentlich</span>'}</div>
+      ${r.kurz ? `<p class="kurz">${U.esc(r.kurz)}</p>` : ""}
       ${r.neu ? `<p class="neu">⚡ ${U.esc(r.neu)}</p>` : ""}
+      ${news.length ? `<div class="latest"><p>📰 <span>${U.esc(U.ago(news[0].datum))}:</span> ${U.esc(news[0].titel)}</p></div>` : ""}
+      <div class="card-foot"><span>🔓 ${U.openness(r)} % Daten öffentlich</span><span>📰 ${news.length} News</span><span class="more">Details →</span></div>
     </article>`;
   }
 
@@ -179,7 +192,7 @@
       const groups = groupByPlace(U.ROBOTS);
       World.set({
         points: groups.map(g => ({ lat: g.lat, lng: g.lon, alt: 0.03 + g.items.length * 0.03, rad: 0.5, color: AQUA, items: g.items,
-          tip: World.tip(g.place, g.items.map(r => U.esc(r.name)).join("<br>")) })),
+          tip: World.tip(g.place, g.items.map(r => `${U.TYPE_ICON[r.typ] || ""} ${U.esc(r.name)} – <b>${U.score(r)}</b> Pkt. · ${U.esc(r.status)}`).join("<br>")) })),
         labels: groups.map(g => ({ lat: g.lat, lng: g.lon, text: [...new Set(g.items.map(r => r.hersteller))].join(", "), size: 0.8, alt: 0.04 + g.items.length * 0.03 })),
         html
       });

@@ -6,7 +6,30 @@
   U.EVENTS = (Array.isArray(window.ROBOT_EVENTS) ? window.ROBOT_EVENTS : [])
     .filter(e => e && e.datum).sort((a, b) => a.datum.localeCompare(b.datum));
   U.DENSITY = Array.isArray(window.ROBOT_DENSITY) ? window.ROBOT_DENSITY : [];
-  U.NEWS = Array.isArray(window.ROBOT_NEWS) ? window.ROBOT_NEWS : [];
+  U.NEWS = (Array.isArray(window.ROBOT_NEWS) ? window.ROBOT_NEWS : [])
+    .filter(n => n && n.titel).sort((a, b) => String(b.datum || "").localeCompare(String(a.datum || "")));
+  U.INFOS = (window.ROBOT_INFOS && typeof window.ROBOT_INFOS === "object") ? window.ROBOT_INFOS : {};
+  U.newsFor = id => U.NEWS.filter(n => n.robotId === id);
+  U.wikiFor = id => (U.INFOS[id] && U.INFOS[id].wiki) || null;
+  U.FLAG = { de: '<span class="lang">DE</span>', en: '<span class="lang">EN</span>' };
+  U.ago = iso => {
+    if (!iso) return "";
+    const d = Math.round((Date.now() - new Date(iso + "T12:00:00").getTime()) / 864e5);
+    return d <= 0 ? "heute" : d === 1 ? "gestern" : d < 31 ? `vor ${d} Tagen` : U.date(iso);
+  };
+  U.newsItem = (n, withRobot = true) => {
+    const r = withRobot && n.robotId ? U.byId(n.robotId) : null;
+    const url = U.safeUrl(n.link);
+    return `<article class="news-item">
+      <div class="d">${U.FLAG[n.sprache] || "📰"} ${U.esc(U.ago(n.datum))} · ${U.esc(n.quelle || "")}</div>
+      ${url ? `<a class="t" href="${U.esc(url)}" target="_blank" rel="noopener noreferrer">${U.esc(n.titel)} ↗</a>` : `<div class="t">${U.esc(n.titel)}</div>`}
+      ${r || n.ort ? `<div class="o">${r ? `<button class="tag" data-open="${U.esc(r.id)}">${U.TYPE_ICON[r.typ] || "🤖"} ${U.esc(r.name)}</button>` : ""}${n.ort ? ` 📍 ${U.esc(n.ort)}` : ""}</div>` : ""}
+    </article>`;
+  };
+  U.wikiBox = w => w ? `<div class="wiki">
+      ${U.safeUrl(w.bild) ? `<img src="${U.esc(w.bild)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ""}
+      <div><b>${U.esc(w.titel)}</b> <span class="badge">Wikipedia ${U.esc((w.sprache || "").toUpperCase())}</span>
+      <p>${U.esc(w.text || "")}</p>${U.link(w.url, "Ganzen Artikel lesen ↗")}</div></div>` : "";
 
   // Text sicher in HTML einsetzen (auch News aus fremden Feeds)
   U.esc = s => String(s == null ? "" : s)
@@ -163,6 +186,18 @@
               ${evs.map(e => `<div style="font-size:13px;margin:6px 0"><span style="color:var(--text-muted)">${U.esc(U.date(e.datum))}</span> – ${U.esc(e.titel)} <span style="color:var(--text-muted)">(${U.esc(e.ort || "")})</span></div>`).join("")}` : ""}
           </div>
         </div>
+        ${(() => {
+          const w = U.wikiFor(id), ns = U.newsFor(id).slice(0, 6);
+          return `<div class="modal-grid">
+            <div><h3 style="margin:0 0 8px">📚 Öffentliche Infos</h3>
+              ${w ? U.wikiBox(w) : `<p class="sub">Noch kein passender Wikipedia-Artikel gefunden.</p>`}
+              ${U.safeUrl(r.quelle) ? `<p style="font-size:13px;margin:10px 0 0">🏭 Offizielle Seite / Quelle: ${U.link(r.quelle, new URL(r.quelle).hostname + " ↗")}</p>` : ""}
+            </div>
+            <div><h3 style="margin:0 0 8px">📰 Neueste Nachrichten (${U.newsFor(id).length})</h3>
+              ${ns.length ? ns.map(n => U.newsItem(n, false)).join("") : `<p class="sub">Noch keine Nachrichten gesammelt – <b>news-sammeln.bat</b> starten.</p>`}
+              ${U.newsFor(id).length > 6 ? `<a class="btn ghost" style="margin-top:8px" href="#/news/${encodeURIComponent(id)}">Alle Nachrichten zu ${U.esc(r.name)} →</a>` : ""}
+            </div></div>`;
+        })()}
         <div style="display:flex;gap:10px;margin-top:22px;flex-wrap:wrap">
           <a class="btn" href="#/karte/${encodeURIComponent(r.id)}">🌍 Auf der Geburtskarte zeigen</a>
           ${U.safeUrl(r.quelle) ? `<a class="btn ghost" href="${U.esc(r.quelle)}" target="_blank" rel="noopener noreferrer">Offizielle Quelle ↗</a>` : ""}

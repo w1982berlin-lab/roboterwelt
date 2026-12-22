@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
+  <script>try{var t=localStorage.getItem("rw-theme");if(t&&t!=="blau")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
 </head>
 <body>
   <!-- Die 3D-Welt: ein drehbarer Globus hinter allen Seiten -->
@@ -22,8 +23,10 @@
       <a href="#/" data-route="top"><b>01</b>Top-Roboter</a>
       <a href="#/karte" data-route="karte"><b>02</b>Geburtskarte</a>
       <a href="#/technik" data-route="technik"><b>03</b>Technik</a>
+      <a href="#/news" data-route="news"><b>04</b>News &amp; Infos</a>
     </nav>
     <span class="stand" id="stand"></span>
+    <button class="theme-btn" id="themeBtn" title="Farben wählen" aria-label="Farben wählen"></button>
   </header>
 
   <main id="view"></main>
@@ -34,6 +37,7 @@
     <button id="spinToggle" title="Drehung an/aus">⟳</button>
   </div>
 
+  <div class="panel theme-pop" id="themePop" hidden></div>
   <div id="modal" hidden></div>
   <div id="tooltip" role="tooltip"></div>
 
@@ -43,6 +47,7 @@
   <script src="data/robots.js"></script>
   <script src="data/population.js"></script>
   <script src="data/news.js"></script>
+  <script src="data/infos.js"></script>
   <!-- App -->
   <script src="js/util.js"></script>
   <script src="js/world.js"></script>
@@ -50,6 +55,8 @@
   <script src="js/page-top.js"></script>
   <script src="js/page-karte.js"></script>
   <script src="js/page-technik.js"></script>
+  <script src="js/page-news.js"></script>
+  <script src="js/theme.js"></script>
   <script src="js/app.js"></script>
 </body>
 </html>

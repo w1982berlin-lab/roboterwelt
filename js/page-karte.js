@@ -200,11 +200,27 @@
       <h3 style="margin:6px 0">${U.esc(e.titel)}</h3>
       <p class="sub" style="margin:0 0 8px">${U.esc(e.text || "")}</p>
       <div style="font-size:13px;color:var(--text-secondary)">📍 ${U.esc(e.ort || "")}</div>
+      ${r ? robotMini(r) : ""}
       <div style="display:flex;gap:8px;margin-top:12px;flex-wrap:wrap">
         ${r ? `<button class="btn" data-robot="${U.esc(r.id)}">🤖 ${U.esc(r.name)} – Details</button>` : ""}
         ${U.safeUrl(e.quelle) ? `<a class="btn ghost" href="${U.esc(e.quelle)}" target="_blank" rel="noopener noreferrer">Quelle ↗</a>` : ""}
       </div></div>`;
     bindFocus(host);
+  }
+
+  // Kurzinfo zum Roboter in der Info-Karte
+  function robotMini(r) {
+    const sp = [["hoehe_cm", "cm"], ["gewicht_kg", "kg"], ["dof", "DoF"], ["nutzlast_kg", "kg Last"]]
+      .map(([k, u]) => `<span>${U.spec(r, k) != null ? U.esc(U.num(U.spec(r, k))) + " " + u : "🔒 " + u}</span>`).join("");
+    const n = U.newsFor(r.id)[0];
+    return `<div style="margin-top:12px;padding-top:12px;border-top:1px solid var(--line)">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:8px">
+        <b>${U.TYPE_ICON[r.typ] || ""} ${U.esc(r.name)}</b>
+        <span class="badge" style="font-family:var(--font-head)">${U.score(r)} Punkte</span></div>
+      <div style="font-size:12px;color:var(--text-muted)">${U.esc(r.hersteller)} · ${U.esc(r.status)} · seit ${U.esc((r.vorgestellt || "").slice(0, 4))}</div>
+      <div class="mini-specs" style="margin:8px 0 0">${sp}</div>
+      ${n ? `<div style="margin-top:8px">${U.newsItem(n, false)}</div>` : ""}
+    </div>`;
   }
 
   function focusRobot(r) {
