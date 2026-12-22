@@ -76,6 +76,7 @@
         c.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); U.openRobot(c.dataset.id); } });
       });
       U.tilt(grid);
+      Robot3D.attach(grid);
     };
     view.querySelector("#typeChips").addEventListener("click", e => {
       const b = e.target.closest(".chip"); if (!b) return;
@@ -95,6 +96,7 @@
     drawStats(view, list);
     drawCharts(view);
     U.tilt(view.querySelector(".hero"), 6);
+    Robot3D.attach(view.querySelector(".hero"));
   };
 
   P.unmount = function () { };
@@ -110,6 +112,8 @@
       .map(([k, u]) => U.spec(r, k) != null ? `<span>${U.esc(U.num(U.spec(r, k)))} ${u}</span>` : "").join("");
     return `<div class="panel champion tilt interactive" style="cursor:pointer" title="Details öffnen">
       <div class="crown">👑 PLATZ 1 · BESTER ROBOTER</div>
+      <div class="r3d-stage big"><canvas data-r3d="${U.esc(r.id)}" data-big aria-label="3D-Modell ${U.esc(r.name)}"></canvas>
+        <div class="r3d-cap">${Robot3D.caption(r)}<span class="sym">symbolisches 3D-Modell · ziehen = drehen</span></div></div>
       <div class="champion-body">
         <div>
           <h2>${U.esc(r.name)}</h2>
@@ -139,6 +143,8 @@
     return `<article class="card ${x.rank <= 3 ? "top3" : ""}" data-id="${U.esc(r.id)}" tabindex="0">
       <div class="shine"></div>
       <div class="rank">#${x.rank}</div>
+      <div class="r3d-stage"><canvas class="r3d" data-r3d="${U.esc(r.id)}" aria-label="3D-Modell ${U.esc(r.name)}"></canvas>
+        <div class="r3d-cap">${Robot3D.caption(r)}</div></div>
       <div class="badges"><span class="badge">${U.TYPE_ICON[r.typ] || ""} ${U.esc(r.typ)}</span><span class="badge status-${U.esc(r.status)}">${U.esc(r.status)}</span></div>
       <h4>${U.esc(r.name)}</h4>
       <p class="maker">${U.esc(r.hersteller)}<br><span class="where">📍 ${U.esc(r.stadt ? r.stadt + ", " : "")}${U.esc(r.land)} · seit ${U.esc((r.vorgestellt || "").slice(0, 4))}</span></p>

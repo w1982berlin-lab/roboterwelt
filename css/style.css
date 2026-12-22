@@ -559,3 +559,23 @@ body.globe-dim .zoom-ctl { display: none; }
 .card-foot .more { margin-left: auto; color: var(--glow); }
 .card .neu, .card .kurz, .card .latest { flex: none; }
 .card .price + .kurz { margin-top: 8px; }
+
+/* ============ 3D-Roboter ============ */
+.r3d-stage {
+  position: relative; margin: -4px -4px 12px; border-radius: 14px; overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 85%, rgba(var(--glow-rgb), .16), transparent 60%),
+    linear-gradient(180deg, rgba(var(--accent-rgb), .08), rgba(0,0,0,.25));
+  border: 1px solid var(--line);
+}
+.r3d-stage canvas { display: block; width: 100%; aspect-ratio: 560 / 340; cursor: grab; touch-action: pan-y; }
+.r3d-stage canvas:active { cursor: grabbing; }
+.r3d-stage.big { margin: 12px 0 4px; }
+.r3d-stage.big canvas { aspect-ratio: auto; height: 250px; }
+.r3d-cap {
+  position: absolute; left: 10px; right: 10px; bottom: 6px; display: flex; gap: 10px; flex-wrap: wrap;
+  font-size: 10.5px; color: var(--text-secondary); pointer-events: none;
+}
+.r3d-cap span { background: rgba(var(--bg-rgb), .6); padding: 1px 7px; border-radius: 999px; }
+.r3d-cap .sym { margin-left: auto; color: var(--text-muted); }
+.card .rank { z-index: 2; }
