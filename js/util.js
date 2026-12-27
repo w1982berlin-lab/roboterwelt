@@ -10,6 +10,67 @@
     .filter(n => n && n.titel).sort((a, b) => String(b.datum || "").localeCompare(String(a.datum || "")));
   U.INFOS = (window.ROBOT_INFOS && typeof window.ROBOT_INFOS === "object") ? window.ROBOT_INFOS : {};
   U.newsFor = id => U.NEWS.filter(n => n.robotId === id);
+  /* ---------- Medien: echte Fotos (Wikimedia Commons, freie Lizenz), YouTube, Kataloge ---------- */
+  U.media = id => {
+    const m = (window.ROBOT_MEDIA && window.ROBOT_MEDIA[id]) || {};
+    const ok = x => x && U.safeUrl(x.url || x.thumb || "");
+    return {
+      bilder: (m.bilder || []).filter(ok),
+      videos: (m.videos || []).filter(v => v && /^[\w-]{6,20}$/.test(v.youtube || "")),
+      katalog: (m.katalog || []).filter(k => k && U.safeUrl(k.url))
+    };
+  };
+  U.ytUrl = v => "https://www.youtube.com/watch?v=" + encodeURIComponent(v.youtube);
+  U.ytThumb = v => "https://i.ytimg.com/vi/" + encodeURIComponent(v.youtube) + "/hqdefault.jpg";
+  U.credit = b => `Foto: ${U.esc(b.autor || "unbekannt")} · ${U.safeUrl(b.lizenz_url) ? `<a href="${U.esc(b.lizenz_url)}" target="_blank" rel="noopener noreferrer">${U.esc(b.lizenz || "Lizenz")}</a>` : U.esc(b.lizenz || "")} · ${U.link(b.quelle, "Wikimedia Commons")}`;
+  // Medien-Feld einer Karte: Foto / Video / 3D (umschaltbar)
+  U.mediaBlock = (r, opts = {}) => {
+    const m = U.media(r.id);
+    const mode = opts.mode || (m.bilder.length ? "foto" : m.videos.length ? "video" : "3d");
+    return `<div class="media ${opts.big ? "big" : ""}" data-id="${U.esc(r.id)}" data-mode="${mode}">
+      <div class="media-view">${U.mediaView(r, mode, opts)}</div>
+      <div class="media-tabs" role="tablist">
+        ${m.bilder.length ? `<button data-mode="foto" class="${mode === "foto" ? "on" : ""}" title="Echtes Foto">📷</button>` : ""}
+        ${m.videos.length ? `<button data-mode="video" class="${mode === "video" ? "on" : ""}" title="Video">🎬</button>` : ""}
+        <button data-mode="3d" class="${mode === "3d" ? "on" : ""}" title="3D-Modell (symbolisch)">🧊</button>
+      </div></div>`;
+  };
+  U.mediaView = (r, mode, opts = {}) => {
+    const m = U.media(r.id);
+    if (mode === "foto" && m.bilder[0]) {
+      const b = m.bilder[0];
+      return `<img src="${U.esc(b.thumb || b.url)}" alt="${U.esc(r.name)} – ${U.esc(b.titel || "Foto")}" loading="lazy" referrerpolicy="no-referrer">
+        <div class="credit">${U.credit(b)}</div>`;
+    }
+    if (mode === "video" && m.videos[0]) {
+      const v = m.videos[0];
+      return `<a class="yt" href="${U.esc(U.ytUrl(v))}" target="_blank" rel="noopener noreferrer" title="${U.esc(v.titel || "")}">
+        <img src="${U.esc(U.ytThumb(v))}" alt="Video: ${U.esc(v.titel || r.name)}" loading="lazy" referrerpolicy="no-referrer">
+        <span class="play">▶</span><span class="yt-cap">${v.offiziell ? "✔ " : ""}${U.esc(v.kanal || "YouTube")} · ${U.esc(v.titel || "")}</span></a>`;
+    }
+    return `<canvas class="r3d" data-r3d="${U.esc(r.id)}" ${opts.big ? "data-big" : ""} aria-label="3D-Modell ${U.esc(r.name)}"></canvas>
+      <div class="r3d-cap">${window.Robot3D ? Robot3D.caption(r) : ""}<span class="sym">symbolisch · ziehen = drehen</span></div>`;
+  };
+  // Klick auf 📷/🎬/🧊 in einem Bereich behandeln
+  U.bindMedia = root => {
+    root.addEventListener("click", e => {
+      const b = e.target.closest(".media-tabs button"); if (!b) return;
+      e.stopPropagation(); e.preventDefault();
+      const box = b.closest(".media"), r = U.byId(box.dataset.id);
+      box.dataset.mode = b.dataset.mode;
+      box.querySelector(".media-view").innerHTML = U.mediaView(r, b.dataset.mode, { big: box.classList.contains("big") });
+      box.querySelectorAll(".media-tabs button").forEach(x => x.classList.toggle("on", x === b));
+      if (b.dataset.mode === "3d" && window.Robot3D) Robot3D.attach(box);
+    }, true);
+  };
+  U.mediaLinks = r => {
+    const m = U.media(r.id), out = [];
+    if (m.videos[0]) out.push(`<a href="${U.esc(U.ytUrl(m.videos[0]))}" target="_blank" rel="noopener noreferrer">▶ Video</a>`);
+    const pdf = m.katalog.find(k => k.typ === "pdf"); if (pdf) out.push(`<a href="${U.esc(pdf.url)}" target="_blank" rel="noopener noreferrer">📄 Datenblatt</a>`);
+    const page = m.katalog.find(k => k.typ !== "pdf") || (U.safeUrl(r.quelle) ? { url: r.quelle } : null);
+    if (page) out.push(`<a href="${U.esc(page.url)}" target="_blank" rel="noopener noreferrer">🌐 Produktseite</a>`);
+    return out.join("");
+  };
   U.wikiFor = id => (U.INFOS[id] && U.INFOS[id].wiki) || null;
   U.FLAG = { de: '<span class="lang">DE</span>', en: '<span class="lang">EN</span>' };
   U.ago = iso => {
@@ -43,7 +104,13 @@
 
   const nf1 = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 1 });
   const nf0 = new Intl.NumberFormat("de-DE", { maximumFractionDigits: 0 });
-  U.num = (v, d) => v == null || v === "" ? null : (d === 0 ? nf0 : nf1).format(v);
+  const nfCache = {};
+  U.num = (v, d) => {
+    if (v == null || v === "") return null;
+    if (d === undefined) return nf1.format(v);
+    if (d === 0) return nf0.format(v);
+    return (nfCache[d] = nfCache[d] || new Intl.NumberFormat("de-DE", { maximumFractionDigits: d })).format(v);
+  };
   U.money = v => v == null ? null : new Intl.NumberFormat("de-DE", { style: "currency", currency: "USD", maximumFractionDigits: 0 }).format(v);
   const MONTHS = ["Jan", "Feb", "Mär", "Apr", "Mai", "Jun", "Jul", "Aug", "Sep", "Okt", "Nov", "Dez"];
   U.MONTHS = MONTHS;
@@ -187,6 +254,20 @@
           </div>
         </div>
         ${(() => {
+          const md = U.media(id);
+          const embed = /^https?:/.test(location.protocol);
+          return `<h3 style="margin:24px 0 10px">🎞️ Bilder, Videos & Kataloge</h3>
+            <div class="gallery">
+              ${md.bilder.map(b => `<figure><a href="${U.esc(U.safeUrl(b.quelle) || b.url)}" target="_blank" rel="noopener noreferrer"><img src="${U.esc(b.thumb || b.url)}" alt="${U.esc(b.titel || r.name)}" loading="lazy" referrerpolicy="no-referrer"></a>
+                <figcaption>${U.esc(b.titel || "")}<br><small>${U.credit(b)}</small></figcaption></figure>`).join("")}
+              ${md.videos.map(v => `<figure class="vid" data-yt="${U.esc(v.youtube)}" data-embed="${embed ? 1 : 0}">
+                <a href="${U.esc(U.ytUrl(v))}" target="_blank" rel="noopener noreferrer" class="yt"><img src="${U.esc(U.ytThumb(v))}" alt="" loading="lazy" referrerpolicy="no-referrer"><span class="play">▶</span></a>
+                <figcaption>${U.esc(v.titel || "")}<br><small>${v.offiziell ? "✔ offizieller Kanal: " : ""}${U.esc(v.kanal || "")}${v.datum ? " · " + U.esc(U.date(v.datum)) : ""}</small></figcaption></figure>`).join("")}
+              ${!md.bilder.length && !md.videos.length ? `<div class="r3d-stage" style="max-width:420px"><canvas class="r3d" data-r3d="${U.esc(id)}"></canvas><div class="r3d-cap">${window.Robot3D ? Robot3D.caption(r) : ""}<span class="sym">kein freies Foto gefunden – symbolisches 3D-Modell</span></div></div>` : ""}
+            </div>
+            ${md.katalog.length ? `<div class="catalog">${md.katalog.map(k => `<a class="btn ghost" href="${U.esc(k.url)}" target="_blank" rel="noopener noreferrer">${k.typ === "pdf" ? "📄" : "🌐"} ${U.esc(k.titel || "Katalog")} ↗</a>`).join("")}</div>` : ""}`;
+        })()}
+        ${(() => {
           const w = U.wikiFor(id), ns = U.newsFor(id).slice(0, 6);
           return `<div class="modal-grid">
             <div><h3 style="margin:0 0 8px">📚 Öffentliche Infos</h3>
@@ -204,6 +285,13 @@
         </div>
       </div>`;
     m.hidden = false;
+    if (window.Robot3D) Robot3D.attach(m);
+    // Video im Fenster abspielen (nur über http möglich, nicht per Doppelklick/file://)
+    m.querySelectorAll("figure.vid[data-embed='1'] a.yt").forEach(a => a.addEventListener("click", e => {
+      e.preventDefault();
+      const id = a.closest("figure").dataset.yt;
+      a.outerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+    }));
     const close = () => { m.hidden = true; m.innerHTML = ""; document.removeEventListener("keydown", onKey); };
     const onKey = e => { if (e.key === "Escape") close(); };
     document.addEventListener("keydown", onKey);
