@@ -736,3 +736,21 @@ a.chip { text-decoration: none; }
 .tt-bot.off:hover { opacity: 1; filter: none; }
 .zeit-chips { margin: -4px 0 16px; }
 .pre-badge { position: absolute; top: 8px; right: 8px; z-index: 3; font-size: 10.5px; padding: 3px 8px; border-radius: 999px; background: rgba(231, 102, 36, .85); color: #fff; }
+
+/* ---------- Seite Firmen ---------- */
+.firm-world h3 { margin: 0 0 4px; }
+.firm-world h4 { margin: 18px 0 8px; color: var(--text-secondary); }
+.firm-counts { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; }
+.firm-counts .fc { padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,.03); }
+.firm-counts .v { font-family: var(--font-head); font-size: 26px; color: var(--glow); }
+.firm-counts.small .v { font-size: 19px; }
+.firm-counts .l { font-size: 12.5px; color: var(--text-secondary); line-height: 1.5; }
+table.firm small { color: var(--text-muted); font-weight: 400; }
+table.firm .nr { display: inline-block; min-width: 20px; }
+table.firm .konz { color: var(--text-muted); font-weight: 400; }
+table.firm .nix { color: var(--text-muted); opacity: .6; }
+table.firm .minus { color: #ff8f7a; }
+table.firm th:first-child, table.firm td:first-child { position: sticky; left: 0; background: rgb(var(--bg-rgb)); z-index: 1; }
+.firm-kern { font-size: 19px; margin: 10px 0 14px; }
+.firm-kern b { font-family: var(--font-head); font-size: 34px; color: var(--glow); margin: 0 4px; }
+.firm-kern small { display: block; font-size: 12.5px; color: var(--text-muted); }

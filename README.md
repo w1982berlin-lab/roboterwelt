@@ -14,7 +14,8 @@ Hier sammeln wir **nur Daten über Roboter**.
 | ⚽ Sport → 🥊 Wettkämpfe | Roboter gegen Roboter: Kämpfe, Boxen, Fußball, Robot Games … mit Ort, Sieger, Quellen, Videos; orange Punkte auf dem Globus |
 | 02 Geburtskarte | Wann und wo neue Roboter vorgestellt, in Serie gebaut oder eingesetzt wurden – mit Zeitleiste ▶ und News |
 | 03 Technik | Technische Daten, sortierbar; 🔒 = vom Hersteller nicht veröffentlicht |
-| 04 News & Infos | Bis zu 600 Nachrichten aus ~10 öffentlichen Quellen, Filter nach Roboter/Quelle/Sprache/Zeitraum, Wikipedia-Infos je Roboter |
+| 04 Firmen | Roboter-Firmen weltweit: Umsatz pro Jahr (€/$), Gewinn, Mitarbeiter, Investoren-Geld, Status; sortierbar, Filter nach Land/Bereich; 🔒 = nicht veröffentlicht |
+| 05 News & Infos | Bis zu 600 Nachrichten aus ~10 öffentlichen Quellen, Filter nach Roboter/Quelle/Sprache/Zeitraum, Wikipedia-Infos je Roboter |
 
 🎨 Oben rechts: Farbwähler (6 Farbthemen, 4 Globus-Looks) – wird im Browser gespeichert.
 
@@ -31,5 +32,6 @@ Punkte = (Technik × 30 % + KI × 30 % + Reife × 20 % + Verfügbarkeit × 20 %)
 | `data/wettkaempfe.js` | Roboter-Sport: Wettkämpfe & Kämpfe mit Quellen | von Hand / per Recherche |
 | `data/technik.js` | Technik im Detail je Roboter (Aktoren, Akku, Rechner, Sensoren …) mit Quellen | per Recherche |
 | `data/versionen.js` | Geschichte: alle Versionen je Roboter seit 2000 mit Quellen | per Recherche |
+| `data/firmen.js` | Roboter-Firmen, Umsätze je Jahr mit Quellen, Zählungen weltweit | per Recherche |
 
 Neuer Roboter = neuer Eintrag in `window.ROBOTS` in `data/robots.js`. Die Rangliste sortiert sich selbst.
