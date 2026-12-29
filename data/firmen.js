@@ -554,6 +554,53 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "aiper",
+  "name": "Aiper",
+  "land": "China",
+  "stadt": "Shenzhen",
+  "lat": 22.54,
+  "lon": 114.06,
+  "gegruendet": null,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Haushalt",
+  "robotik_anteil": "rein",
+  "mitarbeiter": 470,
+  "mitarbeiter_jahr": 2025,
+  "umsaetze": [
+   {
+    "jahr": 2024,
+    "betrag": 195,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": true,
+    "quelle": "https://www.fluidra.com/press-room/press-release/fluidra-to-invest-in-27-of-robotic-cleaner-player-aiper-and-form-strategic-alliance/",
+    "usd": 195.0,
+    "eur": 180.16
+   }
+  ],
+  "gewinn": null,
+  "finanzierung": {
+   "betrag": 100,
+   "waehrung": "USD",
+   "jahr": 2025,
+   "art": "letzte Runde (Fluidra)",
+   "quelle": "https://www.fluidra.com/press-room/press-release/fluidra-to-invest-in-27-of-robotic-cleaner-player-aiper-and-form-strategic-alliance/",
+   "usd": 100.0,
+   "eur": 88.5
+  },
+  "bewertung": null,
+  "produkte": "Kabellose Poolroboter (Scuba)",
+  "kurz": "Führend bei kabellosen Poolreinigungs-Robotern. Der spanische Pool-Konzern Fluidra vereinbarte 2025 den Kauf von 27 Prozent.",
+  "robot_ids": [],
+  "website": "https://aiper.com/",
+  "hinweis": "Umsatz ungefähr, laut Investor Fluidra (plus 75 Prozent gegenüber 2023). Der genaue Firmensitz ist nicht sicher belegt.",
+  "quellen": [
+   "https://www.fluidra.com/press-room/press-release/fluidra-to-invest-in-27-of-robotic-cleaner-player-aiper-and-form-strategic-alliance/"
+  ]
+ },
+ {
   "id": "aldebaran-maxtronics",
   "name": "Aldebaran / Maxtronics",
   "land": "Frankreich",
@@ -710,6 +757,150 @@ window.ROBOT_FIRMEN = [
   "quellen": [
    "https://stockanalysis.com/quote/kosdaq/455900/financials/",
    "https://stockanalysis.com/quote/kosdaq/455900/"
+  ]
+ },
+ {
+  "id": "anker-eufy",
+  "name": "Anker Innovations (eufy)",
+  "land": "China",
+  "stadt": "Changsha",
+  "lat": 28.23,
+  "lon": 112.94,
+  "gegruendet": 2011,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": "Shenzhen: 300866",
+  "bereich": "Haushalt",
+  "robotik_anteil": "teil",
+  "mitarbeiter": 6239,
+  "mitarbeiter_jahr": 2026,
+  "umsaetze": [
+   {
+    "jahr": 2020,
+    "betrag": 9352.6,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FINANCE_MAINFINADATA&columns=REPORT_DATE,TOTALOPERATEREVE,PARENTNETPROFIT&filter=(SECUCODE%3D%22300866.SZ%22)(REPORT_TYPE%3D%22%E5%B9%B4%E6%8A%A5%22)&pageSize=10&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 1356.41,
+    "eur": 1187.54
+   },
+   {
+    "jahr": 2021,
+    "betrag": 12574,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/she/300866/financials/",
+    "usd": 1949.85,
+    "eur": 1648.64
+   },
+   {
+    "jahr": 2022,
+    "betrag": 14251,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/she/300866/financials/",
+    "usd": 2120.41,
+    "eur": 2013.68
+   },
+   {
+    "jahr": 2023,
+    "betrag": 17507,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/she/300866/financials/",
+    "usd": 2472.86,
+    "eur": 2286.94
+   },
+   {
+    "jahr": 2024,
+    "betrag": 24710,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/she/300866/financials/",
+    "usd": 3434.44,
+    "eur": 3172.99
+   },
+   {
+    "jahr": 2025,
+    "betrag": 30514,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/she/300866/financials/",
+    "usd": 4246.02,
+    "eur": 3757.54
+   }
+  ],
+  "gewinn": {
+   "jahr": 2025,
+   "betrag": 2545.0,
+   "waehrung": "CNY",
+   "quelle": "https://stockanalysis.com/quote/she/300866/financials/",
+   "usd": 354.14,
+   "eur": 313.4
+  },
+  "finanzierung": null,
+  "bewertung": {
+   "betrag": 71400,
+   "waehrung": "CNY",
+   "jahr": 2026,
+   "quelle": "https://stockanalysis.com/quote/she/300866/",
+   "usd": 10523.65,
+   "eur": 9179.73
+  },
+  "produkte": "Saugroboter und Mähroboter der Marke eufy",
+  "kurz": "Bekannt für Ladegeräte. Unter der Marke eufy verkauft Anker auch Saug- und Mähroboter.",
+  "robot_ids": [],
+  "website": "https://www.anker.com/",
+  "hinweis": "Zahl gilt für den ganzen Konzern; der Robotik-Umsatz wird nicht getrennt genannt.",
+  "quellen": [
+   "https://stockanalysis.com/quote/she/300866/financials/",
+   "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FINANCE_MAINFINADATA&columns=REPORT_DATE,TOTALOPERATEREVE,PARENTNETPROFIT&filter=(SECUCODE%3D%22300866.SZ%22)(REPORT_TYPE%3D%22%E5%B9%B4%E6%8A%A5%22)&pageSize=10&sortColumns=REPORT_DATE&sortTypes=-1",
+   "https://stockanalysis.com/quote/she/300866/"
+  ]
+ },
+ {
+  "id": "anki",
+  "name": "Anki (Digital Dream Labs)",
+  "land": "USA",
+  "stadt": "San Francisco",
+  "lat": 37.77,
+  "lon": -122.42,
+  "gegruendet": 2010,
+  "status": "übernommen",
+  "eigentuemer": "Digital Dream Labs",
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": 200,
+  "mitarbeiter_jahr": 2019,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": {
+   "betrag": 200,
+   "waehrung": "USD",
+   "jahr": 2019,
+   "art": "gesamt eingesammelt (mehr als)",
+   "quelle": "https://www.theverge.com/2019/4/29/18523124/anki-drive-robot-toy-company-out-of-business-shutting-down",
+   "usd": 200.0,
+   "eur": 178.65
+  },
+  "bewertung": null,
+  "produkte": "Mini-Roboter Cozmo und Vector",
+  "kurz": "Baute die beliebten Mini-Roboter Cozmo und Vector und ging 2019 pleite. Digital Dream Labs kaufte die Reste und nennt sich seit 2025 selbst wieder Anki.",
+  "robot_ids": [
+   "anki-cozmo"
+  ],
+  "website": "https://anki.bot/",
+  "hinweis": "Mitarbeiterzahl und Finanzierung gelten für die alte Firma Anki bis 2019. Kein belegter Umsatz gefunden.",
+  "quellen": [
+   "https://en.wikipedia.org/wiki/Anki_(American_company)",
+   "https://www.theverge.com/2019/4/29/18523124/anki-drive-robot-toy-company-out-of-business-shutting-down"
   ]
  },
  {
@@ -1141,6 +1332,43 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "beatbot",
+  "name": "Beatbot",
+  "land": "China",
+  "stadt": "Suzhou",
+  "lat": 31.3,
+  "lon": 120.58,
+  "gegruendet": 2022,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Haushalt",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": {
+   "betrag": 1000,
+   "waehrung": "CNY",
+   "jahr": 2025,
+   "art": "letzte bekannte Runde",
+   "quelle": "https://yespress.io/siler-wang",
+   "usd": 139.15,
+   "eur": 123.14
+  },
+  "bewertung": null,
+  "produkte": "Poolroboter AquaSense",
+  "kurz": "Baut teure Poolroboter, die Boden, Wände und Wasseroberfläche reinigen. Gegründet von einem früheren Dreame-Manager.",
+  "robot_ids": [],
+  "website": "https://beatbot.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz.",
+  "quellen": [
+   "https://www.cathaycapital.com/cathay-innovation-leads-investment-in-high-end-robotic-pool-cleaner-company-beatbot/",
+   "https://yespress.io/siler-wang"
+  ]
+ },
+ {
   "id": "berkshire-grey",
   "name": "Berkshire Grey",
   "land": "USA",
@@ -1379,6 +1607,54 @@ window.ROBOT_FIRMEN = [
   "quellen": [
    "https://www.braincorp.com/about",
    "https://www.prnewswire.com/news-releases/brain-corp-raises-36-million-to-meet-growing-demand-for-autonomous-robots-301047338.html"
+  ]
+ },
+ {
+  "id": "cmr-surgical",
+  "name": "CMR Surgical",
+  "land": "Großbritannien",
+  "stadt": "Cambridge",
+  "lat": 52.21,
+  "lon": 0.12,
+  "gegruendet": 2014,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Medizin",
+  "robotik_anteil": "rein",
+  "mitarbeiter": 650,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": {
+   "betrag": 400,
+   "waehrung": "USD",
+   "jahr": 2026,
+   "art": "letzte Runde (Stryker, rund)",
+   "quelle": "https://www.therobotreport.com/stryker-invests-400m-into-cmr-surgical/",
+   "usd": 400.0,
+   "eur": 348.92
+  },
+  "bewertung": {
+   "betrag": 3000,
+   "waehrung": "USD",
+   "jahr": 2021,
+   "quelle": "https://en.wikipedia.org/wiki/CMR_Surgical",
+   "usd": 3000.0,
+   "eur": 2536.57
+  },
+  "produkte": "OP-Roboter Versius und Versius Plus",
+  "kurz": "Größter OP-Roboter-Hersteller Europas mit dem kompakten System Versius. Im Oktober 2026 stieg der US-Konzern Stryker ein und hat eine Option auf den vollständigen Kauf.",
+  "robot_ids": [
+   "cmr-surgical-versius"
+  ],
+  "website": "https://cmrsurgical.com/",
+  "hinweis": "Der Umsatz steht nur in den eingescannten Jahresabschlüssen beim britischen Handelsregister und konnte nicht ausgelesen werden. Mitarbeiterzahl ungefähr, Bewertung von 2021.",
+  "quellen": [
+   "https://en.wikipedia.org/wiki/CMR_Surgical",
+   "https://www.therobotreport.com/cmr-surgical-raises-over-200m-expand-versius-robot-access/",
+   "https://find-and-update.company-information.service.gov.uk/company/08863657/filing-history",
+   "https://www.therobotreport.com/stryker-invests-400m-into-cmr-surgical/"
   ]
  },
  {
@@ -1981,6 +2257,84 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "distalmotion",
+  "name": "Distalmotion",
+  "land": "Schweiz",
+  "stadt": "Epalinges",
+  "lat": 46.55,
+  "lon": 6.67,
+  "gegruendet": null,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Medizin",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": {
+   "betrag": 150,
+   "waehrung": "USD",
+   "jahr": 2025,
+   "art": "letzte Runde (Serie G)",
+   "quelle": "https://www.therobotreport.com/distalmotion-raises-150m-accelerate-u-s-dexter-surgical-robot-adoption/",
+   "usd": 150.0,
+   "eur": 132.74
+  },
+  "bewertung": null,
+  "produkte": "OP-Roboter Dexter",
+  "kurz": "Schweizer Firma mit dem kleinen OP-Roboter Dexter, der vor allem für ambulante Operationen in den USA gedacht ist.",
+  "robot_ids": [
+   "distalmotion-dexter"
+  ],
+  "website": "https://www.distalmotion.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz.",
+  "quellen": [
+   "https://www.therobotreport.com/distalmotion-raises-150m-accelerate-u-s-dexter-surgical-robot-adoption/"
+  ]
+ },
+ {
+  "id": "dji",
+  "name": "DJI",
+  "land": "China",
+  "stadt": "Shenzhen",
+  "lat": 22.54,
+  "lon": 114.06,
+  "gegruendet": 2006,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "teil",
+  "mitarbeiter": 14000,
+  "mitarbeiter_jahr": 2018,
+  "umsaetze": [
+   {
+    "jahr": 2025,
+    "betrag": 80000,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": true,
+    "quelle": "https://en.wikipedia.org/wiki/DJI",
+    "usd": 11132.0,
+    "eur": 9851.33
+   }
+  ],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Lernroboter RoboMaster, Drohnen, Saugroboter ROMO",
+  "kurz": "Weltmarktführer bei Drohnen. Mit RoboMaster baute DJI Lernroboter und veranstaltet einen großen Roboter-Wettkampf für Studierende.",
+  "robot_ids": [],
+  "website": "https://www.dji.com/",
+  "hinweis": "Nicht an der Börse; Umsatz laut Presseberichten (Digitimes) und fast ganz aus Drohnen und Kameras.",
+  "quellen": [
+   "https://www.digitimes.com/news/a20260410PD225/",
+   "https://en.wikipedia.org/wiki/DJI"
+  ]
+ },
+ {
   "id": "dobot",
   "name": "Dobot (Yuejiang)",
   "land": "China",
@@ -2173,6 +2527,65 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "dreame",
+  "name": "Dreame Technology",
+  "land": "China",
+  "stadt": "Suzhou",
+  "lat": 31.3,
+  "lon": 120.58,
+  "gegruendet": 2017,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Haushalt",
+  "robotik_anteil": "teil",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [
+   {
+    "jahr": 2021,
+    "betrag": 4000,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": true,
+    "quelle": "https://en.wikipedia.org/wiki/Dreame_Technology",
+    "usd": 620.28,
+    "eur": 524.46
+   },
+   {
+    "jahr": 2025,
+    "betrag": 20000,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": true,
+    "quelle": "https://www.technology.org/2026/12/23/jd-com-dreame-capital-injection-robot-vacuum-maker-crisis-reasons/",
+    "usd": 2783.0,
+    "eur": 2462.83
+   }
+  ],
+  "gewinn": null,
+  "finanzierung": {
+   "betrag": 563,
+   "waehrung": "USD",
+   "jahr": 2021,
+   "art": "Serie C",
+   "quelle": "https://en.wikipedia.org/wiki/Dreame_Technology",
+   "usd": 563.0,
+   "eur": 476.03
+  },
+  "bewertung": null,
+  "produkte": "Saug- und Wischroboter, Mähroboter, Staubsauger, Haartrockner",
+  "kurz": "Großer Rivale von Roborock. Geriet Ende 2026 in Geldnot; der Online-Händler JD.com stieg im Dezember 2026 als Retter ein.",
+  "robot_ids": [],
+  "website": "https://www.dreametech.com/",
+  "hinweis": "Nicht an der Börse, daher unsicher: Für 2025 nannte Dreame selbst über 40 Mrd. Yuan, eine Person aus dem Umfeld eher 20 Mrd. Yuan. 2021 waren es laut Presse über 4 Mrd. Yuan.",
+  "quellen": [
+   "https://technode.com/2026/12/23/jd-com-confirms-investment-in-dreame-reportedly-worth-285-million/",
+   "https://en.wikipedia.org/wiki/Dreame_Technology",
+   "https://www.technology.org/2026/12/23/jd-com-dreame-capital-injection-robot-vacuum-maker-crisis-reasons/"
+  ]
+ },
+ {
   "id": "dyna-robotics",
   "name": "Dyna Robotics",
   "land": "USA",
@@ -2304,6 +2717,172 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "ecovacs",
+  "name": "Ecovacs Robotics",
+  "land": "China",
+  "stadt": "Suzhou",
+  "lat": 31.3,
+  "lon": 120.58,
+  "gegruendet": 1998,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": "Shanghai: 603486",
+  "bereich": "Haushalt",
+  "robotik_anteil": "teil",
+  "mitarbeiter": 10730,
+  "mitarbeiter_jahr": 2025,
+  "umsaetze": [
+   {
+    "jahr": 2020,
+    "betrag": 7233.8,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FINANCE_MAINFINADATA&columns=REPORT_DATE,TOTALOPERATEREVE,PARENTNETPROFIT&filter=(SECUCODE%3D%22603486.SH%22)(REPORT_TYPE%3D%22%E5%B9%B4%E6%8A%A5%22)&pageSize=10&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 1049.12,
+    "eur": 918.51
+   },
+   {
+    "jahr": 2020,
+    "betrag": 4304.8,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22603486.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 624.33,
+    "eur": 546.6
+   },
+   {
+    "jahr": 2021,
+    "betrag": 13086,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sha/603486/financials/",
+    "usd": 2029.25,
+    "eur": 1715.77
+   },
+   {
+    "jahr": 2021,
+    "betrag": 6826.6,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22603486.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 1058.6,
+    "eur": 895.07
+   },
+   {
+    "jahr": 2022,
+    "betrag": 15325,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sha/603486/financials/",
+    "usd": 2280.21,
+    "eur": 2165.44
+   },
+   {
+    "jahr": 2022,
+    "betrag": 7873.6,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22603486.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 1171.51,
+    "eur": 1112.55
+   },
+   {
+    "jahr": 2023,
+    "betrag": 15502,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sha/603486/financials/",
+    "usd": 2189.66,
+    "eur": 2025.02
+   },
+   {
+    "jahr": 2023,
+    "betrag": 7742.0,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22603486.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 1093.56,
+    "eur": 1011.34
+   },
+   {
+    "jahr": 2024,
+    "betrag": 16542,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sha/603486/financials/",
+    "usd": 2299.17,
+    "eur": 2124.14
+   },
+   {
+    "jahr": 2024,
+    "betrag": 8082.0,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22603486.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 1123.32,
+    "eur": 1037.8
+   },
+   {
+    "jahr": 2025,
+    "betrag": 19040,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sha/603486/financials/",
+    "usd": 2649.42,
+    "eur": 2344.62
+   },
+   {
+    "jahr": 2025,
+    "betrag": 10680,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22603486.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 1486.12,
+    "eur": 1315.15
+   }
+  ],
+  "gewinn": {
+   "jahr": 2025,
+   "betrag": 1758.0,
+   "waehrung": "CNY",
+   "quelle": "https://stockanalysis.com/quote/sha/603486/financials/",
+   "usd": 244.63,
+   "eur": 216.48
+  },
+  "finanzierung": null,
+  "bewertung": {
+   "betrag": 31040,
+   "waehrung": "CNY",
+   "jahr": 2026,
+   "quelle": "https://stockanalysis.com/quote/sha/603486/",
+   "usd": 4574.99,
+   "eur": 3990.74
+  },
+  "produkte": "Saugroboter Deebot, Fensterputzer Winbot, Mähroboter Goat",
+  "kurz": "Einer der ältesten und größten Saugroboter-Hersteller Chinas. Verkauft zusätzlich Staubsauger und Küchengeräte der Marke Tineco.",
+  "robot_ids": [],
+  "website": "https://www.ecovacs.com/",
+  "hinweis": "Robotik-Zahl = Sparte \"Serviceroboter\"; der Rest sind vor allem Haushaltsgeräte (Tineco).",
+  "quellen": [
+   "https://stockanalysis.com/quote/sha/603486/financials/",
+   "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FINANCE_MAINFINADATA&columns=REPORT_DATE,TOTALOPERATEREVE,PARENTNETPROFIT&filter=(SECUCODE%3D%22603486.SH%22)(REPORT_TYPE%3D%22%E5%B9%B4%E6%8A%A5%22)&pageSize=10&sortColumns=REPORT_DATE&sortTypes=-1",
+   "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22603486.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+   "https://stockanalysis.com/quote/sha/603486/"
+  ]
+ },
+ {
   "id": "edge-medical",
   "name": "Edge Medical (Jingfeng)",
   "land": "China",
@@ -2368,10 +2947,10 @@ window.ROBOT_FIRMEN = [
    "eur": 968.81
   },
   "produkte": "OP-Roboter MP1000 (mehrere Arme) und SP1000 (ein Zugang)",
-  "kurz": "Junge OP-Roboter-Firma aus Shenzhen, seit Januar 2026 an der Börse in Hongkong.",
+  "kurz": "Junge OP-Roboter-Firma aus Shenzhen, seit 2026 an der Börse in Hongkong.",
   "robot_ids": [],
   "website": "https://www.edgemed.com/",
-  "hinweis": null,
+  "hinweis": "Der Verkauf begann erst vor Kurzem, daher das schnelle Wachstum.",
   "quellen": [
    "https://stockanalysis.com/quote/hkg/2675/financials/",
    "https://stockanalysis.com/quote/hkg/2675/"
@@ -2494,6 +3073,106 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "ekso-bionics",
+  "name": "Ekso Bionics",
+  "land": "USA",
+  "stadt": "San Rafael",
+  "lat": 37.97,
+  "lon": -122.53,
+  "gegruendet": 2005,
+  "status": "übernommen",
+  "eigentuemer": "Wandercraft (Frankreich)",
+  "boerse": null,
+  "bereich": "Medizin",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [
+   {
+    "jahr": 2020,
+    "betrag": 8.88,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json",
+    "usd": 8.88,
+    "eur": 7.77
+   },
+   {
+    "jahr": 2021,
+    "betrag": 11.25,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json",
+    "usd": 11.25,
+    "eur": 9.51
+   },
+   {
+    "jahr": 2022,
+    "betrag": 12.91,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json",
+    "usd": 12.91,
+    "eur": 12.26
+   },
+   {
+    "jahr": 2023,
+    "betrag": 18.28,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json",
+    "usd": 18.28,
+    "eur": 16.91
+   },
+   {
+    "jahr": 2024,
+    "betrag": 17.93,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json",
+    "usd": 17.93,
+    "eur": 16.57
+   },
+   {
+    "jahr": 2025,
+    "betrag": 12.8,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json",
+    "usd": 12.8,
+    "eur": 11.33
+   }
+  ],
+  "gewinn": {
+   "jahr": 2025,
+   "betrag": -11.7,
+   "waehrung": "USD",
+   "quelle": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json",
+   "usd": -11.7,
+   "eur": -10.35
+  },
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Exoskelette EksoNR und Indego",
+  "kurz": "Einer der Pioniere bei Exoskeletten für die Therapie nach Schlaganfall oder Querschnittlähmung. Gehört seit Oktober 2026 zu Wandercraft.",
+  "robot_ids": [
+   "ekso-bionics-ekso"
+  ],
+  "website": "https://eksobionics.com/",
+  "hinweis": null,
+  "quellen": [
+   "https://www.wandercraft.eu/articles/wandercraft-acquires-ekso-bionics",
+   "https://en.wikipedia.org/wiki/Ekso_Bionics",
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0001549084.json"
+  ]
+ },
+ {
   "id": "elite-robots",
   "name": "Elite Robots",
   "land": "China",
@@ -2536,6 +3215,34 @@ window.ROBOT_FIRMEN = [
    "https://www.therobotreport.com/terayne-robotics-elite-robots-settle-cobot-dispute/",
    "https://www.sipac.gov.cn/kjzszx/jqhd/202603/b5bbcb080f674eeabf75e8ad5b360d1e.shtml",
    "http://jjckb.xinhuanet.com/20261008/d9f7f82b5a434d85b2de351e09b8dbd3/c.html"
+  ]
+ },
+ {
+  "id": "embodied-moxie",
+  "name": "Embodied (Moxie)",
+  "land": "USA",
+  "stadt": "Pasadena",
+  "lat": 34.15,
+  "lon": -118.14,
+  "gegruendet": null,
+  "status": "geschlossen",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Lern- und Freundschafts-Roboter Moxie",
+  "kurz": "Moxie sollte Kindern beim Lernen sozialer Fähigkeiten helfen. Ende 2024 ging der Firma das Geld aus.",
+  "robot_ids": [],
+  "website": "https://moxierobot.com/",
+  "hinweis": "Kein Umsatz veröffentlicht. Der genaue Firmensitz ist nicht sicher belegt.",
+  "quellen": [
+   "https://www.axios.com/2024/12/10/moxie-kids-robot-shuts-down"
   ]
  },
  {
@@ -3650,6 +4357,37 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "groove-x",
+  "name": "GROOVE X",
+  "land": "Japan",
+  "stadt": "Tokio",
+  "lat": 35.69,
+  "lon": 139.79,
+  "gegruendet": 2015,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": 288,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Kuschel-Roboter LOVOT",
+  "kurz": "Der LOVOT kann nichts arbeiten, sondern soll geliebt werden: Er ist warm, sucht Nähe und erkennt seine Menschen.",
+  "robot_ids": [
+   "groove-x-lovot"
+  ],
+  "website": "https://groove-x.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz. Mitarbeiterzahl einschließlich Aushilfen.",
+  "quellen": [
+   "https://groove-x.com/about/",
+   "https://lovot.life/en/technology/"
+  ]
+ },
+ {
   "id": "hai-robotics",
   "name": "Hai Robotics",
   "land": "China",
@@ -4057,6 +4795,106 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "hiwonder",
+  "name": "Hiwonder",
+  "land": "China",
+  "stadt": "Shenzhen",
+  "lat": 22.54,
+  "lon": 114.06,
+  "gegruendet": null,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Bausatz-Roboter TonyPi, PuppyPi, JetArm, Servomotoren",
+  "kurz": "Verkauft günstige Roboter-Bausätze mit Raspberry Pi oder NVIDIA Jetson für Bastler, Schulen und Universitäten.",
+  "robot_ids": [
+   "hiwonder-tonypi"
+  ],
+  "website": "https://www.hiwonder.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz.",
+  "quellen": [
+   "https://www.hiwonder.com/pages/about-us"
+  ]
+ },
+ {
+  "id": "hocoma",
+  "name": "Hocoma (DIH)",
+  "land": "Schweiz",
+  "stadt": "Volketswil",
+  "lat": 47.39,
+  "lon": 8.69,
+  "gegruendet": 1999,
+  "status": "aktiv",
+  "eigentuemer": "DIH Holding US",
+  "boerse": null,
+  "bereich": "Medizin",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [
+   {
+    "jahr": 2023,
+    "betrag": 54.06,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001883788.json",
+    "usd": 54.06,
+    "eur": 50.0
+   },
+   {
+    "jahr": 2024,
+    "betrag": 64.47,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001883788.json",
+    "usd": 64.47,
+    "eur": 59.56
+   },
+   {
+    "jahr": 2025,
+    "betrag": 62.86,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001883788.json",
+    "usd": 62.86,
+    "eur": 55.63
+   }
+  ],
+  "gewinn": {
+   "jahr": 2025,
+   "betrag": -8.68,
+   "waehrung": "USD",
+   "quelle": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001883788.json",
+   "usd": -8.68,
+   "eur": -7.68
+  },
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Reha-Roboter Lokomat, Armeo, Erigo",
+  "kurz": "Weltweit bekannt durch den Gangtrainer Lokomat, mit dem Menschen nach Schlaganfall oder Unfall das Gehen üben.",
+  "robot_ids": [
+   "hocoma-lokomat"
+  ],
+  "website": "https://www.hocoma.com/",
+  "hinweis": "Umsatz und Verlust gelten für den Mutterkonzern DIH (Hocoma und Motek zusammen), Geschäftsjahr endet im März. DIH flog im November 2025 von der Börse NASDAQ und meldete, den Betrieb auszusetzen; Hocoma bietet seine Geräte 2026 weiter an. Wem Hocoma heute genau gehört, ist nicht sicher.",
+  "quellen": [
+   "https://www.hocoma.com/about-us/",
+   "https://www.sec.gov/Archives/edgar/data/1883788/000149315225020954/form8-k.htm",
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0001883788.json"
+  ]
+ },
+ {
   "id": "honda",
   "name": "Honda (ASIMO)",
   "land": "Japan",
@@ -4228,6 +5066,143 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "husqvarna",
+  "name": "Husqvarna Group",
+  "land": "Schweden",
+  "stadt": "Stockholm",
+  "lat": 59.33,
+  "lon": 18.07,
+  "gegruendet": 1689,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": "Stockholm: HUSQ B",
+  "bereich": "Haushalt",
+  "robotik_anteil": "teil",
+  "mitarbeiter": 11565,
+  "mitarbeiter_jahr": 2026,
+  "umsaetze": [
+   {
+    "jahr": 2020,
+    "betrag": 41943,
+    "waehrung": "SEK",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://www.husqvarnagroup.com/sites/husqvarna/files/pr/202203162196-1.pdf",
+    "usd": 4574.72,
+    "eur": 4005.19
+   },
+   {
+    "jahr": 2021,
+    "betrag": 47059,
+    "waehrung": "SEK",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sto/HUSQ.B/financials/",
+    "usd": 5486.14,
+    "eur": 4638.66
+   },
+   {
+    "jahr": 2022,
+    "betrag": 54037,
+    "waehrung": "SEK",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sto/HUSQ.B/financials/",
+    "usd": 5358.96,
+    "eur": 5089.23
+   },
+   {
+    "jahr": 2022,
+    "betrag": 6300,
+    "waehrung": "SEK",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://www.husqvarnagroup.com/sites/husqvarna/files/pr/202403273234-1.pdf",
+    "usd": 624.78,
+    "eur": 593.34
+   },
+   {
+    "jahr": 2023,
+    "betrag": 53261,
+    "waehrung": "SEK",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sto/HUSQ.B/financials/",
+    "usd": 5019.74,
+    "eur": 4642.32
+   },
+   {
+    "jahr": 2023,
+    "betrag": 8100,
+    "waehrung": "SEK",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://www.husqvarnagroup.com/sites/husqvarna/files/pr/202403273234-1.pdf",
+    "usd": 763.41,
+    "eur": 706.01
+   },
+   {
+    "jahr": 2024,
+    "betrag": 48352,
+    "waehrung": "SEK",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sto/HUSQ.B/financials/",
+    "usd": 4578.89,
+    "eur": 4230.31
+   },
+   {
+    "jahr": 2024,
+    "betrag": 7200,
+    "waehrung": "SEK",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://www.husqvarnagroup.com/sites/husqvarna/files/pr/202504073721-1.pdf",
+    "usd": 681.83,
+    "eur": 629.93
+   },
+   {
+    "jahr": 2025,
+    "betrag": 46613,
+    "waehrung": "SEK",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sto/HUSQ.B/financials/",
+    "usd": 4762.45,
+    "eur": 4214.56
+   }
+  ],
+  "gewinn": {
+   "jahr": 2025,
+   "betrag": 1768.0,
+   "waehrung": "SEK",
+   "quelle": "https://stockanalysis.com/quote/sto/HUSQ.B/financials/",
+   "usd": 180.64,
+   "eur": 159.86
+  },
+  "finanzierung": null,
+  "bewertung": {
+   "betrag": 18640,
+   "waehrung": "SEK",
+   "jahr": 2026,
+   "quelle": "https://stockanalysis.com/quote/sto/HUSQ.B/",
+   "usd": 1950.3,
+   "eur": 1701.24
+  },
+  "produkte": "Mähroboter Automower, Profi-Mähroboter CEORA",
+  "kurz": "Nach eigenen Angaben Weltmarktführer bei Mährobotern. Baut auch Motorsägen und Gartengeräte (Gardena).",
+  "robot_ids": [],
+  "website": "https://www.husqvarnagroup.com/",
+  "hinweis": "Robotik-Zahl = Verkauf von Mährobotern laut Geschäftsbericht (gerundet). Für 2025 wurde dort keine Mähroboter-Zahl gefunden.",
+  "quellen": [
+   "https://stockanalysis.com/quote/sto/HUSQ.B/financials/",
+   "https://www.husqvarnagroup.com/sites/husqvarna/files/pr/202203162196-1.pdf",
+   "https://www.husqvarnagroup.com/sites/husqvarna/files/pr/202403273234-1.pdf",
+   "https://www.husqvarnagroup.com/sites/husqvarna/files/pr/202504073721-1.pdf",
+   "https://stockanalysis.com/quote/sto/HUSQ.B/"
+  ]
+ },
+ {
   "id": "igus",
   "name": "igus",
   "land": "Deutschland",
@@ -4384,6 +5359,74 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "intelligent-system-paro",
+  "name": "Intelligent System (PARO)",
+  "land": "Japan",
+  "stadt": "Nanto",
+  "lat": 36.56,
+  "lon": 136.88,
+  "gegruendet": null,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Medizin",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Therapie-Robbe PARO",
+  "kurz": "Verkauft die Roboter-Robbe PARO, die Menschen mit Demenz beruhigt. Entwickelt wurde sie am Institut AIST von Takanori Shibata.",
+  "robot_ids": [
+   "paro"
+  ],
+  "website": "http://www.paro.jp/english/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz. PARO wird seit 2004 verkauft. Der genaue Firmensitz ist nicht sicher belegt.",
+  "quellen": [
+   "https://en.wikipedia.org/wiki/Paro_(robot)",
+   "https://robotsguide.com/robots/paro"
+  ]
+ },
+ {
+  "id": "intuition-robotics",
+  "name": "Intuition Robotics",
+  "land": "Israel",
+  "stadt": "Ramat Gan",
+  "lat": 32.07,
+  "lon": 34.82,
+  "gegruendet": 2016,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Service",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": {
+   "betrag": 83,
+   "waehrung": "USD",
+   "jahr": 2023,
+   "art": "gesamt eingesammelt",
+   "quelle": "https://techcrunch.com/2023/08/29/eldercare-robot-elliq-nabs-another-25-million-in-funding/",
+   "usd": 83.0,
+   "eur": 76.76
+  },
+  "bewertung": null,
+  "produkte": "ElliQ (Begleit-Roboter für ältere Menschen)",
+  "kurz": "ElliQ spricht mit älteren Menschen, erinnert an Medikamente und hilft gegen Einsamkeit.",
+  "robot_ids": [],
+  "website": "https://elliq.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz.",
+  "quellen": [
+   "https://www.therobotreport.com/nysofa-expands-partnership-intuition-robotics-bring-elliq-more-seniors/",
+   "https://techcrunch.com/2023/08/29/eldercare-robot-elliq-nabs-another-25-million-in-funding/"
+  ]
+ },
+ {
   "id": "intuitive-surgical",
   "name": "Intuitive Surgical",
   "land": "USA",
@@ -4491,6 +5534,97 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "irobot",
+  "name": "iRobot",
+  "land": "USA",
+  "stadt": "Bedford (Massachusetts)",
+  "lat": 42.49,
+  "lon": -71.28,
+  "gegruendet": 1990,
+  "status": "übernommen",
+  "eigentuemer": "Shenzhen Picea Robotics (China)",
+  "boerse": null,
+  "bereich": "Haushalt",
+  "robotik_anteil": "rein",
+  "mitarbeiter": 541,
+  "mitarbeiter_jahr": 2024,
+  "umsaetze": [
+   {
+    "jahr": 2020,
+    "betrag": 1430.0,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/stocks/irbt/financials/",
+    "usd": 1430.0,
+    "eur": 1251.97
+   },
+   {
+    "jahr": 2021,
+    "betrag": 1565.0,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/stocks/irbt/financials/",
+    "usd": 1565.0,
+    "eur": 1323.24
+   },
+   {
+    "jahr": 2022,
+    "betrag": 1183.0,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/stocks/irbt/financials/",
+    "usd": 1183.0,
+    "eur": 1123.46
+   },
+   {
+    "jahr": 2023,
+    "betrag": 890.6,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/stocks/irbt/financials/",
+    "usd": 890.6,
+    "eur": 823.64
+   },
+   {
+    "jahr": 2024,
+    "betrag": 681.9,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/stocks/irbt/financials/",
+    "usd": 681.9,
+    "eur": 629.99
+   }
+  ],
+  "gewinn": {
+   "jahr": 2024,
+   "betrag": -145.5,
+   "waehrung": "USD",
+   "quelle": "https://stockanalysis.com/stocks/irbt/financials/",
+   "usd": -145.5,
+   "eur": -134.42
+  },
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Saugroboter Roomba, Wischroboter Braava",
+  "kurz": "Machte mit dem Roomba den Saugroboter weltweit bekannt. Meldete im Dezember 2025 Insolvenz an und gehört seit Januar 2026 dem chinesischen Hersteller Picea.",
+  "robot_ids": [
+   "irobot-roomba"
+  ],
+  "website": "https://www.irobot.com/",
+  "hinweis": "Seit der Übernahme gibt es keine öffentlichen Zahlen mehr; für das ganze Jahr 2025 wurde kein Abschluss gefunden.",
+  "quellen": [
+   "https://www.therobotreport.com/irobot-emerges-from-chapter-11-picea-u-s-subsidiary/",
+   "https://www.therobotreport.com/irobot-to-enter-chapter-11-acquired-chinese-creditor/",
+   "https://stockanalysis.com/stocks/irbt/financials/",
+   "https://data.sec.gov/api/xbrl/companyfacts/CIK0001159167.json"
+  ]
+ },
+ {
   "id": "jaka",
   "name": "JAKA Robotics",
   "land": "China",
@@ -4544,6 +5678,45 @@ window.ROBOT_FIRMEN = [
    "https://wallstreetcn.com/articles/3752787",
    "https://www.therobotreport.com/teradyne-robotics-sues-jaka-over-3-universal-robots-patents/",
    "https://m.21jingji.com/article/20260107/herald/656baba081881a289879a083954703da_zaker.html"
+  ]
+ },
+ {
+  "id": "jibo",
+  "name": "Jibo",
+  "land": "USA",
+  "stadt": "Boston",
+  "lat": 42.35,
+  "lon": -71.05,
+  "gegruendet": 2012,
+  "status": "geschlossen",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": {
+   "betrag": 73,
+   "waehrung": "USD",
+   "jahr": 2018,
+   "art": "gesamt eingesammelt",
+   "quelle": "https://www.therobotreport.com/jibo-social-robot-analyzing-what-went-wrong/",
+   "usd": 73.0,
+   "eur": 61.81
+  },
+  "bewertung": null,
+  "produkte": "Sozialer Tischroboter Jibo",
+  "kurz": "Jibo war einer der ersten sozialen Roboter für die Familie, verlor aber gegen billige Sprachassistenten wie Alexa.",
+  "robot_ids": [
+   "jibo"
+  ],
+  "website": "https://web.archive.org/web/20180105094416/https://www.jibo.com/",
+  "hinweis": "Ende 2018 geschlossen. Kein Umsatz veröffentlicht. Die Rechte liegen seit 2020 beim japanischen Konzern NTT.",
+  "quellen": [
+   "https://robotsguide.com/robots/jibo",
+   "https://www.therobotreport.com/jibo-social-robot-analyzing-what-went-wrong/"
   ]
  },
  {
@@ -4845,6 +6018,36 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "keyi-technology",
+  "name": "KEYi Technology",
+  "land": "China",
+  "stadt": "Shenzhen",
+  "lat": 22.54,
+  "lon": 114.06,
+  "gegruendet": null,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Haustier-Roboter Loona, Baukasten ClicBot",
+  "kurz": "Baut den kleinen Haustier-Roboter Loona mit Gesicht, Kamera und KI-Sprache.",
+  "robot_ids": [
+   "keyi-loona"
+  ],
+  "website": "https://keyirobot.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz.",
+  "quellen": [
+   "https://keyirobot.com/products/loona"
+  ]
+ },
+ {
   "id": "knapp",
   "name": "KNAPP",
   "land": "Österreich",
@@ -4971,6 +6174,36 @@ window.ROBOT_FIRMEN = [
    "https://en.wikipedia.org/wiki/Knightscope",
    "https://stockanalysis.com/stocks/kscp/financials/",
    "https://data.sec.gov/api/xbrl/companyfacts/CIK0001600983.json"
+  ]
+ },
+ {
+  "id": "kondo-kagaku",
+  "name": "Kondo Kagaku",
+  "land": "Japan",
+  "stadt": "Tokio",
+  "lat": 35.74,
+  "lon": 139.78,
+  "gegruendet": 1964,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "teil",
+  "mitarbeiter": 24,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Humanoide Bausätze KHR, Servomotoren",
+  "kurz": "Traditionsfirma für Fernsteuerungen. Ihre KHR-Bausätze sind Klassiker im japanischen Roboter-Kampfsport.",
+  "robot_ids": [
+   "kondo-khr"
+  ],
+  "website": "https://kondo-robot.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz.",
+  "quellen": [
+   "https://en.wikipedia.org/wiki/Kondo_Kagaku"
   ]
  },
  {
@@ -5167,6 +6400,107 @@ window.ROBOT_FIRMEN = [
    "https://emweb.securities.eastmoney.com/pc_hsf10/pages/index.html?type=web&code=SH688017",
    "https://stockanalysis.com/quote/sha/688017/",
    "https://stockanalysis.com/quote/sha/688017/market-cap/"
+  ]
+ },
+ {
+  "id": "lego",
+  "name": "LEGO Group",
+  "land": "Dänemark",
+  "stadt": "Billund",
+  "lat": 55.73,
+  "lon": 9.11,
+  "gegruendet": 1932,
+  "status": "aktiv",
+  "eigentuemer": "KIRKBI (75 %) und LEGO Stiftung (25 %)",
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "teil",
+  "mitarbeiter": 33801,
+  "mitarbeiter_jahr": 2025,
+  "umsaetze": [
+   {
+    "jahr": 2020,
+    "betrag": 43656,
+    "waehrung": "DKK",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://www.lego.com/cdn/cs/aboutus/assets/blt1cdf90a38318ef56/the_LEGO_Group_Annual_Report_2024.pdf",
+    "usd": 6689.85,
+    "eur": 5856.98
+   },
+   {
+    "jahr": 2021,
+    "betrag": 55294,
+    "waehrung": "DKK",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://www.lego.com/cdn/cs/aboutus/assets/blt1cdf90a38318ef56/the_LEGO_Group_Annual_Report_2024.pdf",
+    "usd": 8793.4,
+    "eur": 7435.03
+   },
+   {
+    "jahr": 2022,
+    "betrag": 64647,
+    "waehrung": "DKK",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://www.lego.com/cdn/cs/aboutus/assets/blt1cdf90a38318ef56/the_LEGO_Group_Annual_Report_2024.pdf",
+    "usd": 9150.78,
+    "eur": 8690.2
+   },
+   {
+    "jahr": 2023,
+    "betrag": 65914,
+    "waehrung": "DKK",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://www.lego.com/cdn/cs/aboutus/assets/blt1cdf90a38318ef56/the_LEGO_Group_Annual_Report_2024.pdf",
+    "usd": 9565.44,
+    "eur": 8846.24
+   },
+   {
+    "jahr": 2024,
+    "betrag": 74325,
+    "waehrung": "DKK",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://www.lego.com/cdn/cs/aboutus/assets/blt1cdf90a38318ef56/the_LEGO_Group_Annual_Report_2024.pdf",
+    "usd": 10785.3,
+    "eur": 9964.25
+   },
+   {
+    "jahr": 2025,
+    "betrag": 83530,
+    "waehrung": "DKK",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://www.lego.com/cdn/cs/aboutus/assets/blte543dd46714c9226/The_LEGO_Group_2025_Annual_Report.pdf",
+    "usd": 12646.44,
+    "eur": 11191.54
+   }
+  ],
+  "gewinn": {
+   "jahr": 2025,
+   "betrag": 16700,
+   "waehrung": "DKK",
+   "quelle": "https://jaysbrickblog.com/news/the-lego-groups-2025-financial-results-deliver-its-most-profitable-year-ever/",
+   "usd": 2528.38,
+   "eur": 2237.5
+  },
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Mindstorms (bis 2022), LEGO Education SPIKE",
+  "kurz": "Größter Spielzeughersteller der Welt. Mit Mindstorms haben seit 1998 Millionen Kinder ihren ersten Roboter gebaut.",
+  "robot_ids": [
+   "lego-mindstorms"
+  ],
+  "website": "https://www.lego.com/",
+  "hinweis": "Zahl gilt für den ganzen Konzern. Robotik ist nur ein sehr kleiner Teil; Mindstorms endete 2022, das Ende von SPIKE wurde im Januar 2026 angekündigt.",
+  "quellen": [
+   "https://en.wikipedia.org/wiki/The_Lego_Group",
+   "https://en.wikipedia.org/wiki/Lego_Mindstorms",
+   "https://www.lego.com/cdn/cs/aboutus/assets/blt1cdf90a38318ef56/the_LEGO_Group_Annual_Report_2024.pdf",
+   "https://www.lego.com/cdn/cs/aboutus/assets/blte543dd46714c9226/The_LEGO_Group_2025_Annual_Report.pdf"
   ]
  },
  {
@@ -5528,6 +6862,188 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "makeblock",
+  "name": "Makeblock (heute xTool)",
+  "land": "China",
+  "stadt": "Shenzhen",
+  "lat": 22.54,
+  "lon": 114.06,
+  "gegruendet": 2012,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "teil",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [
+   {
+    "jahr": 2023,
+    "betrag": 1457,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://eu.36kr.com/en/p/3637407225070601",
+    "usd": 205.8,
+    "eur": 190.33
+   },
+   {
+    "jahr": 2024,
+    "betrag": 2476,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://eu.36kr.com/en/p/3637407225070601",
+    "usd": 344.14,
+    "eur": 317.94
+   }
+  ],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": {
+   "betrag": 1100,
+   "waehrung": "USD",
+   "jahr": 2025,
+   "quelle": "https://eu.36kr.com/en/p/3637407225070601",
+   "usd": 1100.0,
+   "eur": 973.45
+  },
+  "produkte": "Lernroboter mBot, Lasergeräte xTool",
+  "kurz": "Machte mit den mBot-Bausätzen Programmieren für Schüler greifbar. Heute verdient die Firma ihr Geld vor allem mit Lasergeräten der Marke xTool.",
+  "robot_ids": [
+   "makeblock-mbot2"
+  ],
+  "website": "https://www.makeblock.com/",
+  "hinweis": "Der Umsatz gilt für xTool und stammt fast ganz aus Lasergeräten, nicht aus Robotern (Zahlen aus dem Börsenantrag).",
+  "quellen": [
+   "https://kr-asia.com/xtool-avoids-collapse-but-faces-a-difficult-path-to-growth",
+   "https://en.wikipedia.org/wiki/Makeblock",
+   "https://eu.36kr.com/en/p/3637407225070601"
+  ]
+ },
+ {
+  "id": "mammotion",
+  "name": "Mammotion",
+  "land": "China",
+  "stadt": "Shenzhen",
+  "lat": 22.54,
+  "lon": 114.06,
+  "gegruendet": 2016,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Haushalt",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Mähroboter LUBA und YUKA, Poolroboter SPINO",
+  "kurz": "Baut Mähroboter ohne Begrenzungskabel, auch mit Allradantrieb für steile Gärten.",
+  "robot_ids": [],
+  "website": "https://mammotion.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz. Der genaue Firmensitz ist nicht sicher belegt.",
+  "quellen": [
+   "https://us.mammotion.com/pages/about-us"
+  ]
+ },
+ {
+  "id": "maytronics",
+  "name": "Maytronics",
+  "land": "Israel",
+  "stadt": "Kibbuz Jizre'el",
+  "lat": 32.56,
+  "lon": 35.32,
+  "gegruendet": 1983,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": "Tel Aviv: MTRN",
+  "bereich": "Haushalt",
+  "robotik_anteil": "rein",
+  "mitarbeiter": 1068,
+  "mitarbeiter_jahr": 2025,
+  "umsaetze": [
+   {
+    "jahr": 2021,
+    "betrag": 1409.0,
+    "waehrung": "ILS",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/tlv/MTRN/financials/",
+    "usd": 436.44,
+    "eur": 369.02
+   },
+   {
+    "jahr": 2022,
+    "betrag": 1787.0,
+    "waehrung": "ILS",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/tlv/MTRN/financials/",
+    "usd": 532.4,
+    "eur": 505.6
+   },
+   {
+    "jahr": 2023,
+    "betrag": 1890.0,
+    "waehrung": "ILS",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/tlv/MTRN/financials/",
+    "usd": 513.1,
+    "eur": 474.52
+   },
+   {
+    "jahr": 2024,
+    "betrag": 1626.0,
+    "waehrung": "ILS",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/tlv/MTRN/financials/",
+    "usd": 439.39,
+    "eur": 405.94
+   },
+   {
+    "jahr": 2025,
+    "betrag": 1406.0,
+    "waehrung": "ILS",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/tlv/MTRN/financials/",
+    "usd": 408.41,
+    "eur": 361.43
+   }
+  ],
+  "gewinn": {
+   "jahr": 2025,
+   "betrag": -227.8,
+   "waehrung": "ILS",
+   "quelle": "https://stockanalysis.com/quote/tlv/MTRN/financials/",
+   "usd": -66.17,
+   "eur": -58.56
+  },
+  "finanzierung": null,
+  "bewertung": {
+   "betrag": 357.8,
+   "waehrung": "ILS",
+   "jahr": 2026,
+   "quelle": "https://stockanalysis.com/quote/tlv/MTRN/",
+   "usd": 116.51,
+   "eur": 101.63
+  },
+  "produkte": "Poolroboter Dolphin",
+  "kurz": "Pionier der Poolroboter mit der Marke Dolphin. Leidet seit 2023 unter billigerer Konkurrenz aus China.",
+  "robot_ids": [],
+  "website": "https://www.maytronics.com/",
+  "hinweis": null,
+  "quellen": [
+   "https://stockanalysis.com/quote/tlv/MTRN/financials/",
+   "https://stockanalysis.com/quote/tlv/MTRN/"
+  ]
+ },
+ {
   "id": "mech-mind",
   "name": "Mech-Mind Robotics",
   "land": "China",
@@ -5600,6 +7116,37 @@ window.ROBOT_FIRMEN = [
    "https://stockanalysis.com/quote/hkg/9615/financials/",
    "https://stockanalysis.com/quote/hkg/9615/",
    "https://stockanalysis.com/quote/hkg/9615/market-cap/"
+  ]
+ },
+ {
+  "id": "medicaroid",
+  "name": "Medicaroid",
+  "land": "Japan",
+  "stadt": "Kobe",
+  "lat": 34.69,
+  "lon": 135.2,
+  "gegruendet": 2013,
+  "status": "aktiv",
+  "eigentuemer": "Kawasaki Heavy Industries und Sysmex",
+  "boerse": null,
+  "bereich": "Medizin",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "OP-Roboter hinotori",
+  "kurz": "Gemeinschaftsfirma von Kawasaki Heavy Industries und Sysmex. hinotori ist der erste OP-Roboter aus Japan.",
+  "robot_ids": [
+   "medicaroid-hinotori"
+  ],
+  "website": "https://www.medicaroid.com/en/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz.",
+  "quellen": [
+   "https://www.wikidata.org/wiki/Q104481065",
+   "https://www.medicaroid.com/en/product/hinotori/"
   ]
  },
  {
@@ -5717,6 +7264,37 @@ window.ROBOT_FIRMEN = [
    "https://stockanalysis.com/stocks/mdt/financials/",
    "https://data.sec.gov/api/xbrl/companyfacts/CIK0001613103.json",
    "https://stockanalysis.com/stocks/mdt/"
+  ]
+ },
+ {
+  "id": "megabots",
+  "name": "MegaBots",
+  "land": "USA",
+  "stadt": "Hayward (Kalifornien)",
+  "lat": 37.67,
+  "lon": -122.08,
+  "gegruendet": 2014,
+  "status": "insolvent",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Riesige Kampfroboter Mark II und Eagle Prime",
+  "kurz": "Baute riesige begehbare Kampfroboter und trat 2017 gegen den japanischen Roboter Kuratas an. 2019 war die Firma pleite.",
+  "robot_ids": [
+   "megabots-eagle-prime"
+  ],
+  "website": "https://www.megabots.com/",
+  "hinweis": "Kein Umsatz veröffentlicht. Die Webseite ist noch online.",
+  "quellen": [
+   "https://techcrunch.com/2019/09/24/megabots-calls-it-a-day-puts-fighting-robot-up-for-sale-on-ebay/",
+   "https://en.wikipedia.org/wiki/MegaBots"
   ]
  },
  {
@@ -6096,6 +7674,43 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "moon-surgical",
+  "name": "Moon Surgical",
+  "land": "Frankreich",
+  "stadt": "Paris",
+  "lat": 48.86,
+  "lon": 2.35,
+  "gegruendet": 2019,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Medizin",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": {
+   "betrag": 55.4,
+   "waehrung": "USD",
+   "jahr": 2023,
+   "art": "letzte bekannte Runde (Serie B)",
+   "quelle": "https://www.therobotreport.com/moon-surgical-picks-up-ce-mark-for-updated-maestro-surgical-robot/",
+   "usd": 55.4,
+   "eur": 51.23
+  },
+  "bewertung": null,
+  "produkte": "Maestro (Assistenz-Roboter für Bauch-Operationen)",
+  "kurz": "Maestro hält Kamera und Instrumente bei Schlüsselloch-Operationen, während der Chirurg selbst am Tisch arbeitet.",
+  "robot_ids": [],
+  "website": "https://www.moonsurgical.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz.",
+  "quellen": [
+   "https://recherche-entreprises.api.gouv.fr/search?per_page=3&q=moon%20surgical",
+   "https://www.therobotreport.com/moon-surgical-picks-up-ce-mark-for-updated-maestro-surgical-robot/"
+  ]
+ },
+ {
   "id": "mujin",
   "name": "Mujin",
   "land": "Japan",
@@ -6414,6 +8029,113 @@ window.ROBOT_FIRMEN = [
    "https://stockanalysis.com/quote/tyo/6474/financials/",
    "https://stockanalysis.com/quote/tyo/6474/",
    "https://stockanalysis.com/quote/tyo/6474/market-cap/"
+  ]
+ },
+ {
+  "id": "narwal",
+  "name": "Narwal Robotics",
+  "land": "China",
+  "stadt": "Shenzhen",
+  "lat": 22.54,
+  "lon": 114.06,
+  "gegruendet": null,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Haushalt",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": {
+   "betrag": 100,
+   "waehrung": "USD",
+   "jahr": 2025,
+   "art": "letzte bekannte Runde",
+   "quelle": "https://eu.36kr.com/en/p/4124633834034822",
+   "usd": 100.0,
+   "eur": 88.5
+  },
+  "bewertung": {
+   "betrag": 10000,
+   "waehrung": "CNY",
+   "jahr": 2025,
+   "quelle": "https://eu.36kr.com/en/p/4124633834034822",
+   "usd": 1391.5,
+   "eur": 1231.42
+  },
+  "produkte": "Saug- und Wischroboter (Freo, Flow)",
+  "kurz": "Bekannt für Wischroboter, die ihre Tücher selbst waschen. Zu den Geldgebern gehört Tencent.",
+  "robot_ids": [],
+  "website": "https://www.narwal.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz. Bewertung laut Firmenchef über 10 Mrd. Yuan.",
+  "quellen": [
+   "https://eu.36kr.com/en/p/4124633834034822"
+  ]
+ },
+ {
+  "id": "neato-robotics",
+  "name": "Neato Robotics",
+  "land": "USA",
+  "stadt": "San José",
+  "lat": 37.34,
+  "lon": -121.89,
+  "gegruendet": 2005,
+  "status": "geschlossen",
+  "eigentuemer": "Vorwerk (Deutschland)",
+  "boerse": null,
+  "bereich": "Haushalt",
+  "robotik_anteil": "rein",
+  "mitarbeiter": 98,
+  "mitarbeiter_jahr": 2023,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Saugroboter Botvac und D-Reihe",
+  "kurz": "Früher einer der stärksten Rivalen von iRobot. Der deutsche Besitzer Vorwerk schloss die Firma 2023.",
+  "robot_ids": [],
+  "website": "https://neatorobotics.com/",
+  "hinweis": "Neato hat als Tochter von Vorwerk keinen eigenen Umsatz veröffentlicht.",
+  "quellen": [
+   "https://www.therobotreport.com/vorwerk-group-closing-robot-vacuum-maker-neato-robotics/"
+  ]
+ },
+ {
+  "id": "neocis",
+  "name": "Neocis",
+  "land": "USA",
+  "stadt": "Miami",
+  "lat": 25.76,
+  "lon": -80.19,
+  "gegruendet": null,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Medizin",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": {
+   "betrag": 20,
+   "waehrung": "USD",
+   "jahr": 2024,
+   "art": "letzte bekannte Runde",
+   "quelle": "https://www.therobotreport.com/neocis-brings-in-20m-for-robotic-dental-surgeries/",
+   "usd": 20.0,
+   "eur": 18.48
+  },
+  "bewertung": null,
+  "produkte": "Yomi (Roboter für Zahnimplantate)",
+  "kurz": "Baut mit Yomi einen Roboter, der Zahnärzte beim Bohren für Implantate führt.",
+  "robot_ids": [],
+  "website": "https://www.neocis.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz.",
+  "quellen": [
+   "https://www.therobotreport.com/neocis-brings-in-20m-for-robotic-dental-surgeries/"
   ]
  },
  {
@@ -7252,6 +8974,36 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "petoi",
+  "name": "Petoi",
+  "land": "USA",
+  "stadt": "Mountain View",
+  "lat": 37.39,
+  "lon": -122.08,
+  "gegruendet": 2017,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Roboterhund Bittle X, Roboterkatze Nybble, Quaddle",
+  "kurz": "Kleine Firma mit offenen Roboter-Tieren zum Selberbauen und Programmieren, bekannt durch Kickstarter.",
+  "robot_ids": [
+   "petoi-bittle-x"
+  ],
+  "website": "https://www.petoi.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz.",
+  "quellen": [
+   "https://www.petoi.com/pages/about"
+  ]
+ },
+ {
   "id": "physical-intelligence",
   "name": "Physical Intelligence",
   "land": "USA",
@@ -7393,7 +9145,7 @@ window.ROBOT_FIRMEN = [
   "kurz": "Entwickelt Roboter, die Prostatagewebe mit einem Wasserstrahl entfernen. Eine der am schnellsten wachsenden OP-Roboter-Firmen.",
   "robot_ids": [],
   "website": "https://www.procept-biorobotics.com/",
-  "hinweis": null,
+  "hinweis": "2020 war der Verkauf in den USA erst im Aufbau, daher der große Sprung 2021.",
   "quellen": [
    "https://stockanalysis.com/stocks/prct/financials/",
    "https://data.sec.gov/api/xbrl/companyfacts/CIK0001588978.json",
@@ -7464,6 +9216,53 @@ window.ROBOT_FIRMEN = [
    "https://www.dealstreetasia.com/stories/meituan-hsg-pudu-robotics-504775",
    "https://news.qq.com/rain/a/20261224A0DY1E00",
    "https://autonews.gasgoo.com/articles/icv/seeds-pudu-robotics-closes-nearly-1-billion-yuan-funding-round-valuation-exceeds-10-billion-yuan-2047305274711334912"
+  ]
+ },
+ {
+  "id": "quantum-surgical",
+  "name": "Quantum Surgical",
+  "land": "Frankreich",
+  "stadt": "Montpellier",
+  "lat": 43.61,
+  "lon": 3.88,
+  "gegruendet": 2016,
+  "status": "übernommen",
+  "eigentuemer": "Precision IO",
+  "boerse": null,
+  "bereich": "Medizin",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [
+   {
+    "jahr": 2024,
+    "betrag": 2.08,
+    "waehrung": "EUR",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://recherche-entreprises.api.gouv.fr/search?per_page=3&q=quantum%20surgical",
+    "usd": 2.25,
+    "eur": 2.08
+   }
+  ],
+  "gewinn": {
+   "jahr": 2024,
+   "betrag": -14.57,
+   "waehrung": "EUR",
+   "quelle": "https://recherche-entreprises.api.gouv.fr/search?per_page=3&q=quantum%20surgical",
+   "usd": -15.77,
+   "eur": -14.57
+  },
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Epione (Roboter für Tumor-Behandlung mit Nadeln)",
+  "kurz": "Der Roboter Epione führt Nadeln millimetergenau in Tumore, um sie zu zerstören. Die Firma gehört inzwischen zu Precision IO.",
+  "robot_ids": [],
+  "website": "https://www.quantumsurgical.com/",
+  "hinweis": null,
+  "quellen": [
+   "https://www.quantumsurgical.com/",
+   "https://recherche-entreprises.api.gouv.fr/search?per_page=3&q=quantum%20surgical"
   ]
  },
  {
@@ -7759,6 +9558,251 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "robocath",
+  "name": "Robocath",
+  "land": "Frankreich",
+  "stadt": "Rouen",
+  "lat": 49.44,
+  "lon": 1.1,
+  "gegruendet": 2009,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Medizin",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [
+   {
+    "jahr": 2025,
+    "betrag": 0.93,
+    "waehrung": "EUR",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://recherche-entreprises.api.gouv.fr/search?per_page=3&q=robocath",
+    "usd": 1.05,
+    "eur": 0.93
+   }
+  ],
+  "gewinn": {
+   "jahr": 2025,
+   "betrag": -5.9,
+   "waehrung": "EUR",
+   "quelle": "https://recherche-entreprises.api.gouv.fr/search?per_page=3&q=robocath",
+   "usd": -6.67,
+   "eur": -5.9
+  },
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "R-One+ (Roboter für Eingriffe an Herzgefäßen)",
+  "kurz": "Der Roboter R-One+ führt feine Drähte und Katheter in Herzgefäße, während der Arzt vor Röntgenstrahlung geschützt ist.",
+  "robot_ids": [],
+  "website": "https://www.robocath.com/",
+  "hinweis": null,
+  "quellen": [
+   "https://www.robocath.com/",
+   "https://recherche-entreprises.api.gouv.fr/search?per_page=3&q=robocath"
+  ]
+ },
+ {
+  "id": "roborock",
+  "name": "Roborock",
+  "land": "China",
+  "stadt": "Peking",
+  "lat": 40.07,
+  "lon": 116.3,
+  "gegruendet": 2014,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": "Shanghai: 688169",
+  "bereich": "Haushalt",
+  "robotik_anteil": "teil",
+  "mitarbeiter": 3427,
+  "mitarbeiter_jahr": 2026,
+  "umsaetze": [
+   {
+    "jahr": 2020,
+    "betrag": 4530.4,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FINANCE_MAINFINADATA&columns=REPORT_DATE,TOTALOPERATEREVE,PARENTNETPROFIT&filter=(SECUCODE%3D%22688169.SH%22)(REPORT_TYPE%3D%22%E5%B9%B4%E6%8A%A5%22)&pageSize=10&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 657.04,
+    "eur": 575.24
+   },
+   {
+    "jahr": 2020,
+    "betrag": 4415.9,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22688169.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 640.44,
+    "eur": 560.71
+   },
+   {
+    "jahr": 2021,
+    "betrag": 5837.0,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sha/688169/financials/",
+    "usd": 905.14,
+    "eur": 765.32
+   },
+   {
+    "jahr": 2021,
+    "betrag": 5605.2,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22688169.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 869.2,
+    "eur": 734.93
+   },
+   {
+    "jahr": 2022,
+    "betrag": 6629.0,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sha/688169/financials/",
+    "usd": 986.33,
+    "eur": 936.68
+   },
+   {
+    "jahr": 2022,
+    "betrag": 6346.1,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22688169.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 944.24,
+    "eur": 896.71
+   },
+   {
+    "jahr": 2023,
+    "betrag": 8654.0,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sha/688169/financials/",
+    "usd": 1222.38,
+    "eur": 1130.47
+   },
+   {
+    "jahr": 2023,
+    "betrag": 8085.4,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22688169.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 1142.06,
+    "eur": 1056.19
+   },
+   {
+    "jahr": 2024,
+    "betrag": 11945,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sha/688169/financials/",
+    "usd": 1660.24,
+    "eur": 1533.85
+   },
+   {
+    "jahr": 2024,
+    "betrag": 10848,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22688169.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 1507.76,
+    "eur": 1392.98
+   },
+   {
+    "jahr": 2025,
+    "betrag": 18695,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sha/688169/financials/",
+    "usd": 2601.41,
+    "eur": 2302.13
+   },
+   {
+    "jahr": 2025,
+    "betrag": 15173,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22688169.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 2111.32,
+    "eur": 1868.43
+   }
+  ],
+  "gewinn": {
+   "jahr": 2025,
+   "betrag": 1363.0,
+   "waehrung": "CNY",
+   "quelle": "https://stockanalysis.com/quote/sha/688169/financials/",
+   "usd": 189.66,
+   "eur": 167.84
+  },
+  "finanzierung": null,
+  "bewertung": {
+   "betrag": 41050,
+   "waehrung": "CNY",
+   "jahr": 2026,
+   "quelle": "https://stockanalysis.com/quote/sha/688169/",
+   "usd": 6050.36,
+   "eur": 5277.7
+  },
+  "produkte": "Saug- und Wischroboter (S-, Q- und Saros-Reihe), Mähroboter",
+  "kurz": "Einer der größten Saugroboter-Hersteller der Welt. Der Saros Z70 hat sogar einen kleinen Greifarm.",
+  "robot_ids": [
+   "roborock-saros-z70"
+  ],
+  "website": "https://www.roborock.com/",
+  "hinweis": "Robotik-Zahl = nur Saugroboter und Zubehör.",
+  "quellen": [
+   "https://stockanalysis.com/quote/sha/688169/financials/",
+   "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FINANCE_MAINFINADATA&columns=REPORT_DATE,TOTALOPERATEREVE,PARENTNETPROFIT&filter=(SECUCODE%3D%22688169.SH%22)(REPORT_TYPE%3D%22%E5%B9%B4%E6%8A%A5%22)&pageSize=10&sortColumns=REPORT_DATE&sortTypes=-1",
+   "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22688169.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+   "https://stockanalysis.com/quote/sha/688169/"
+  ]
+ },
+ {
+  "id": "robosen",
+  "name": "Robosen",
+  "land": "China",
+  "stadt": "Shenzhen",
+  "lat": 22.54,
+  "lon": 114.06,
+  "gegruendet": null,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Verwandelbare Roboter (Optimus Prime, Bumblebee)",
+  "kurz": "Baut Transformers-Roboter mit Lizenz von Hasbro, die sich auf Zuruf selbst in ein Fahrzeug verwandeln.",
+  "robot_ids": [
+   "robosen-optimus-prime"
+  ],
+  "website": "https://www.robosen.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz. Der genaue Firmensitz ist nicht sicher belegt.",
+  "quellen": [
+   "https://www.robosen.com/us/flagship-optimus-prime"
+  ]
+ },
+ {
   "id": "robotera",
   "name": "RobotEra",
   "land": "China",
@@ -7799,6 +9843,103 @@ window.ROBOT_FIRMEN = [
   "hinweis": "Umsatz nicht veröffentlicht. Bewertung: „über 10 Milliarden CNY“.",
   "quellen": [
    "https://startupfortune.com/robotera-is-said-to-weigh-a-hong-kong-ipo-to-raise-up-to-1-billion/"
+  ]
+ },
+ {
+  "id": "robotis",
+  "name": "ROBOTIS",
+  "land": "Südkorea",
+  "stadt": "Seoul",
+  "lat": 37.56,
+  "lon": 126.83,
+  "gegruendet": 1999,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": "KOSDAQ: 108490",
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": 156,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [
+   {
+    "jahr": 2021,
+    "betrag": 22358,
+    "waehrung": "KRW",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/kosdaq/108490/financials/",
+    "usd": 19.53,
+    "eur": 16.51
+   },
+   {
+    "jahr": 2022,
+    "betrag": 25856,
+    "waehrung": "KRW",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/kosdaq/108490/financials/",
+    "usd": 20.06,
+    "eur": 19.05
+   },
+   {
+    "jahr": 2023,
+    "betrag": 29128,
+    "waehrung": "KRW",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/kosdaq/108490/financials/",
+    "usd": 22.3,
+    "eur": 20.62
+   },
+   {
+    "jahr": 2024,
+    "betrag": 30038,
+    "waehrung": "KRW",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/kosdaq/108490/financials/",
+    "usd": 22.04,
+    "eur": 20.36
+   },
+   {
+    "jahr": 2025,
+    "betrag": 38943,
+    "waehrung": "KRW",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/kosdaq/108490/financials/",
+    "usd": 27.41,
+    "eur": 24.26
+   }
+  ],
+  "gewinn": {
+   "jahr": 2025,
+   "betrag": 5074.0,
+   "waehrung": "KRW",
+   "quelle": "https://stockanalysis.com/quote/kosdaq/108490/financials/",
+   "usd": 3.57,
+   "eur": 3.16
+  },
+  "finanzierung": null,
+  "bewertung": {
+   "betrag": 4220000,
+   "waehrung": "KRW",
+   "jahr": 2026,
+   "quelle": "https://stockanalysis.com/quote/kosdaq/108490/",
+   "usd": 2958.01,
+   "eur": 2580.26
+  },
+  "produkte": "Servomotoren DYNAMIXEL, TurtleBot3, OP3",
+  "kurz": "Seine DYNAMIXEL-Motoren stecken in Forschungsrobotern auf der ganzen Welt. Baut auch Lern- und Lieferroboter.",
+  "robot_ids": [
+   "robotis-turtlebot3",
+   "robotis-darwin-op"
+  ],
+  "website": "https://www.robotis.com/",
+  "hinweis": null,
+  "quellen": [
+   "https://stockanalysis.com/quote/kosdaq/108490/financials/",
+   "https://stockanalysis.com/quote/kosdaq/108490/"
   ]
  },
  {
@@ -8004,6 +10145,37 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "schaft",
+  "name": "SCHAFT",
+  "land": "Japan",
+  "stadt": "Tokio",
+  "lat": 35.71,
+  "lon": 139.76,
+  "gegruendet": null,
+  "status": "geschlossen",
+  "eigentuemer": "Alphabet (Google)",
+  "boerse": null,
+  "bereich": "Forschung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Zweibeiner S-One",
+  "kurz": "Gewann 2013 die Vorrunde des Roboter-Wettbewerbs der DARPA. Google kaufte die Firma und schloss sie 2018.",
+  "robot_ids": [
+   "schaft-s-one"
+  ],
+  "website": "https://en.wikipedia.org/wiki/S-One",
+  "hinweis": "Kein Umsatz veröffentlicht.",
+  "quellen": [
+   "https://en.wikipedia.org/wiki/S-One",
+   "https://www.theverge.com/2018/11/15/18096469/google-schaft-bipedal-robot-shut-down"
+  ]
+ },
+ {
   "id": "seer",
   "name": "SEER Robotics",
   "land": "China",
@@ -8076,6 +10248,172 @@ window.ROBOT_FIRMEN = [
    "https://stockanalysis.com/quote/hkg/6106/financials/",
    "https://stockanalysis.com/quote/hkg/6106/",
    "https://stockanalysis.com/quote/hkg/6106/market-cap/"
+  ]
+ },
+ {
+  "id": "segway-ninebot",
+  "name": "Segway-Ninebot (Navimow)",
+  "land": "China",
+  "stadt": "Peking",
+  "lat": 40.05,
+  "lon": 116.35,
+  "gegruendet": 2012,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": "Shanghai: 689009",
+  "bereich": "Haushalt",
+  "robotik_anteil": "teil",
+  "mitarbeiter": 7953,
+  "mitarbeiter_jahr": 2026,
+  "umsaetze": [
+   {
+    "jahr": 2020,
+    "betrag": 6002.7,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FINANCE_MAINFINADATA&columns=REPORT_DATE,TOTALOPERATEREVE,PARENTNETPROFIT&filter=(SECUCODE%3D%22689009.SH%22)(REPORT_TYPE%3D%22%E5%B9%B4%E6%8A%A5%22)&pageSize=10&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 870.57,
+    "eur": 762.19
+   },
+   {
+    "jahr": 2020,
+    "betrag": 7.75,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22689009.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 1.12,
+    "eur": 0.98
+   },
+   {
+    "jahr": 2021,
+    "betrag": 9146.0,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sha/689009/financials/",
+    "usd": 1418.27,
+    "eur": 1199.18
+   },
+   {
+    "jahr": 2021,
+    "betrag": 21.29,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22689009.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 3.3,
+    "eur": 2.79
+   },
+   {
+    "jahr": 2022,
+    "betrag": 10124,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sha/689009/financials/",
+    "usd": 1506.35,
+    "eur": 1430.53
+   },
+   {
+    "jahr": 2022,
+    "betrag": 120.7,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22689009.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 17.96,
+    "eur": 17.06
+   },
+   {
+    "jahr": 2023,
+    "betrag": 10222,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sha/689009/financials/",
+    "usd": 1443.86,
+    "eur": 1335.3
+   },
+   {
+    "jahr": 2023,
+    "betrag": 252.3,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22689009.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 35.64,
+    "eur": 32.96
+   },
+   {
+    "jahr": 2024,
+    "betrag": 14196,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sha/689009/financials/",
+    "usd": 1973.1,
+    "eur": 1822.9
+   },
+   {
+    "jahr": 2024,
+    "betrag": 895.2,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22689009.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 124.42,
+    "eur": 114.95
+   },
+   {
+    "jahr": 2025,
+    "betrag": 21278,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/sha/689009/financials/",
+    "usd": 2960.83,
+    "eur": 2620.21
+   },
+   {
+    "jahr": 2025,
+    "betrag": 2001.7,
+    "waehrung": "CNY",
+    "art": "robotik",
+    "schaetzung": false,
+    "quelle": "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22689009.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+    "usd": 278.54,
+    "eur": 246.49
+   }
+  ],
+  "gewinn": {
+   "jahr": 2025,
+   "betrag": 1758.0,
+   "waehrung": "CNY",
+   "quelle": "https://stockanalysis.com/quote/sha/689009/financials/",
+   "usd": 244.63,
+   "eur": 216.48
+  },
+  "finanzierung": null,
+  "bewertung": {
+   "betrag": 25900,
+   "waehrung": "CNY",
+   "jahr": 2026,
+   "quelle": "https://stockanalysis.com/quote/sha/689009/",
+   "usd": 3817.4,
+   "eur": 3329.9
+  },
+  "produkte": "Mähroboter Navimow, Lieferroboter, E-Scooter",
+  "kurz": "Weltbekannt durch E-Scooter und Segways. Das Geschäft mit dem Mähroboter Navimow wächst sehr schnell.",
+  "robot_ids": [],
+  "website": "https://www.segway.com/",
+  "hinweis": "Robotik-Zahl = Sparte Roboter (vor allem Navimow). Sie war 2020 noch winzig, daher die großen Sprünge.",
+  "quellen": [
+   "https://stockanalysis.com/quote/sha/689009/financials/",
+   "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FINANCE_MAINFINADATA&columns=REPORT_DATE,TOTALOPERATEREVE,PARENTNETPROFIT&filter=(SECUCODE%3D%22689009.SH%22)(REPORT_TYPE%3D%22%E5%B9%B4%E6%8A%A5%22)&pageSize=10&sortColumns=REPORT_DATE&sortTypes=-1",
+   "https://datacenter.eastmoney.com/securities/api/data/v1/get?reportName=RPT_F10_FN_MAINOP&columns=ALL&filter=(SECUCODE%3D%22689009.SH%22)&pageSize=200&sortColumns=REPORT_DATE&sortTypes=-1",
+   "https://stockanalysis.com/quote/sha/689009/"
   ]
  },
  {
@@ -8261,6 +10599,100 @@ window.ROBOT_FIRMEN = [
    "https://en.wikipedia.org/wiki/Serve_Robotics",
    "https://stockanalysis.com/stocks/serv/",
    "https://stockanalysis.com/stocks/serv/market-cap/"
+  ]
+ },
+ {
+  "id": "sharkninja",
+  "name": "SharkNinja",
+  "land": "USA",
+  "stadt": "Needham (Massachusetts)",
+  "lat": 42.28,
+  "lon": -71.23,
+  "gegruendet": 1993,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": "NYSE: SN",
+  "bereich": "Haushalt",
+  "robotik_anteil": "teil",
+  "mitarbeiter": 4143,
+  "mitarbeiter_jahr": 2025,
+  "umsaetze": [
+   {
+    "jahr": 2021,
+    "betrag": 3727.0,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/stocks/sn/financials/",
+    "usd": 3727.0,
+    "eur": 3151.26
+   },
+   {
+    "jahr": 2022,
+    "betrag": 3717.0,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/stocks/sn/financials/",
+    "usd": 3717.0,
+    "eur": 3529.91
+   },
+   {
+    "jahr": 2023,
+    "betrag": 4254.0,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/stocks/sn/financials/",
+    "usd": 4254.0,
+    "eur": 3934.15
+   },
+   {
+    "jahr": 2024,
+    "betrag": 5529.0,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/stocks/sn/financials/",
+    "usd": 5529.0,
+    "eur": 5108.09
+   },
+   {
+    "jahr": 2025,
+    "betrag": 6399.0,
+    "waehrung": "USD",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/stocks/sn/financials/",
+    "usd": 6399.0,
+    "eur": 5662.83
+   }
+  ],
+  "gewinn": {
+   "jahr": 2025,
+   "betrag": 701.4,
+   "waehrung": "USD",
+   "quelle": "https://stockanalysis.com/stocks/sn/financials/",
+   "usd": 701.4,
+   "eur": 620.71
+  },
+  "finanzierung": null,
+  "bewertung": {
+   "betrag": 34830,
+   "waehrung": "USD",
+   "jahr": 2026,
+   "quelle": "https://stockanalysis.com/stocks/sn/",
+   "usd": 34830.0,
+   "eur": 30382.07
+  },
+  "produkte": "Saugroboter Shark, Staubsauger, Küchengeräte Ninja",
+  "kurz": "Großer Hersteller von Haushaltsgeräten, dessen Shark-Saugroboter vor allem in den USA stark sind.",
+  "robot_ids": [],
+  "website": "https://www.sharkninja.com/",
+  "hinweis": "Zahl gilt für die ganze Firma; Saugroboter sind nur ein kleiner Teil.",
+  "quellen": [
+   "https://stockanalysis.com/stocks/sn/financials/",
+   "https://stockanalysis.com/stocks/sn/"
   ]
  },
  {
@@ -8558,6 +10990,132 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "sony",
+  "name": "Sony Group",
+  "land": "Japan",
+  "stadt": "Tokio",
+  "lat": 35.63,
+  "lon": 139.74,
+  "gegruendet": 1946,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": "Tokio: 6758 / NYSE: SONY",
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "teil",
+  "mitarbeiter": 94900,
+  "mitarbeiter_jahr": 2026,
+  "umsaetze": [
+   {
+    "jahr": 2023,
+    "betrag": 10974373,
+    "waehrung": "JPY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/stocks/sony/financials/",
+    "usd": 78245.08,
+    "eur": 72362.05
+   },
+   {
+    "jahr": 2024,
+    "betrag": 11260037,
+    "waehrung": "JPY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/stocks/sony/financials/",
+    "usd": 74437.85,
+    "eur": 68771.11
+   },
+   {
+    "jahr": 2025,
+    "betrag": 12034917,
+    "waehrung": "JPY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/stocks/sony/financials/",
+    "usd": 80488.32,
+    "eur": 71228.6
+   },
+   {
+    "jahr": 2026,
+    "betrag": 12479620,
+    "waehrung": "JPY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/stocks/sony/financials/",
+    "usd": 78629.09,
+    "eur": 68587.83
+   }
+  ],
+  "gewinn": {
+   "jahr": 2026,
+   "betrag": -326865,
+   "waehrung": "JPY",
+   "quelle": "https://stockanalysis.com/stocks/sony/financials/",
+   "usd": -2059.45,
+   "eur": -1796.45
+  },
+  "finanzierung": null,
+  "bewertung": {
+   "betrag": 152750,
+   "waehrung": "USD",
+   "jahr": 2026,
+   "quelle": "https://stockanalysis.com/stocks/sony/",
+   "usd": 152750.0,
+   "eur": 133243.2
+  },
+  "produkte": "Roboterhund aibo, Tischtennis-Roboter Ace",
+  "kurz": "Der Unterhaltungskonzern baute mit AIBO 1999 den ersten berühmten Roboterhund und forscht weiter an Robotern.",
+  "robot_ids": [
+   "sony-aibo",
+   "sony-ace",
+   "sony-qrio"
+  ],
+  "website": "https://www.sony.com/",
+  "hinweis": "Zahl gilt für den ganzen Konzern (Spiele, Musik, Filme, Kameras). Roboter sind nur ein winziger Teil. Geschäftsjahr endet im März.",
+  "quellen": [
+   "https://en.wikipedia.org/wiki/Sony",
+   "https://stockanalysis.com/stocks/sony/financials/",
+   "https://stockanalysis.com/stocks/sony/"
+  ]
+ },
+ {
+  "id": "sphero",
+  "name": "Sphero",
+  "land": "USA",
+  "stadt": "Boulder (Colorado)",
+  "lat": 40.01,
+  "lon": -105.27,
+  "gegruendet": 2010,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": {
+   "betrag": 12.1,
+   "waehrung": "USD",
+   "jahr": 2018,
+   "art": "einzelne Runde",
+   "quelle": "https://www.therobotreport.com/sphero-buys-littlebits-leading-steam-robotics-education/",
+   "usd": 12.1,
+   "eur": 10.25
+  },
+  "bewertung": null,
+  "produkte": "Roboterkugeln BOLT+ und Mini, indi, RVR+",
+  "kurz": "Bekannt durch rollende Roboterkugeln und den BB-8 aus Star Wars. Verkauft heute vor allem an Schulen.",
+  "robot_ids": [],
+  "website": "https://sphero.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz.",
+  "quellen": [
+   "https://en.wikipedia.org/wiki/Sphero",
+   "https://www.therobotreport.com/sphero-buys-littlebits-leading-steam-robotics-education/"
+  ]
+ },
+ {
   "id": "ss-innovations",
   "name": "SS Innovations International",
   "land": "Indien",
@@ -8645,7 +11203,7 @@ window.ROBOT_FIRMEN = [
   "kurz": "Baut mit SSi Mantra den ersten OP-Roboter aus Indien, der deutlich günstiger als westliche Systeme sein soll.",
   "robot_ids": [],
   "website": "https://ssinnovations.com/",
-  "hinweis": null,
+  "hinweis": "Sehr kleiner Startwert, daher die großen Sprünge ab 2023.",
   "quellen": [
    "https://stockanalysis.com/stocks/ssii/financials/",
    "https://stockanalysis.com/stocks/ssii/"
@@ -8977,6 +11535,37 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "suidobashi-heavy-industry",
+  "name": "Suidobashi Heavy Industry",
+  "land": "Japan",
+  "stadt": "Tokio",
+  "lat": 35.7,
+  "lon": 139.75,
+  "gegruendet": null,
+  "status": "geschlossen",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Begehbarer Riesenroboter Kuratas",
+  "kurz": "Baute mit Kuratas einen vier Meter hohen Roboter, in dem ein Mensch sitzen und ihn steuern kann.",
+  "robot_ids": [
+   "suidobashi-kuratas"
+  ],
+  "website": "https://web.archive.org/web/20140102205836/http://suidobashijuko.jp/",
+  "hinweis": "Vermutlich nicht mehr aktiv: Seit Jahren gibt es keine Auftritte, und unter der alten Webadresse erscheint eine andere Firma. Kein Umsatz bekannt.",
+  "quellen": [
+   "https://en.wikipedia.org/wiki/Kuratas",
+   "https://www.cnbc.com/2017/10/16/robots-face-off-us-megabots-vs-japans-suidobashi.html"
+  ]
+ },
+ {
   "id": "sunday-robotics",
   "name": "Sunday Robotics",
   "land": "USA",
@@ -9068,6 +11657,90 @@ window.ROBOT_FIRMEN = [
    "https://www.kuka.com/-/media/kuka-corporate/documents/ir/reports-and-presentations/en/annual-report/annual-report-2025.pdf?rev=976c550c73cb44ed8e175c0737a7e471&hash=F146AD9FE41AA850882107795E114E8B",
    "https://en.wikipedia.org/wiki/Swisslog",
    "https://de.wikipedia.org/wiki/Swisslog"
+  ]
+ },
+ {
+  "id": "switchbot",
+  "name": "SwitchBot (OneRobotics)",
+  "land": "China",
+  "stadt": "Shenzhen",
+  "lat": 22.54,
+  "lon": 114.06,
+  "gegruendet": 2015,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": "Hongkong: 6600",
+  "bereich": "Haushalt",
+  "robotik_anteil": "teil",
+  "mitarbeiter": 727,
+  "mitarbeiter_jahr": 2026,
+  "umsaetze": [
+   {
+    "jahr": 2022,
+    "betrag": 274.6,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/hkg/6600/financials/",
+    "usd": 40.86,
+    "eur": 38.8
+   },
+   {
+    "jahr": 2023,
+    "betrag": 457.3,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/hkg/6600/financials/",
+    "usd": 64.59,
+    "eur": 59.74
+   },
+   {
+    "jahr": 2024,
+    "betrag": 609.9,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/hkg/6600/financials/",
+    "usd": 84.77,
+    "eur": 78.32
+   },
+   {
+    "jahr": 2025,
+    "betrag": 900.6,
+    "waehrung": "CNY",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://stockanalysis.com/quote/hkg/6600/financials/",
+    "usd": 125.32,
+    "eur": 110.9
+   }
+  ],
+  "gewinn": {
+   "jahr": 2025,
+   "betrag": -27.26,
+   "waehrung": "CNY",
+   "quelle": "https://stockanalysis.com/quote/hkg/6600/financials/",
+   "usd": -3.79,
+   "eur": -3.36
+  },
+  "finanzierung": null,
+  "bewertung": {
+   "betrag": 6710.0,
+   "waehrung": "HKD",
+   "jahr": 2026,
+   "quelle": "https://stockanalysis.com/quote/hkg/6600/",
+   "usd": 856.6,
+   "eur": 747.21
+  },
+  "produkte": "Kleine Haushaltsroboter K-Reihe, Smart-Home-Geräte",
+  "kurz": "Baut kleine Roboter und Smart-Home-Geräte, die Schalter drücken, Vorhänge ziehen oder saugen.",
+  "robot_ids": [],
+  "website": "https://www.switch-bot.com/",
+  "hinweis": "Zahl gilt für die ganze Firma mit allen Smart-Home-Geräten.",
+  "quellen": [
+   "https://stockanalysis.com/quote/hkg/6600/financials/",
+   "https://stockanalysis.com/quote/hkg/6600/"
   ]
  },
  {
@@ -9485,6 +12158,37 @@ window.ROBOT_FIRMEN = [
    "https://www.businesswire.com/news/home/20250603191582/en/Tennant-Company-Sells-10000th-Robotic-Scrubber-Underscoring-Global-Demand-for-Cleaning-Automation",
    "https://data.sec.gov/api/xbrl/companyfacts/CIK0000097134.json",
    "https://stockanalysis.com/stocks/tnc/"
+  ]
+ },
+ {
+  "id": "tennibot",
+  "name": "Tennibot",
+  "land": "USA",
+  "stadt": "Auburn (Alabama)",
+  "lat": 32.61,
+  "lon": -85.48,
+  "gegruendet": 2016,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Tennisball-Sammler und Ballmaschine Partner",
+  "kurz": "Baut Roboter, die Tennisbälle einsammeln oder als Trainingspartner Bälle zuspielen.",
+  "robot_ids": [
+   "tennibot-partner-v2"
+  ],
+  "website": "https://www.tennibot.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz.",
+  "quellen": [
+   "https://www.wikidata.org/wiki/Q140286035",
+   "https://www.therobotreport.com/tennibot-launches-partner-v2-latest-robotic-tennis-ball-machine/"
   ]
  },
  {
@@ -10415,6 +13119,34 @@ window.ROBOT_FIRMEN = [
   ]
  },
  {
+  "id": "vex-robotics",
+  "name": "VEX Robotics (Innovation First)",
+  "land": "USA",
+  "stadt": "Greenville (Texas)",
+  "lat": 33.14,
+  "lon": -96.11,
+  "gegruendet": 1996,
+  "status": "aktiv",
+  "eigentuemer": "Innovation First International",
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": 200,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Roboter-Baukästen VEX 123, GO, IQ, V5",
+  "kurz": "Die Baukästen von VEX werden in Schulen und bei der großen VEX-Robotik-Meisterschaft benutzt.",
+  "robot_ids": [],
+  "website": "https://www.vexrobotics.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz. Gründungsjahr und Mitarbeiterzahl (mehr als 200) gelten für Innovation First International.",
+  "quellen": [
+   "https://www.innovationfirst.com/about"
+  ]
+ },
+ {
   "id": "vicarious-surgical",
   "name": "Vicarious Surgical",
   "land": "USA",
@@ -10457,6 +13189,122 @@ window.ROBOT_FIRMEN = [
    "https://stockanalysis.com/stocks/rbot/employees/",
    "https://data.sec.gov/api/xbrl/companyfacts/CIK0001812173.json",
    "https://www.therobotreport.com/vicarious-surgical-officially-shutting-down/"
+  ]
+ },
+ {
+  "id": "wandercraft",
+  "name": "Wandercraft",
+  "land": "Frankreich",
+  "stadt": "Paris",
+  "lat": 48.86,
+  "lon": 2.35,
+  "gegruendet": 2012,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Medizin",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [
+   {
+    "jahr": 2022,
+    "betrag": 2.0,
+    "waehrung": "EUR",
+    "art": "gesamt",
+    "schaetzung": false,
+    "quelle": "https://recherche-entreprises.api.gouv.fr/search?per_page=3&q=wandercraft",
+    "usd": 2.11,
+    "eur": 2.0
+   }
+  ],
+  "gewinn": {
+   "jahr": 2022,
+   "betrag": -10.35,
+   "waehrung": "EUR",
+   "quelle": "https://recherche-entreprises.api.gouv.fr/search?per_page=3&q=wandercraft",
+   "usd": -10.9,
+   "eur": -10.35
+  },
+  "finanzierung": {
+   "betrag": 75,
+   "waehrung": "USD",
+   "jahr": 2025,
+   "art": "letzte Runde (Serie D)",
+   "quelle": "https://www.therobotreport.com/wandercraft-raises-75m-to-scale-exoskeletons-humanoids/",
+   "usd": 75.0,
+   "eur": 66.37
+  },
+  "bewertung": null,
+  "produkte": "Exoskelette Atalante X und Eve, Humanoid Calvin-40",
+  "kurz": "Baut Exoskelette, die von selbst das Gleichgewicht halten, und einen Humanoiden für Fabriken. Kaufte im Oktober 2026 den Konkurrenten Ekso Bionics.",
+  "robot_ids": [
+   "wandercraft-eve"
+  ],
+  "website": "https://www.wandercraft.eu/",
+  "hinweis": "Der letzte öffentlich hinterlegte Jahresabschluss ist von 2022.",
+  "quellen": [
+   "https://www.wandercraft.eu/articles/wandercraft-acquires-ekso-bionics",
+   "https://recherche-entreprises.api.gouv.fr/search?per_page=3&q=wandercraft",
+   "https://www.therobotreport.com/wandercraft-raises-75m-to-scale-exoskeletons-humanoids/"
+  ]
+ },
+ {
+  "id": "willow-garage",
+  "name": "Willow Garage",
+  "land": "USA",
+  "stadt": "Menlo Park",
+  "lat": 37.48,
+  "lon": -122.15,
+  "gegruendet": 2006,
+  "status": "geschlossen",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Forschung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Forschungsroboter PR2, TurtleBot, Software ROS",
+  "kurz": "Das Forschungslabor schuf ROS, die Software, mit der heute sehr viele Roboter weltweit laufen.",
+  "robot_ids": [
+   "willow-garage-pr2"
+  ],
+  "website": "http://www.willowgarage.com/",
+  "hinweis": "Anfang 2014 geschlossen. Kein Umsatz veröffentlicht.",
+  "quellen": [
+   "https://en.wikipedia.org/wiki/Willow_Garage"
+  ]
+ },
+ {
+  "id": "wonder-workshop",
+  "name": "Wonder Workshop",
+  "land": "USA",
+  "stadt": "San Mateo",
+  "lat": 37.56,
+  "lon": -122.32,
+  "gegruendet": 2012,
+  "status": "aktiv",
+  "eigentuemer": null,
+  "boerse": null,
+  "bereich": "Hobby & Bildung",
+  "robotik_anteil": "rein",
+  "mitarbeiter": null,
+  "mitarbeiter_jahr": null,
+  "umsaetze": [],
+  "gewinn": null,
+  "finanzierung": null,
+  "bewertung": null,
+  "produkte": "Lernroboter Dash, Dot und Cue",
+  "kurz": "Mit dem Roboter Dash lernen Grundschulkinder spielerisch programmieren, nach Firmenangabe in mehr als 40.000 Schulen.",
+  "robot_ids": [],
+  "website": "https://www.makewonder.com/",
+  "hinweis": "Die Firma ist nicht an der Börse und veröffentlicht keinen Umsatz.",
+  "quellen": [
+   "https://en.wikipedia.org/wiki/Wonder_Workshop"
   ]
  },
  {
