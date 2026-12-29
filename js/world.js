@@ -25,15 +25,7 @@
         .ringMaxRadius("maxR").ringPropagationSpeed("speed").ringRepeatPeriod("period")
         .labelText("text").labelSize("size").labelColor(() => "rgba(238,243,255,.85)")
         .labelDotRadius(0.25).labelAltitude("alt").labelResolution(2).labelIncludeDot(false)
-        .htmlElement(d => d.el).htmlAltitude(d => d.alt || 0.05)
-        // Länderflächen (Lebensqualität)
-        .polygonCapColor(d => d.color).polygonSideColor(() => "rgba(0,0,0,0.25)")
-        .polygonStrokeColor(() => "rgba(170,205,255,0.28)")
-        .polygonAltitude(d => d === W.hoverPoly ? 0.04 : 0.008)
-        .polygonLabel(d => d.tip || "")
-        .polygonsTransitionDuration(400)
-        .onPolygonHover(d => { W.hoverPoly = d; W.g.polygonAltitude(W.g.polygonAltitude()); el.style.cursor = d ? "pointer" : ""; })
-        .onPolygonClick(d => W.onPolygon && W.onPolygon(d));
+        .htmlElement(d => d.el).htmlAltitude(d => d.alt || 0.05);
       const c = W.g.controls();
       c.autoRotate = true; c.autoRotateSpeed = 0.35;
       c.enableZoom = false;  // Mausrad scrollt die Seite; Zoom über Knöpfe
@@ -80,12 +72,12 @@
 
   W.clear = () => {
     if (!W.ok) return;
-    W.onPoint = null; W.onPolygon = null;
-    W.g.pointsData([]).ringsData([]).labelsData([]).htmlElementsData([]).polygonsData([]);
+    W.onPoint = null;
+    W.g.pointsData([]).ringsData([]).labelsData([]).htmlElementsData([]);
   };
-  W.set = ({ points = [], rings = [], labels = [], html = [], polygons = [] }) => {
+  W.set = ({ points = [], rings = [], labels = [], html = [] }) => {
     if (!W.ok) return;
-    W.g.pointsData(points).ringsData(rings).labelsData(labels).htmlElementsData(html).polygonsData(polygons);
+    W.g.pointsData(points).ringsData(rings).labelsData(labels).htmlElementsData(html);
   };
 
   W.tip = (title, sub) => `<div class="globe-tip"><b>${U.esc(title)}</b>${sub ? `<small>${sub}</small>` : ""}</div>`;

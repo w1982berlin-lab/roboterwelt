@@ -1,5 +1,1733 @@
-// Automatisch erzeugt von tools/sammler.py am 2026-12-22 18:07 – nicht von Hand bearbeiten
+// Automatisch erzeugt von tools/sammler.py am 2026-12-28 23:15 – nicht von Hand bearbeiten
 window.ROBOT_NEWS = [
+ {
+  "titel": "Elon Musk’s Optimus has a 50,000-robot problem",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTzU1dVlTMTJhMG9odlNwUVhBaGFTdktGYmpCWDNDUHBlWW1YTkx2NHdEa0lCak1zb3JmQXBFSlhJOGhPbzU2dHBjQnhVaW0xWnlhQkgzZ0V4c3hDREN6WVo0WE1JT3JnazVacUwtVXpBLUFXM0dOYnNTd1J1djQzQVgyblYwVE1DRkZ2djVQRlJ4a0xqR0ZYTQ?oc=5",
+  "quelle": "TheStreet",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "tesla-optimus",
+  "lat": 37.39,
+  "lon": -122.15,
+  "ort": "Palo Alto, USA"
+ },
+ {
+  "titel": "‘You’re So Wrong’: Gary Black Pushes Back on Tesla Bull’s Claim That Car Sales Will Become a ‘Rounding Error’ as Elon Musk Bets Big on Optimus, Robotaxis",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPR1BfU2ZVTVYta0dCVUozY3JTdmwtZHgtOVhTcXhSVllPbVJ4Nkp0MWJvYTB1a24xZk40YXdMeVdHYnQwazAxZWZEVHhRcG1IWlhhbGJWWVBXOHBYbEtWSExHRjJ0VkdudDdyb3FLX3FldFlIMF9LSlNudGI0U0NTRjBtcFhDdnZaT1dWcTlHWjh0TEJhRlhuRg?oc=5",
+  "quelle": "Yahoo Finance",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "tesla-optimus",
+  "lat": 37.39,
+  "lon": -122.15,
+  "ort": "Palo Alto, USA"
+ },
+ {
+  "titel": "Musk: As FSD Went, “So It Will Go With” Humanoid Robots. Is Tesla’s Optimus Next?",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOeE0wTDFKTEpEZ1FJbWxLR0dqTGdycjJsQ0JlQldpSG16UWZYbWhjX25vREJjaUxBbGEzVk5XcXZ5TEdQcEN1UDAxSDhIb01CR0paZVZsY1BraGNBQ0xVUGN1R3JiZVN6SU4xcmNDRmU4WkxBejdxUHFtSHJkaUF0VV9NQ1RDY0VyQ0FSV2Y1MjZMMFZvNVY2Q1pYWVNFY2NZZkhxYm9XaHZTY3RITkFSS3V1RmRkc3A5M3pIMkRueEJmenF2TlhfTzI3cmdSeU1DV3NrU1d3Q3U?oc=5",
+  "quelle": "TIKR.com",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "tesla-optimus",
+  "lat": 37.39,
+  "lon": -122.15,
+  "ort": "Palo Alto, USA"
+ },
+ {
+  "titel": "Musk Says Humanoid Robots Will Follow FSD's Path. Tesla's Optimus Valuation Hinges on That Bet",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTSEUtaXg4aERvQ2wxTmNvbTBtX0hjOGFOV1R3bjAtLUdTX0RQcmNCaTVVZ3hJY2ZVblFMdkwxX3dYVl8xVXRlc1VBRHo5Y1ZDbDFrcW8xcUN0NXpUTmFfUFFqRGFqcUNNU1EtUWl6TU0xZXhzT3c?oc=5",
+  "quelle": "BigGo Finance",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "tesla-optimus",
+  "lat": 37.39,
+  "lon": -122.15,
+  "ort": "Palo Alto, USA"
+ },
+ {
+  "titel": "Musk: SpaceX Is Tuning the “Realism of Sims and Games.” He Agrees That Could Train Tesla’s Optimus",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQUjR4dTJzVU1KRWtkU3UybjlyVTJhTmJULTFIWjAwaldidGdnQm84cTVHVWcyT2dram9Fc2pneXNPdzZIVU9keDJWV3lLdlczQ192ajIxekNKeTdIazlEc2xqbEI3QlhTdjVYYTNKRE8yeENYYUFGVnU4R0xvVjZhTFFmc3d2NlFnQjFtLUxRcUpfZ2Q2bll5RGxmS1ZPdFlhR0pnMUtYR0xsYXlVa01TN1ZtV3pZeFFGWHAzY1VmdmVLY2NNX2gyV3FnRVctWGZBRFhETnREdzZFbzJuSmZFZ3R5MTc1WGloRWNfajV4WHdwdw?oc=5",
+  "quelle": "TIKR.com",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "tesla-optimus",
+  "lat": 37.39,
+  "lon": -122.15,
+  "ort": "Palo Alto, USA"
+ },
+ {
+  "titel": "China's 50,000 Humanoid Robot Shipments Outpace Tesla's Optimus, Morgan Stanley Sees $25 Trillion Market by 2050",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1qRlpIWEdQbFZhc003dmcxcXo4anU3aVNkV2lvX2NqTkI5bk1vTHJDRWxUbzZPZndaQTBJZF8tWmR4TFlKaW5YbUFJRnY1OEZxdmlUYmtXMHIxS19JODhhejhpREVYSmlhTFE4dVowbDYzRXk5UUE?oc=5",
+  "quelle": "BigGo Finance",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "tesla-optimus",
+  "lat": 37.39,
+  "lon": -122.15,
+  "ort": "Palo Alto, USA"
+ },
+ {
+  "titel": "Elon Musk says Tesla could begin selling humanoid robots to public by end of next year",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQSTY0bF8xdHpsRUdEV2hlcy1mM1lwQm5EYnNNRmxFc3VkU0txcm00b2x3R0dwY1NqRTlCclY5WXJOOE9LSXRqNThlM3E4Q0EyMld2VXAyRDBhUmU1TWR4MHFidE5ZdWlFSUFLR2MwZjhYMlFLLTRJR3JSc3lDMTJqU3ltMnVZZmxDOWJzSXhvWnJUeTjSAaABQVVfeXFMTjJuOXU2MF9yLXpPTXZiRjY4UDZfdHk0NUNTQWplQXdFYmZFZ2RPNjVKRW1wbkRXdXJ5aVNtNFhXeTFVMzI1X2hsOXl2Vmx5ekxpa1hzVVMwODNmb1hOYmFaZENScGZ3Y0pTcU9fX2FOMXZaOTVoclhiaHRCT3pBYUs5dUt5OHlld3ZZcExWaU9Cek1idWFfMEtkQkJWaTlNYQ?oc=5",
+  "quelle": "The Pioneer",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "tesla-optimus",
+  "lat": 37.39,
+  "lon": -122.15,
+  "ort": "Palo Alto, USA"
+ },
+ {
+  "titel": "The American company Figure AI has opened a center where 400 humanoid robots simultaneously learn household tasks and rapidly transfer their skills",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOEQyMkxZR2FNTEpRem4zdDY2TVc5WHhZMVViY3BsWUh2bTlqRExJcFF4RmF6cldyUFZ2VlBrcFlsd1lSWFRCcnN1M3IwOEIwLUJJRUlHcjhQcGF2X1ZsMi1ucU9Oc3ZUQUo4eGprbnUyRlhod0NDTzhsbXNnNC1TZTBzb3FON2s4dDY5bmticV9CRnNpRlY0?oc=5",
+  "quelle": "Informat.ro",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "figure-03",
+  "lat": 37.34,
+  "lon": -121.89,
+  "ort": "San Jose, USA"
+ },
+ {
+  "titel": "Das amerikanische Unternehmen Figure AI hat ein Zentrum eröffnet, in dem 400 humanoide Roboter gleichzeitig Haushaltsaufgaben erlernen und ihre Fähigkeiten schnell übertragen.",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQWmZPYzF1NGlkcjI0LTRZRTBIQWV1X3ZTUUdFcE1laHpFU1RTZy16bjdXUnFYVUxlQW5fYl96MWNzd1RwZTlhLTBhV3FzRjAzc2lqdnpoYmZtaHRLdDFHa25GMEVUdnJpME5pb1haLU1ZaXRqdVR4MTh2Nk8wVXItd3JDX204VjNaMWNfN25MalhDYV9PUHM3YUhlWm0?oc=5",
+  "quelle": "Informat.ro",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "figure-03",
+  "lat": 37.34,
+  "lon": -121.89,
+  "ort": "San Jose, USA"
+ },
+ {
+  "titel": "Boston Dynamics to Hire Program Lead for Mass Production of Atlas 'Robot Hand'... 'Weekly Meetings With Korean Suppliers'",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TME16QUhaa0EtSmNUQ0FDdHBYOWdnNkx3bDdBRGNWSDFvcVRRY3k4SmVDWGRqeDVDaVZVTllZcTItaEpTdEgzdE1nUVgyVmtZcVhTRTcyWmE?oc=5",
+  "quelle": "파이낸셜뉴스",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-atlas",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "Agility Robotics Can Upend Humanoid Robot Markets",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOajNyejRXMC1mbTVvWnpobmlyRkVLUXNCTDlTUXI1Q0RxTnZ4V05QTjgtZ3ZzdF96VlFTaDN2SFg3ZnM5TEliQ3FMejNSSVoyMnhmOGlvVGVGVzBOeWtjUXRDVGxqOXkzeTBzSEhwUTQzb3l6UUw3akVzdlpMSHRMblVGU1VDVWxrcDc0M19BVQ?oc=5",
+  "quelle": "MarketBeat",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "agility-digit",
+  "lat": 44.94,
+  "lon": -123.04,
+  "ort": "Salem, USA"
+ },
+ {
+  "titel": "Weekly Recap: Agility Robotics' Digit 5 orders exceed $300 million and deployments are planned",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQaE15OVg2T1I1T2N3WVpUWldJVkhHV0llUWMxZkV3aEFHenpfM3NubnBsRXNxa3lDRWhVOEdyRFA4cUIyekRSbllzdlVLcHQzS0cxOUNCb2djMVktQktPbFRwbVJ5VlZ3LTJmQzVybUxzWmwwTFdvVUl3QkItX1A3LTdReGNmQnVuWEZfV2REUGhTM2pfaEdvSmpTSG8ycjBfS1NCemc4SHNmWTlYMGs4NW1mdFdzQ1JNY0l5R2dZQU9nZFFrWFpHczhxRnlTU2hqd0FwSDVqaF9SYVFjaVZWUUE2UFJqQ2ta?oc=5",
+  "quelle": "TradingView",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "agility-digit",
+  "lat": 44.94,
+  "lon": -123.04,
+  "ort": "Salem, USA"
+ },
+ {
+  "titel": "Why Agility Robotics (NASDAQ:AGLT) Surged on the Nasdaq Composite",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbjhSc0p1cWxDOENxVzJKT1ltVDFzTkZaZDljUGxNdk5SNGgwLXFNUzBkZFF4dTBWR3UtZjN5UFlDekJqdG5yZ0RNMlZJLVRUeExYR3l1cHVGdVV4SkhBeUpXclhNaXhGVlB4X2hUVTF2U1BZaWFTQmJ2V3lTbmVDYmFfZ2dtMEM4c05mdE41MzY2SUEwY2IwWTZhMDU3MVJQQXVYNnBLRkhiVkNsdk1Tdg?oc=5",
+  "quelle": "kalkine.com",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "agility-digit",
+  "lat": 44.94,
+  "lon": -123.04,
+  "ort": "Salem, USA"
+ },
+ {
+  "titel": "Agility Robotics Aktie: Im Januar könnte die Sperre fallen",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA5MkxTa3pvbGV0VmZTWHZMTUprVjFQN1RRWnZWTkJ4NmhUeVhOTE14TFduQmNJaE1MeHlFR0xiV2F5d0FRNmJwSi0tN05uYUxCYWdsOVdZYWxJLVJXMUZNOG9qUXZuX2JINFc3aVA0QUFId0JDSjhr?oc=5",
+  "quelle": "AktienCheck.de",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "agility-digit",
+  "lat": 44.94,
+  "lon": -123.04,
+  "ort": "Salem, USA"
+ },
+ {
+  "titel": "Kurzfristiges Verhältnis von Agility Robotics, Inc. – NASDAQ:AGLTW",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYW40Y0MxclptRGZUV0x4UklrbTVCMEtUY1k1bkFRZGRJTTY1eWVscE81dFlBemdwLU5zTWZlQl9yWm9vOFlzMDZUSVgxTk9iSzhLTlJaNWEyWXdVcFltZmxCOGlWVndFWlhKckpETzZaVjdjSU1LMlY0MFdUd2pGcG9MNUJUdDJNLW5Zb2NOY2FMUGtUYUNQWQ?oc=5",
+  "quelle": "TradingView",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "agility-digit",
+  "lat": 44.94,
+  "lon": -123.04,
+  "ort": "Salem, USA"
+ },
+ {
+  "titel": "Unitree Aktie vor der Exportbremse: 35 Kilo machen Hoffnung",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA5c1FvZzI5dlBTLUhsMFJ4djE4OENieXd0RXBHcjV4NnNXMkFCLTktTFRhZDFQM2hrbVlEQTVSbWVZUERua3FWWHVNazV4S2pCS0xrTFVYdTZuVm5CaG5pTkU3UEZndEJQdk5TNHJLcHUxVGplOUNWdTM3cw?oc=5",
+  "quelle": "AktienCheck.de",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "unitree-g1",
+  "lat": 30.21,
+  "lon": 120.21,
+  "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "UBTECH baut seinen 5.000sten menschenähnlichen Fabrikroboter",
+  "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQmF0c3E3SVA2U1NRTGdlakV2THIxV2FBZ1FrMDVSa3QwSnctMjZiajZqNlBLT0h0YTRYdC1qdlpPcGtSOGE4VHQyVm94cEh4MGFiMUJqQ3Iza2RJNDhxVjJSdnotUGFKd1c1Q1lmdGxlNVQyZ1RrMHZOeWl4bDdwVG1WZXpqZE05TkNGS1ZWOE16UWZkeDROU2xMTVhvZ29walFFNFNZZXBkaWt2TG9vMzhxb1Q3dEpyYVl0cURVMlZxUnFYc0E?oc=5",
+  "quelle": "Forschung und Wissen",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "ubtech-walker-s",
+  "lat": 22.53,
+  "lon": 113.93,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Ubtech Robotics Aktie: KI-Konzern ordert die Humanoiden!",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS1NFRk94M29uZUxKTGlUOHoyWHRscmFHR3l6SVA3WDF0WkwyRTFtQ3ljUERXNU04azZ0U3BrdDNsaURxLWFwbTV1MlBnQTRmSHNVdkp1QnJNVFVOdldSc0JmSnZ5NkR5TEl6LTBkUDVGWGVoanJJRE13NGJzS1FLYzhsbFRoc0JtTnYyandEcDlUdUpa?oc=5",
+  "quelle": "Börse Global",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "ubtech-walker-s",
+  "lat": 22.53,
+  "lon": 113.93,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "AgiBot NORA: Pop-Star Robot Takes the Stage",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0tYS1WTktfVnlpLXFIZFE5NUpRdE9lTjExeU1hT1JXZmRrMGdMZ01mNDRNbHF2WGRGUzJ6ZldhRGY1UGlJSEt3VWM2b2lHZjl3RnlOMUd1UDdHc01velJ2OUJTandfOVYyV3NUVUtIMVRtbnItLWc?oc=5",
+  "quelle": "hi-Tech.ua",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "agibot-a-serie",
+  "lat": 31.22,
+  "lon": 121.54,
+  "ort": "Shanghai, China"
+ },
+ {
+  "titel": "KUKA und Yi Jinggong stellen gemeinsam mobilen multifunktionalen intelligenten Arbeitsplatz für Gussteil-Nachbearbeitung vor | Branchennews",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wVk5KRVVFLUhVdFF5ZDh0VjlibkVtdzIwdXVydkVIS0FZUzdHVXB3TFFWRTM4T1QxZFRZb2F1S2dXUUZyMHNEcE9aVms0VU9lbFU4?oc=5",
+  "quelle": "36Kr",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "kuka-lbr-iisy",
+  "lat": 48.37,
+  "lon": 10.9,
+  "ort": "Augsburg, Deutschland"
+ },
+ {
+  "titel": "Why Intuitive Surgical Is Choosing Volume Over Price",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMnBjSHNGY1JoamVMYy02bmFRSG1vYWJILWlIU2RRaXhESklsQ1FEaEFjbEdaVnB0LUZZOXpOdVJ0NXRibkFlMVdsMGFNWGNhT3l1ajA5OXZMQm0wUVpkT1dnTzBhYjhzS01VdmhIVkltMlFRMVFEMWV6UGtqWUE2Y0xLZEFvaHRZdWxBdjlheUtfaVJ4TUw2ZUY1a0N6ZDVWc0V0ZDAzTWxTbTNSYUFkbTZUaw?oc=5",
+  "quelle": "Trefis",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "intuitive-da-vinci-5",
+  "lat": 37.39,
+  "lon": -122.03,
+  "ort": "Sunnyvale, USA"
+ },
+ {
+  "titel": "Dex5-S wirbelt den Stift, Unitree veröffentlicht Open-Source-Code",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNzhULUFFMnpuc2U5RWJQVC16YnU1WkplbDdjZTBhTUJZZ1A3X1lJYnd2UktTWHdfNTFGRmJOdDF0SWg4OFRPWjB5R3ZYc0szV2VQMy01TVFZU2dpbmxXaEgzLXJzQlVvX2NSUnBZVjJwSGtTUjZMUXp6ZlFzRnRuRnpydEh6Y0NmZUFoZDBJTER6eXRpc1J4bWNrWlZPMnlsdFY1WUFR?oc=5",
+  "quelle": "Pasquale Pillitteri",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Google News",
+  "robotId": "unitree-g1",
+  "lat": 30.21,
+  "lon": 120.21,
+  "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "UBTech x Mollytea Launch World's First Embodied Intelligent Robot Tea Beverage Flagship Store | The Frontline",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBCcTZ3WTM2MDRreGMyQ25CUnpjcEZ5TWEzQ3lMR050NEl6VWZIRGliVHhKMHgtWmZycUQ3cHhLT2l3VHM2bGJ0cmdpT2lWNndlbF9F?oc=5",
+  "quelle": "36Kr",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News",
+  "robotId": "ubtech-walker-s",
+  "lat": 22.53,
+  "lon": 113.93,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "PLA RFPs Seek Unitree, Deep Robotics Ground Robots, CSET Finds",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUF9LY3Z0blVTa3hmRHNBbTdUemVmb3ZQUzhJNGRqWUQwWHFqWElVVXUyWVZEWEJUZlpBUy00X1RNQTZySnpsWENPSjVCZ1pqakNYQlZYenluSmtMaW80V3NHbDVONkJCZjU3dGR2T01QWENtODhjRnpmdFVva2JPb09jNEdMSURRLVQyR3haUDY?oc=5",
+  "quelle": "AI Weekly",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News",
+  "robotId": "unitree-g1",
+  "lat": 30.21,
+  "lon": 120.21,
+  "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "Robotics roadmaps from around the world spotlight of the month: European Union",
+  "link": "https://robohub.org/robotics-roadmaps-from-around-the-world-spotlight-of-the-month-european-union/",
+  "quelle": "Robohub",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Robohub"
+ },
+ {
+  "titel": "Your brain is itching to go full cyborg, and 'third thumb' proves it",
+  "link": "https://newatlas.com/robotics/third-thumb-robotic-fmri-cambridge-prosthetics/",
+  "quelle": "New Atlas",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "New Atlas"
+ },
+ {
+  "titel": "40C3: Ernüchternde Bestandsaufnahme zu humanoiden Robotern",
+  "link": "https://www.heise.de/news/40C3-Humanoide-Roboter-viel-Hype-geringe-Alltagstauglichkeit-11572445.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
+  "quelle": "heise Thema Roboter",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "heise Thema Roboter"
+ },
+ {
+  "titel": "An KI und Robotern führte 2026 kein Weg vorbei",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOclUtMXVPTzl6SUdUNHduMnlBSHNjX0FPdG1IYUNHYnF0QnlTdng4dTdmMC13aUN4YjNNSVNMNWVDOFZKZXlxNXRLMlk5MGtpZXhvSG1vNzJ1cVREeVVvOXRtb1ZTdURaazBUV3MzeUYzYjIxMGp2Rkg2RnB6aVpoVUVtT1E2cVVtUF9lcA?oc=5",
+  "quelle": "DW.com",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Rettet der Bau humanoider Roboter die Autoindustrie?",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPR1lqeXNWVG12UDJsZUZ5SjhQZWtzZ2NkRUp5TFJpa0EyWGFEbXpUVndvVXRCTUYzZzVqRGU5bDVZWHNRVWJsQ3AtS09iQ3pXNGpsb2ZNQzRRY1VFTEE1Sk1lYm1MOGR6NGhYbnFWMUQ3VlBCMXVEeDNGclBZRnhRYXktdFhqME5uOVNBSg?oc=5",
+  "quelle": "Blick",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Humanoider Roboter im OP, erster Test in Südkorea am lebenden Tier",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWtyLTZsNGVaZ0ZJQmVDeFBNa3lFNXNHNDFqQ01lRFc2NHRqanhLRXFuNFBBNU8zVncxMUxsdXJudmJQcFQ1TWw5U3dxTC1oLTdLWjBpeGZwbkx0bm9hSU1OekphOTF3RTFhOEZHQTk2UGdRMUJ4clM2aWx4U1JoQl9kSlRoSS1SN2dR?oc=5",
+  "quelle": "Pasquale Pillitteri",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Politische Strategie: Wie China mit Humanoiden in der Robotik die Führung übernehmen will",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPUFFnbFVRVHdGZHp1NXRZZDd4WUNqZjFYdVBxZThFQ2hKTDR2aS1xLTZEdkI0Vmk2OXBSaDJTZ3BOVlBuX1JQV0pQaXhqc2t4VUtOM0xERnc1UG9PS0tza1BIRy13aTZsSVRhcF9MY3lGeVBKcjJCYzNreTBmWnB5Q1RxeHZHTG5oZmdQOFNHcWFjLTJC?oc=5",
+  "quelle": "Finanz und Wirtschaft",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Werden Roboter bald am Esstisch das chinesische Silvesterabendessen mitessen?",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1zVzNmc1VKRm1Yc3hDQWhYLVo3VXktZTdJbWxXTmM5bTl2bHdOTWxaQ1diYmtmZDBVUVNldDk5THNwWktrS0N0MC1OVzhvYUt6cG9V?oc=5",
+  "quelle": "36Kr",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Die Robotik wird im Jahr 2026 einen Boom erleben und sogar Usain Bolts Rekord übertreffen.",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHAzMFRGaGNsbFpZNUJmSGR6LTBKQ1ptdnl2M2RHbVNkbDU0NHk4bmVTdVNmdFlPa2xCeVQwV2o3ZnhuSDhTWDRSOGtaMU5YSjdvNXdiWUVOMDVxcFQySVlSZ05XSzNrWlNzb2RyaXUxYm5QeW1QbGJackYtOVVocmFTR18?oc=5",
+  "quelle": "Vietnam.vn",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "400 humanoide Roboter spülen Tag und Nacht Geschirr, um voneinander zu lernen.",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY0NCUFlHaVVIOXRCZU14VXhNUG14VEFYNEhDcWs1NUU0bGY2ZHhsa04zMXJabVoySXg3OC1xLUhyaF81RnBQZjhrNFdNMjdjSmRXZ2xDUFo5aFlvd0dlWTRlLVZ4aGpLTWxaaGFPLXVGRGlER3BTVjVVVjV5RGlob3F2TlNpWkx2SnlQSm02a2dpZw?oc=5",
+  "quelle": "Vietnam.vn",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Ein Video, das einen humanoiden Roboter zeigt, der in einem Haus wiederholt mit den Beinen schwingt und gegen Gegenstände stößt, wirft Fragen zur Steuerung auf.",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMkd2M3NuMERBUTA0MW1fUGd1QzlmX2JkUWRxYUFsVThabDJ2dmZLYm14eGg5ZnVxOExNWHhRcEtTaENlSFlPbzdEMWRpSzk4blVrSE43Mk5vX1NBR2NZTkl4YVljVXpqei1MWFBMOXRzc1FUTS1WVEZqc3FEZWo4aEFmVTY1aE9naUE3X2F0aVQ1MUE4VzEzMmRIZjY4bGRwZl9PcWxWdG5yUGlOZnE0S1ZWOTBuY3NGazFv?oc=5",
+  "quelle": "Vietnam.vn",
+  "datum": "2026-12-28",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Heirloom designs Ardan as a workplace robot \"you’ll want to hug\"",
+  "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ISXU1cnRMbjF6QWNGX1NkTjI3dW4tYmNQZ18zR2pIM2tIY01uQlA2cEw5dkZUbnFSdDM1UXZkTC04ZTBWSWJiZGtISGxEN05iSmpJdjZtejMwaHpibkZmeUY4ZDR6Y29Fb0pYTlowaWFQUTA?oc=5",
+  "quelle": "Dezeen",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "VinMotion Wins Award at IEEE-RAS Humanoids 2026 With World’s First Intercontinental Humanoid Robot Teleoperation Demonstration",
+  "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNdnU2SHpKUk9BLWx5Z1hyeDJxZ1ZxcXlqRHBBajVQRXRMbm9XQUhmNm9MZVRxOFpTcFkyYzl6VWw0ZFVDUVJkLVFmVC1xdDhtUnBJRE9MQXBwa3RKelVKYUVnOHREazdWYl9OTXI5YS0zUVlvdXVQdmVrVG1DMXZCRVpEa1Rmcmx5Ui1NSEd2c2pUbFdndkxuOUhKd1ExQ042MmdjM1g4dFRBRTBnemQyZTJCTUpfajBLRDlYbEUyejBvMDM3RE8zRXZpa05vUUd2UXNNVWJmemNwOW9WYk1XZ0Y1VTNYcEV2bEpJdkRqVlp1VG5ZMy1hbUg2eEhmUWtpSGhwXzFQMDRJdlE?oc=5",
+  "quelle": "USA Today",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "2027 Could Be the Year the Robot Butler Finally Arrives",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBmTjJyai01WG9GaUZYRmdCMmxuTW5keTVDcHVPTVNjeXVOakNrUHZicm5jeU5pUXY2M2VNcU13aEtOaHEyTUV1S1Q4c24xcnlFajQ3Z3FBZjRBTDZ2YzRfY0U1VTNHdWJWZ25mc3NOeEVwa0N6Q043cjQ5WV8?oc=5",
+  "quelle": "SingularityHub",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Kawasaki CEO Questions Humanoid Practicality in Manufacturing",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZTdDWFAwMEQtT3p0ckZ0NTBtTXFHVy1ERENWUlRsQVZsNGdwM1M3aWltTUM0ejB6X0FHOTEzZEZETUc4cFdtNXY4WGFtUV9mSVJHWE9YX2wzZHE4bGxhWHlrT2gzemFUeEtDSHRZaVdENXMxandHVWNJNV9EcUVPX1Rnc285MDM2?oc=5",
+  "quelle": "조선일보",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Humanoid robots: Are machines ready to work alongside us?",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GSVRxbEplclRMdFJyb1RudkRPNi13Wm1hc083ZXhvYzZVMlA0SVVHUy1QNzl5djBKaDJhWTJjc1VFM1pmbUFock8zd1BPRzE4cUFndncxM2tBYmVEaHQzS0I5b25CbDBWSTZ1adIBbEFVX3lxTE1NMDgwTjNoTjNzVlhka0lLaEtDckJ6MTNvMlc5ekNzNzJ6aTVFOE5oT0xyaEVYRDlzZ1ZNYkJqRE1ZQkhzNEZrTS04eGk2LXNETVlWMEhFOElqTldGQnhXcVotUUZiWHNSRFlCYw?oc=5",
+  "quelle": "DW.com",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "In the humanoid robot arms race, China and the US hustle for a battlefield edge",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQc3p0akZvNE5FOE1DQkZ5OGZZSGNKcF83aHVaMHZVTTVlVWc2SHZkR245Y2pBNnMzZEhvNHBzcTBJTzFsd2U4ck5OMWN3c0ZRejJHWVlJbjZxS1ZLSzFRMkM0N1NfUFFxOXU5cWhPUlhZUFhQZVRlNVdrTTRmM1FsYVl6MGdJU1UzdXVoYXhQMTBvQzNyWl9ZaVJtR3J4cEV0eDF1X3l6c0FkMTNyRlJKTGQ3bms2X0pqVGfSAboBQVVfeXFMUGJOUW9fcmhQd291TXNSdjd3QktlR1gwQ3k2bVNfZUMxV3RaVFgzT3QzdmFmQ0FEc2FhNTZ4eFRiaGJWY1pueVhnaHRkSkkzRDNEUGZEc0wyYVRYRnRvWVRQdV82MGNjWjFKQS1wOXpGbVVHUjdEWkFtSE1zaHc2ZXltWG1OUWJMTkFqR0o2RVM5U3d3OEwxUDhXNVB2MjRwZVM5ZWM5VnpJUFhiMWtTRllVZmVhM0pXd0ZR?oc=5",
+  "quelle": "South China Morning Post",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Beijing leads China in humanoid robot shipments in 2026",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPYWVlYzJ5UVlJbGYyTlpFSm4xVmkwZThlRWdIcUpNeVZsTVFwZGNPRlpDSzU5cjZSeVRTeDdzRERyRE1mOGIwSkNDZVJpc0xaZ1hzRXExRFpfU3E1MHhCb3c5TjloUHNvNmZrU2YxdGJpRkJtX1VPVGxnSnlRT1hXSXFUVnlSZ0FxY3NtalFKOWV6cjg?oc=5",
+  "quelle": "International Web Portal of Beijing",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Older workers or humanoid robots? Korean carmakers squeezed on both sides",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZUxaNXUxc3o1Rm5iNWNsZXM0bWhVQm5YNnhha05QUURpSk9CblRtMzlaVTVTdFV0bmRaa1RLWHJyNmotTDEtMlhPNjllN19Mclp0ekppMkxuQS15WTM5emhRd2ljckJfeHdQSWdweUp0VlI4aWRiMktvRmtaOU02RklkVHQ4bG5pQ0drOVVDUVBHaGR3TnExRkRCTVJCUkp1a3djS1pzQjVRd25pTlNkR0JYZmhQb1Ntc3lGR3hoejN5Vkk?oc=5",
+  "quelle": "Korea JoongAng Daily",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "China accounts for over 90% of global humanoid robot shipments",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWVVVMjlOckxXR1VNcksyMml0VHhxaV9IdmNEemEySkpqY0RBQnBmYU12TU52RzBaUl8yczJHd3ppSEplbGpYYUJFM1h5MlNpazNCUXZsTHl0eWFQX1NQY3BBbkdwdWZ6VkJEazhNMTg4Zkw1NWZjRUE0QnJwLVo0VHZ6bURKeVM3OG1zYk9iLVBaenl5WU82LU5R?oc=5",
+  "quelle": "TechNode",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Robots can now outrun Usain Bolt. So why are they still so hilariously dumb?",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ2prTjhDTndXVnF6QXBHUWhmdnNla2U2RFNiLWQyY2tma3UtMGhRaDJtSzBSYnNqUDVUTkJpYktjUXlGZnllZUhRZ3h4WndVLWwtMmVYdVBmMEg3MkVqUDBDYjZueWxXTEtGNWlZRkJrSHpJLVA2clY5LXV5LV9BVWF6TXJ2RUlzbmMxaXhYZnBBaVFvMnN1UXZhdXBOQlRaOFFGbTduRDA2N2Itdnc?oc=5",
+  "quelle": "BBC Science Focus Magazine",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Robotics Giant CEO Slams Deploying Humanoid Robots in Factories to Replace Human Labor",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PWFNYLVJ6X0djUDJ2OFQxQjUzd0ZDcTNpYkRoOFNIZnpVazU0aFZFZU5QdTVvTGVKTU9PSDZWMUxjcE5VQlQyY2hXVWlfUjJFM2xr?oc=5",
+  "quelle": "36Kr",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "10 most popular robotics stories of 2026",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wTG11N0pRU0hOMUtIZk5DS2RHSHlSOVFIbW9pRjJBblFkN0gtc2Zmc2hHa2FpWFBEMDd2V0NSeUxYRHM1MEFGUDVDQkN0RUYyU0YxeGNsNXpYNTExQ3R0OE8yelVSczExbDE2Q1ZHNGIwanBhcVVtdHN0cjE?oc=5",
+  "quelle": "The Robot Report",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaWc1R3FfZ2V4M05RVG1WNkU0NWd5UFQ4aWJ3ZFN0cEZsaTdLV3NmVDQwWEt5anVFVXlGSU82NERvdVM4TzBBVEdBcEl0aHJKbTNXMWNYQVFzWlhLTVRDOTYxdFNMTWpBMmEwRE9lcEY3cVpIRTlYMnNjZHByQzdPV3FudkxRRElfUGk0NWVxeldOT1psS2dtZmxOSndOaS1QMWt6UVJUeHBPX00?oc=5",
+  "quelle": "WSJ",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Humanoid Robots Advance Across Sand and Stairs, but Autonomous Operation Remains a Challenge",
+  "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByWGxDbDJLbUNVNDZ0bExhdVRfYkpNcm91RlBTNFlod2RLa2JyU1p2eF9MQXE5dVdPNEl5UVlVTTBiaTc4bUxnRTlLbFFnZE4wNm9ScWNKWk9nVzh5VnZ1a3lPMldaQQ?oc=5",
+  "quelle": "International Business Times",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Chinese robotics company to launch ‘world's first embodied idol’",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1VakJsZzJ0dlVmQ2JxOTUyTXMyTk0zV2hOcG1qdXNFQkszSHlaZURhOUVaYTFiRUJsVi1JdGoyTE0zYWpnWkVQTGZ3RDRLZ2o3RFd6UHFDXzh0aGlHRllOWDh3?oc=5",
+  "quelle": "Global Times",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Kawasaki Heavy Industries CEO Questions Humanoid Robot Practicality at Manufacturing Sites",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNV25hMV83OFNyYTJVaDV5d2NqVUxDTWVRbHFKcXh3bUFEaWRwbnZaM2JxUXBVaE05ODRnTzR4Y25iZFRsZ1VGQzZqZUVPaTZGeUxvVnU1LWRqWURDakdaM01RbHdzckVUaXpON1dPRWw4WUVvbFNCem9Ld3FPT2hxSVBTSE5LWHQ5?oc=5",
+  "quelle": "조선일보",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Humanoid robots in Africa: Build or buy?",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT0lkOUN2d2NWclMyanNhdFl1eGc5QXQydTl0YXJ0aHdJVFZwQ3RRcjljM3Q4eDRrZE5Yb250aDdZV0xHeUlQMWR3MktYWUxzc19nQzhxeVl3blVwQWY0eVZ3cmVJYnJNSXJKMW9UTXNZS1I1cVRTd1ROa2NOeWI3bA?oc=5",
+  "quelle": "DW.com",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Mass Bankruptcies of Humanoid Robot Makers Forecast in China Amid the Industry Boom",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9HUkJEcEphcHBHdF9jOExiakotZDlpLS12b1Q5NDRqcFowcng5WDlOSTVyQll6ZnhCdVhEWGw1R01mWV9jXzk3T21Sc3hoTEJFZmNRcE0wTGxYZnZPcV9tRFdvS3ljRk05TzBlNGFiazVkYUZVcjBFMFN4cDZwd2fSAYQBQVVfeXFMTU1FTzU5YlZRUGd1aXZVSEVDTmdVS0I1VDdjcm9sOGpmQWFqQ2JjaHl4MDVBOVBBVC1BUjdpcHEyb3NWc3NYVDd0TktYRVREak0wYkctUHRhbUNLTXFFdkdlNllMS1dNazVxUkw5V25NZjB3WW9vZS1lSXFwN2V1dmhVVUJD?oc=5",
+  "quelle": "Mezha",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Emotiv and Donut Robotics to Debut Brain-Controlled Humanoid Robot at CES 2027",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVGdjS0ROcjBTTENfb2E2RExINXF4bENhNmdFZjFwckZuSFI0Z1RGYi1EXzZ2S0xyVHQxZUN5clpuMEN4R3NDTzNyWUYzRnJZRWxPT21aWnRveDZMcWdsT3E4dkZhRy1sQzRNYzJpbWpnbzA5cDB5SHlFdkt5dUJoTTZzSldiekcyWVpXd2N3dFllVlcwVlFhQUhRS1MxVjZKb1I4UWhvTkE0Nl9hWDhwRmRHdXExQkM3ZUZrN2IzY0NCTkxXTmpyT1BWSkpTcjg?oc=5",
+  "quelle": "PR Newswire",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Hands, legs and a twist: Korea’s humanoids gear up for CES 2027",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOT25RU0N5cldYbHgzckdEN3E1d0E1aEw2ZkJZV2kxYTlLTXV1QVBpeV9sLXpaSXdHRTlIVTRicVNaUlg5MlFTQkpPMVA3WlFpckVMUnl6clJnYjZUTGtuQUJhVFN4TDA1N1ZraWpDdzFRR1VoSWMxZFZlal9zUllzUmFnQWdaMlh5Rmtvak5LVFlYalpyellKT0tMbm45akNwY25PcWlnMDNPOWt2SzdsanFBSQ?oc=5",
+  "quelle": "Korea JoongAng Daily",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "LG Innotek Announces CES 2027 Robot Hand but Publishes No Grip Force Figure or Price",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPUVQ1TVdpV0NHaGZLRTdpcHFCTkFvWjB6bU5CVVR1QmswV0pwcmpIbVhlSTZtUi1jRUVDMmgtVmdJMHpjWWVWRUxHRjBhUHA3SVBRS3o3YXRKazFpQ0QtVzZsdTd4cVUwbVNiWE82WklTelRHam1IQjZPS1FJdjg4YkdFRlN1akp6VW1XeVFOd1Q0RmpIamlEQ0x6WFhFTGxlWmFySmlVbzNhdDVCWnRNZEZLMDlpVjkwUFNmX21OWHJJbVlOaUdjRFVhWXU?oc=5",
+  "quelle": "Tech Times",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Humanoid Reports 222,000 Robot Task Runs: What the Numbers Tell Us",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xanBFc3FfdjZvazZzUktXVDBaV0wzZ21hTG45TkNCeEstZWFkWFVTQTdCY0ZQRVUtYUdfNkZNd1NVVml5VDV4NW9UZzlJbUl5UEJIZmlCY3FBWW5jaWJvb20wT3Z4NWZLOTFJ?oc=5",
+  "quelle": "eWeek",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "NAU Robotics Unveils NPU-Powered Industrial Humanoid, Targets 2027 Commercialization",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBleHFlUEIxMkNjVmczUFE2WmI2OFZHY0pqbmhUSWNpQmx6eWZNQ01tWWNnZDBZaVZaejBreDlSdTBQLWlJa3gzenBNVGd6R2ZTRl9UVHBKM25nM0lnVERvM1QyallwaTFpekxmUUQ4TVE0bVVO?oc=5",
+  "quelle": "Businesskorea",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "16 tech trends to watch in 2027, according to VCs",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPR25ya2pWeUpQQWIwVDhJZV9VQS1EUjNmWkFmZG56akk3cThwcU1FcUwzekZGOXMySGc4cHhzWWJ6elFSQWlYU0wwYmJNNGFpbkdFbHp5NnFjZUZRcVk4a1ZicWprRjFFeWVxWHQ4V0tmdjNqc29fUlVqdEtUS2doVTJDckhBTmc?oc=5",
+  "quelle": "Business Insider",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Wheeled humanoid robots gain traction as safer option for industry",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSHZRU2FIc01qeFNVZnV4ajUwTEdndXpHWUd1cW9LQVp2WjN0RFN5a1RlVm9Ca1lKQzVPdmhQcnNuaE5iRTNUaEJMNEhaUDY4dmlfN2h2S0xhV05QRGdpaDdtNnl4V3gzVTFRZGFqV2JhcUszcVlCMkp6S0xsRjlJV9IBlAFBVV95cUxNZm9UQVMtQThZRlNPaGZlRWExaVFkbmhwc242SnZqRE9RMEVVR2NHMVdyNzZzUVczMXh0blJLczZWM3VENGhyVk5jdU45V05MdjVqMTNzOVhpMDNVbmNzTld1SVpkdE11di1tZ1lmaE5RcWY1Rlp0YkJUelQ2R2VJNTFqRVlEVjJucF9lRDU1cm05Z1Az?oc=5",
+  "quelle": "Chosunbiz",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Emotiv Plans Brain-Controlled Humanoid Demonstration at CES",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQzB1d1d0UV84b1BSTHFtc01EY2tpVWpqX2doSG0tc0R0eFhrMW5kalV0Y19Vdk9SOGFxOXVFUFJRMG13dTlyY3d6MTYwRC1fR2tadXpudTQxdjFtdTdsNGJVMTdvVTVJRDN6Z3JVT2p2UGZSMjBKQmtYOGxZOU5JMzFpZFk0Z1J2?oc=5",
+  "quelle": "Unite.AI",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Will humanoid robots pay off for Elon Musk?",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU1RkTkZPeEhhY2E0bDhxZnFaUU9ydkx0ekV1TjRJdExoczlKTkttUUNodjB1WmluLUI5X2ltSTlZLVNLR0xib3llWGVrRG1tNl9vUTB3MXhianA3VW9vamtZTXNwbUxoZ2JicFI3RDJIOEF1ZW05bVVTOE5Cdm4wNw?oc=5",
+  "quelle": "MoneyWeek",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Spirit AI CEO Han Fengtao on Robotics, v1.8 and US-China",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS1VYNlBqRlVaNVBlTEUxSG5YNlQxeThkYzVjOXZscGl2MW1CMnplT1M3N0d3eDVtUG5ISlVQWTBveFFsS1hfazNjTjRieTQ1TndTUThBWlVxZGV6RzZiWlZRdzkxRlhiWWsza3ItWWxLbk4yNDhLal9OekQ0Q3BpYlkzUWlLTUlUdVhXWmpzMWJQSDlBVWd4X3d1ZmN6MFhMMjR2SWZqc0IzT01xNldzVTQ4SQ?oc=5",
+  "quelle": "AI Magazine",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "How do you break up with a robot? | The Straits Times - newspaper",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNLVZEMXhQWFlpTnR5Wk9UQmFHamdsejJkTGVYMDJyR1VrY1hZLW5TcUFQa0E3YnpjNXVBQkZyRk5jNEJlaUtpZlV6aVlWM1FWaHJuSkdLSXlnUVplR0xjRFhNZW1aSWlsUUhIRU5pLUVtSFNsVkFmbXV5UGl2Q2RHbEJoSWhZbEw5Qnk2V2U5ZEZoWHhFbFNZ?oc=5",
+  "quelle": "Magzter",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "The Robots You Loved Most in 2026: A Phone That Nods, A Robot Duck, and Robot Vacuum with Legs",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1EOXEzR3Y1QnhoZkNvSEMzWk55WWFpc0R0WHhqWE5FY293NHBmQ1pZRmpQNEhJTnlHWWNzTzJ5V3V0ZmhWcHFUd3lCSUExZ2c1WldTQlVEaEVyVmRwSXlCUmtITEVjSlJRZThPYXdJTS1qbmRucTZOeA?oc=5",
+  "quelle": "The Gadgeteer",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Will Robots Join Chinese New Year's Eve Reunion Dinner? Discover AI's Role in Your Spring Festival Family Feast",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1hZHNaZXFSTG9McjNZTGxZWi1fV05sd2hYSzRfYkJIXzdaTFd2WDdCalhMM2xuZHYxcGtvektzMFNjSzFtV3VEVVZHTVBYc3IxM2dj?oc=5",
+  "quelle": "36Kr",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "LG CLOiD Goes Bipedal at CES 2027",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oaGZwS1cwUEZnOG1MVy1iLVZNVnpKTTlUSlpmejlOS0k0ZXFPNWhoemVKT3NnY0s2NF9hZGlYRnFKX2ZPemxQZzgtMTN0LU95SzB6WVVIZGhXVWRJMVoyVWV1aFEteC0wMGxhUEl5SXZ0RHJ1RXNB?oc=5",
+  "quelle": "Hardware Busters",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Humanoid robot in the operating room, Korea's first live trial",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR3BYcXpjMXZnR0xlbEEwdTduREhyZjdvSVdPZzhpTk5VOW9tTDFyS1JFOXRxc0s5Q2phajFoWmlYZERjZk4wcU0tVXhLSGVOcUxpQTBkeTN0bHNUamlDTHM4TVI5ZldkQkhsZ3lkNDVoenNldV9UX0tMSEdtM1NPa29KSUo0RlliVDMteVBWZ2Q5M2FIbUh2VlR4N20?oc=5",
+  "quelle": "Pasquale Pillitteri",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Korea’s factory floors could give it an edge in physical AI",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPcTZBc194cTE2eERfckJONkRhcTJoX3ZFa0Y0U2llazRjR19PQmRQYWh6bG1OT1NzWWkzTmlVd25KMHpYejBmbnRySnAxMkJZRE85OEd2d04yanYtOGl3WWtRM1ZMZ1dkOXpIeG00cTdoQWcxQl9qS3ZrY1ZvV1RGQ2V3UFBpMkxZSFp2OGYyWF9ZRjk3WkFOVjRTQmR1dFdrQmZ2NlZhS0w2allVREZF?oc=5",
+  "quelle": "Korea JoongAng Daily",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Kawasaki Heavy CEO Pours Cold Water on Humanoid Robot Hype: Mass Production Doesn't Need a 'Human Shape,' General-Purpose Robots Risk Being 'Jack of All Trades, Master of None'",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1IQ1E2R3RLeUVZajR5eTk0ZWF2OXp5TU9wU2kxbTBHYks2VFdYN1JLcllnOWxHOG1hcnUzNXAwdWdJLXl3QmdkTE5scnI1SzN3VVNid1BjUWFSdld5NXZSZW50eElZUUN2c1RZRE9jbGV0enZaT0E?oc=5",
+  "quelle": "BigGo Finance",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "China produced over 40,000 humanoid robots in first half of 2026, output on track to more than 100,000 this year: Report",
+  "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQU3pGWFprZXVyMV9KSDgtd1Zvd2czcEp4dE81MVgxbU1CYkhEZFYwR05QNzZFMjNLVGxnSml6NThVRVRfaXhyYTNvTEdORFFpajhBN0tMR3ZVZHJxQmw3eks0T3R1SmlNSWFnRS1pVjVWVnNYcTV6aGNLc1ZaWHVidjBUY3QwVXQ2MnNXa1FEYU5Oa2NHUW1nQTNGb1dzbmpFUmdYZmVhdHlUTnJUaUFLYWpLa1lKRzVhSGNaRm05dUtmQTdHM3BQYlBNbERkZXdLU3FMR1VxNHlxNVRSZEVuMlNVQ2w5ZjFaU3B3LTFsd2NyaVhaOFJKa2VsTlM4RTVhUE90blE1b21xcDVhcHBURVlB0gGXAkFVX3lxTE44Q29lWW92LXc2b2xPVGRwdWVHU2R5RkdZWlZfNm1sRXdvTlZqT0VVd1ZFWEwxWnlwVGI2Mm93VXBQb2RtTFR2dkpybXRKSjhWSWZ4S19vLVBwZDRPUWFtVWZkdU5NYXRwcll5SjFBODh1cmdJS2dDRjVNU1pkenNPcDdadkE4alNCYkZTY2s4UDY3TnZaX1NMcmRZQ3BxMnpGLU90QndlUHRqZnhWdlNfN2pmX0ZnN2t2TS1Fc2V5NEVJZGdweHoyY2FlQzN0YkcxdkVyLTd0SUhVelpXTkt6TURtYjhjWnVpS3lPNUVWNUhrWDNuSUwwY3VXbnBobE1RUDFmSm5wV3JWYzZ6VXBZV3o3X2dMRQ?oc=5",
+  "quelle": "Livemint",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Kawasaki Heavy Industries CEO: \"The Race to Put Humanoid Robots on Factory Floors Is All but Pointless\"",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMVEJzdlBKamE5RmJreURGYlUzbHpuNmlmZm12OHNMNldPS1hPTHhvMU5UaHg5b1BUd2drWG1LQUExdXZuUmRLN213dFNpcGhueWhoMmVidFQzajhHSHBGVk9ZZXNERHcwalhYTTdHR2hmQ0VVenc?oc=5",
+  "quelle": "BigGo Finance",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Automakers ramp up humanoid robot production using carmaking expertise",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNWFphZ0lUdGl3eVhJOFFkdURabjZvT0hUQTlHX1NMVDF1akR0NlZ5WFVqc0U1d3dvMlRJSWttN3lSNlVHMTR0UGRBbDhjZTg5MEFjeW9OaUFBeW5Ec0lJTXN4SWdnLTk4UU1BcTBoVkFMOVhaanpyYUZ5X0JrWU82UWxn0gGWAUFVX3lxTE12alY2SnJsLWZvTTdCMkFIc3B5eFg4eUprLUJoM3FKdDQtUkhvSXYweDNxdGdmZ0paZDlNcERLSjJ2UDFadkttdlh3dmlCZ1RLRGNTLVIySFBpQzc3bWtRcmJiWVhrcGtOQUpHTEZnOWt2clh3RmlOMmhVRWlfNjg3eWNkcC03YkFqMUNfTzdHY1QwWjQtQQ?oc=5",
+  "quelle": "Chosunbiz",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Hyundai previews Las Vegas robotaxi operations in a Boston-set sneak peek campaign",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVlN0bEpaRkYzejhDbHNMaDJGa3hyT18ybjZPS2tVZzBOSlgyTnJwYnZyd0RRcnNNaWllUGt2bzRwX2JPaDRUbDdwOGZnaVp6N3k2bm9vV2FQeXF2enFrNlBUZFZlRkpadUNCZlRnR3h3dnl3WXdvZ1lLMU5ZQmdXREI2a010eXZVTVJ3eVl5ZzUxZXVDUGdISm9mNjBYUFA4VEtKaTYybFpncnNpZDQ4?oc=5",
+  "quelle": "marketech apac",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "How Full-Body Inertial Motion Capture Enables Humanoid Robot Teleoperation and Data Collection",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZVNjcnpKVTJsRkFRNU51M2hPWXNzTW9VZk9EYmFlWUYwdXhHRndUS0VwU2NfQ0doRGc3LWpGS1p0SXFNa0FYV3BCdDRNZ2YwWW8wS2REaWxmMmlkX2x4MENwSXdjbUJOUTNiWXpMLTVYbjFNUHFrVDdCMVJ2dEdLekVCV3RnRWhoTW5BT2xrelprbzhseFJvZFItTnNsN1dsNlVETkFhVks0R3ZEbnoyTTk2VGZOeHFGNW44WWF4Mzh5bFlheldVeE1nNDhLRUp3SjVwQ3JXa0w?oc=5",
+  "quelle": "EIN Presswire",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Robotis Valuation Could Reach 10.7 Trillion Won by 2028 on Actuator Growth",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5hYXhuTlhIa25FNk4xQWFNUGFoVFZYend2VHJPRF9xRTdOU00xbTBlX24tRWpxVWFEQ3NFVW84NDN2aUpsWV82SjFwY1owRW1PcDFHc1gwVmt3cWdlRUxPVEV0RUgyYlVZY3oxdkEtS1hQeWpv?oc=5",
+  "quelle": "Businesskorea",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Can Innodata Make Physical AI Its Next Recurring Revenue Engine?",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVGw5MjgwMnFpRFY4RkZjOF9zOVJ0VXFZRlBVcC01cFBUYXAxdGxhV3R6N2FwT0FKdXVFNndabm00ZFROUzJqMHViUEpfY21tUWpaRzZJMVZPcThZSWJZUVI1Q2t0UUFDN1ozb3RudDFjT1Q4dmpoci1vdWtNVDU2ZXRjMW9SMWNrV1g4NWY3anpudjkyQlFYNkt6UmlkVnR6dnQyaVFjaUYtWW5aNGxPMTRFdGJsal83azJ3?oc=5",
+  "quelle": "TradingView",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Three-meter-tall \"super humanoid\" capable of lifting 600 kg unveiled in South Korea",
+  "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE45SHIzZEl2ektwNmlxSzZpWmZIUGI1c3gyUVB0c1QtVXpKYWs3VkVxZTd4c3FDRVh0X0lQRGU1d3lGc3NkSlHSAUtBVV95cUxPT3pCZEowLWFENWtxa3F2eGtSOE9GemZZaEZjc05iOWdobTZGN0ViREZ3XzZTQzhRV0xkSHpJSzJoMTdWQ2hUTHJncEk?oc=5",
+  "quelle": "Наша Ніва",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "CES 2027 Preview: Physical AI Takes Center Stage – Robots Face the Critical Commercial Implementation Test",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA3bWVTZEVPUXB0M2xVcW5yQnlGdElTNWNXOHRFU2lpeVF5enB3enJSOUhqLTlYVjFrRmZZTGRzdlZyUUtOSWJkZlM1aF94bVZYUU1F?oc=5",
+  "quelle": "36Kr",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Shenzhen’s RYSEN Robotics will show a new dexterous robot hand at CES",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWjctbkstdHd4V0dYRUIwbzJiVzE3cmVhVTJSNHNmR201dzVuWHAtcm5Wa3QtVnpmazEzNWw3X0N0czdPb3A1QkN6S1VONllJak43YlNZdnh5MVdRWGg3OWVVTDNvSGZ4NE5iamFwQVloVjAwVVdJbVd0aFhaTUlBTzFpWGdVZnRVRU5rMw?oc=5",
+  "quelle": "The Next Web",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Startup Raion Robotics Joins Hyundai Rotem, LIG D&A in Race for Military ‘Robot Dog’ Contract",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9hODBoOXBUQ09sbDZtS2N5Rm5tSWVMdFk2Yk4yTWNwT0VwQUtGMW5fV3RSY3BmSGtZeDVXbkpDV3FKMlJHS3kyTzMxZ3p1YldUT1ZQUHZkU21nS1c5N2lRX29PQ3BFZzhKU0FIcFdBYTRUeVN4?oc=5",
+  "quelle": "Businesskorea",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "EU faces widening tech gap as robotics growth accelerates in US, China",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1VWUZYTlVpVFd0WnI2MFlqSy1JRDB1SFdIT2l0R2dKSzMzNnJtdHJKelMwYWRjQzRPVXA4?oc=5",
+  "quelle": "Howl.Link",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Robots Move Into Factories and Offices: CES 2027 Becomes a Battleground for 'Money-Making Physical AI'",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03RkdVQkI2cENVZktiQ0xmZ0dYWmtmWTZodVRXUmx3bjNQVUV4cTVSWUQ3UUJLMjJHQVZNVU95RVQtbWI4VGtxNXRIbnNaTVRMQ3dGdzFYTk9FT2NDYjF3YV90VzZjQ1pNQkN4RDVpTTVGRGwyNXc?oc=5",
+  "quelle": "BigGo Finance",
+  "datum": "2026-12-28",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "What Robotics Experts Think of Tesla’s Optimus Robot",
+  "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPcXJDR3R3elFscjlnNkk3cGc3R3VNcGZGZHFuZDROUjc5ODE2bTI0TGJYSS1pUGlpQnlMMWRUNFdsd0czVHpTQnF3NmktQldmTnNWYVRuTHJTU2pVM0xncW8wMU0xak1HclhvcU02SmR4cWNLemgyd1JmT2RhRkU5V2dhQmRNOGMyNWx2ZGV5RDNNNmJrZEZZYnRUM0Q3Zm1Hc3BOOWFFTzh2dGphb0gzdGNxVWU1ZzYwb3pMMW0wYVRmZWVpZ3MwS2VjOUtvbkVsRFpFczFWWVR3d0dMeEZBWjhXQzBVN0MyQnhIck51b09qYUItX3lFRjNka2ZRUlMxVlJ6YTVaRUtVaUVVVkd0MDB5cU5Vdw?oc=5",
+  "quelle": "IEEE Spectrum",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "tesla-optimus",
+  "lat": 37.39,
+  "lon": -122.15,
+  "ort": "Palo Alto, USA"
+ },
+ {
+  "titel": "Figure AI puts 400 humanoid robots on round-the-clock dish duty",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1yZ0pLY2ptUzlSb1RrU1FZSkN0eTJzT3daSXBJNEViVzB1bE9xQ0lZMGNXdGJmdkFqZHB0WUlPWDYyaF94SDRSeGdQUXZjcGIzcUZHZllkTWJScE1JOVhKd3VCdm5vc3FCbnJEQkt2ZWpkZWhxNi1XTA?oc=5",
+  "quelle": "Crypto Briefing",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "figure-03",
+  "lat": 37.34,
+  "lon": -121.89,
+  "ort": "San Jose, USA"
+ },
+ {
+  "titel": "BMW’s Figure 03 Humanoid Robot Test Ended by October: Report",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNQVZFRjRsUk9oeUEwaFpkcmRqNDJUNmtwazdPNURucnM4X1hfaVZKU0phc2p0WmxvVE5oWVVxbGlCREl4aGVMYXlDX3VCZWFyWkprQjZFbENLdVpJZHAtUlowZlpsRFJvZkFDWEdCQndyVEVTRXl0NTFiM2hHa2VlTFpra1JrQnFkODRZb1RPY1lxZlItejJj?oc=5",
+  "quelle": "Electric Vehicles",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "figure-03",
+  "lat": 37.34,
+  "lon": -121.89,
+  "ort": "San Jose, USA"
+ },
+ {
+  "titel": "Boston Dynamics Atlas Robot: What Its 98% Test Score Means",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSDJBcEEzdDM3WTg5bDVMb045b2x5ZlVQWVR3V3lpQUpWSUZBVHR6dnZmNHhROUpIYkdTOWhMTHd4N01HekY0Ykt1bU11OWtYbFg4d3NOdFFlZW53Q1dEQVp6bXRROTZpRU9LS1ZTdmFfSUdOdnQ0THF5QVM1LVNGMHJDaDJ2SF9xSXdqSmozdm9OMDhscTNUX0xpemhLLTZTcm5CdnBn?oc=5",
+  "quelle": "Techloy",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-atlas",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "UBTech und Moli Nai Bai eröffnen weltweit ersten Flagship-Store für Teegetränke mit intelligenten humanoiden Robotern – Eine Innovation an der Frontlinie",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ydERWaGN2MmE4Vm5pQVpYbG9ZNm1xQWFQVjRSbGNyX2RWTVl1RmE4NjF0TDZuU2luYzNwNVU1UFZVSUhFRzZnR254ZVFEMVNnMzNv?oc=5",
+  "quelle": "36Kr",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "ubtech-walker-s",
+  "lat": 22.53,
+  "lon": 113.93,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Ubtechs Walker S3-Roboter: Produktion übersteigt 5000 Einheiten",
+  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE85UTB4Mms0Ui1YaEN1ZWdST2pFUGxQZTNvU05QdTVXWUFWaHliS0t5UHQ0S2hIM2ZiSFcxOVI1Nm1YOGhtcGFkdGQyNW9JdmxTNEl1VFhJSXhCZi1sb21MekVJUDZJMWJoazhR?oc=5",
+  "quelle": "HiTech.Expert",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "ubtech-walker-s",
+  "lat": 22.53,
+  "lon": 113.93,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Ubtech Robotics Aktie: Ein Walker S3 macht die 5.000 voll",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOThLeXlsQjlTaUk5aDhHWW42UjNPZTVCWnNSUFNUS0N4MFlEbENCVS1RSXRwMWRjeE9nZDlWWmwzSFdyaWNHYjNLRllVWkgzck9jWmtOTER6ZEdZeW0xa0tVVmJja1hmRy1YZzczNzVFRFhVMVJaYzVlRzlpRk04NVBlSHBwVTIxSlEwanp5N2o4REFjN2hSSVZOX3NLS1dtMk9KV1czOTlOems?oc=5",
+  "quelle": "Börse Express",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "ubtech-walker-s",
+  "lat": 22.53,
+  "lon": 113.93,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "UBTECH baut lebensechten Begleitroboter mit täuschend echter Mimik",
+  "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNTJyU2xGc21yTGxMTGhtUWJNUERUT0M5NHFZSVRVTjUwbFRsQXRxS09lYkNQTWs5alBlSnVWWnkxVmN6ZmtSQWhVSkFaTDU1SFVLNEZWcWxDQ2p0MzlCV2Y5a01PMHBib1B4ZGxFSHRHYktmWWVHS2hRdk5Bck5TZ0Izb2hZektpbGFBRWpJaHYtVDYtbG56UDBjOWU5ZFhZa280MDFzWTZLRmpYOUNkVkE5UUNGRXA2bEFDMFFzWkdwenkxNXFFaWxSazBVUQ?oc=5",
+  "quelle": "Forschung und Wissen",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "ubtech-walker-s",
+  "lat": 22.53,
+  "lon": 113.93,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Humanoider Roboter AGIBOT X2 balanciert auf einer rollenden Kugel",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY0pUaWxhQ1BIVmlqdEgwRWFyNjlteDVaR0hkYjBJaG1Pb3RWVjdYU1VqLTNMQXpvbUNCYUZiME1aVVZMeTJjdUxVTFZmVnhtaDFIa2U2MGJYbVNkTWJUZ0VqdFptYjhyUkRWS3VJZGhUS1FBTVM5SHRxX3ZPSG4xMEV6YWNYZw?oc=5",
+  "quelle": "Tuningblog",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "agibot-a-serie",
+  "lat": 31.22,
+  "lon": 121.54,
+  "ort": "Shanghai, China"
+ },
+ {
+  "titel": "XPENG IRON, the robot mistaken for a woman, arrives in 2027",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxObHE2aHE5STdUbmp4Mml4S0lMeUgwYk9TUUpkSlVzbVlrV0RQNms2QWJ1aXQtZ1NhcDFQWHQtZXFRNmx5TVdlS3VlTWp1a1dXMER2YkZOdW1xTDN6R3RnMXlHdW45OFNpU2VRMUdQLUtTZFlZUngwcDJLM091RExpTHFnUml0NE00TFRYNUF3?oc=5",
+  "quelle": "Pasquale Pillitteri",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "xpeng-iron",
+  "lat": 23.13,
+  "lon": 113.26,
+  "ort": "Guangzhou, China"
+ },
+ {
+  "titel": "XPENG IRON kommt 2027, der Roboter, den viele für eine Frau hielten",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNeXJnUEFCUlFYbzNoZ0h0bzZZMTAteGNzZnNVbGw3Ri1HYkdTLWRkcm9jTEFYV3didTc3UWZ2WVJ6VW91NW9KMWZQQk9BeURFeTFmNExlRUNCTDFhMHoxSGhqUXYtTlNCWUUtb0hlMkpmT2hkdDBoWVluZ3R6VUdNaXJoUG1PVzlKNVY3cV9udHc0c1ZTTk1tcXByZw?oc=5",
+  "quelle": "Pasquale Pillitteri",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "xpeng-iron",
+  "lat": 23.13,
+  "lon": 113.26,
+  "ort": "Guangzhou, China"
+ },
+ {
+  "titel": "EngineAI Says Its Robots Can Ride Escalators Autonomously Using AWKN",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcDBrNWh5STdqTE9FSk9pYVhaUkoxRHE5eE9iZERKRUc1TkVBLV8tZkxycERMOUNVYlNLaHRFN0JoM2dwMVZzU284N2lqcTZzaG5DbEVnQ3VLeXhXbTZVaGx6N1NhU055ZV9hQVZqbzlaTFlQREFFSm91YW1BbVlQdUNYMElZQQ?oc=5",
+  "quelle": "Pandaily",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "engineai-t800",
+  "lat": 22.55,
+  "lon": 114.05,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Humanoider Roboter von EngineAI fährt selbstständig Rolltreppe",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONzVYZnB6VHdmMmhrYzJXODlyMjZHc2dvM0JnclhfYmdwUWFrUlJ1elFhMXUxRm5tUHZXQnlUNzNZalZGbThDS0JEaFk2MFpzQ25FNW5nR0sxX3VTT2MwaFhfSG91d2pMS1ZIQWZ3TWh5b3lJbnVSSExseDVUUG8wNHo3TWhFWVltYUE4U0ZSSUpLR3hv?oc=5",
+  "quelle": "Tuningblog",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "engineai-t800",
+  "lat": 22.55,
+  "lon": 114.05,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Adam Savage Demos Boston Dynamics Spot Robot",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUXVoYm1oRHhHV2lDSDdMcmhSQk5rWlFsV2FjN2dLRGRWT3F0c18tc3paV0pLbWZNVWNkUG5xcmw4OGtfVXlKbFg3TkR5YS0xTFRILXBPcnRmcUV4bzk3Ulh0NXYwZGZQS2RnLVpDWFg3OU9BckwyVzNuTVdiUkp0dGdB?oc=5",
+  "quelle": "The Robot Report",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-spot",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "Canadian Army Tests Spot Robot Dogs for Bomb Disposal at CFB Gagetown",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObU40bFVfdXJHSFVhZi1yNzF2VUI5VDhPeEk1RDc1bHo3XzJoZnZzU1RLdEtBaE9aRDRwSjdsU2RWeUs2U1FLTGFZaWdPUWw2cnlLUThtdUk5ZENzNlRUWnE4NDQtMzVYZE5XLS1uRHdiOHo4SENwQkpJWFNyZkhIeXJHNmoyWFlDbzBuNHl2ejFoV0ZxRzdtNW44M0l4U0xvaWZwT1BDcWprb3J2N1FtaDVR?oc=5",
+  "quelle": "Around Prague",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-spot",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "Boston Dynamics’ Stretch ready to automate trailer unloading",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZG5VanJCcHN2bUtnUmNub1NCMG1ZZU1TVEdDVGRfREtDODhkVzd4dF9UUDk0dmNsRjd1dElnS1BNVzJiSDlDb3lpeG5RYnowaUg5dGlzNzM4bFJxY0FRbWxHUWFFTWZGbW12bURIekJwWjAtYzFEN3FfalJybzFCUmNmRHFkQ0FjTzgyZm9qajRtLVZlZ2c?oc=5",
+  "quelle": "The Robot Report",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-stretch",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "FANUC America to show robot arms and mobile platforms at MODEX 2026",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeFpYbVJGdlR5ZzJUdzAyTkxXTEFhYXJRQkx6WUpXd1lyeDNoRXV4TnRxcnlkaE0tV0RxZTNvNGhkbm04WTcyT2J3VHdxM29tVWVzWTUwSTBWSDZNZnZnRnNLZndlRnNMVnF0Q3M2S0lrRkItMjY2NkFQSmc1dkxsX1VaQ0VDY2ZlQkJjYXlNeGM4eGFkdzZ2eGw5aklNUGha?oc=5",
+  "quelle": "The Robot Report",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "fanuc-crx",
+  "lat": 35.46,
+  "lon": 138.84,
+  "ort": "Oshino (Yamanashi), Japan"
+ },
+ {
+  "titel": "Amazon: Roborock Qrevo Curv 2 Pro Saugroboter mit Wischfunktion",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY1R4Z0xiTFJxQ0d0akhLbzRBVTV0Q3pZSF9hSTQ3VEpwWXl0TjNuYWhjWmNSMTBOMVVqQzJaWHpMZmRWLTk4aTg3cGFqaHNfQ2xEYnNaR29KX1djTUVCQkJoTzNwTEhHMWw1bHFGcHZrMUdfblFRMk5IajA3bGFTd1c4N0RYQ3FaQlZXcGlfSWxHYUFGNFVDNzctdnB6MDVoYlZyalFkeXFYMmhicmpDNHRB?oc=5",
+  "quelle": "n-tv.de",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "roborock-saros-z70",
+  "lat": 40.07,
+  "lon": 116.3,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "Die besten Saugroboter im Test: Aufzug für die Wischmopps, Greifarm für Socken",
+  "link": "https://www.heise.de/bestenlisten/testsieger/die-besten-saugroboter-im-test-aufzug-fuer-die-wischmopps-greifarm-fuer-socken/2dxtvlp?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+  "quelle": "heise online",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "heise online"
+ },
+ {
+  "titel": "(g+) Intelligente Robotik: Die nächste KI-Revolution könnte am Fließband stattfinden",
+  "link": "https://www.golem.de/news/intelligente-robotik-die-naechste-ki-revolution-koennte-am-fliessband-stattfinden-2612-216707.html",
+  "quelle": "Golem",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Golem"
+ },
+ {
+  "titel": "Industrieroboter: Kawasaki-Chef bremst den Hype um Humanoide",
+  "link": "https://www.golem.de/news/industrieroboter-kawasaki-chef-bremst-den-hype-um-humanoide-2612-216745.html",
+  "quelle": "Golem",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Golem"
+ },
+ {
+  "titel": "Humanoide Roboter in der Massenproduktion? Der Kawasaki-Chef kennt „kein einziges Beispiel“ – BMW schon",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRVhkblBPMjhndUtWUV92VDBZNEI5OFduVzVuU29IZDZGc003NERzNkJGZzZJbHgxQ2hMUExVMHBFci16NXlTQm9WbU5aZWRpQTlyTWVLOVhYN3lSUWU5TlkzckQ4V0FHSjljMmNwb0pJbWlZWnBwb2lVTkt3blhIZnJn?oc=5",
+  "quelle": "t3n",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Roboter-Gigant CEO kritisiert scharf: Humanoider Roboter in Fabriken als Ersatz menschlicher Arbeitskräfte – Warum der Branchenchef gegen den Einsatz humanoider Industrieroboter zur Arbeitsplatzverdrängung protestiert",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1rTlRGX1QyUkMzV3lJQTlBc3ZCa0dxSXJ4b3I2cXQyUTA4cjA2RmMyeVA0TExMWmhyVUxueFFVMHZGOGdPaHNOXzc5YU5MVDc4X0hZ?oc=5",
+  "quelle": "36Kr",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Humanoide Roboter überzeugen Kawasaki-Chef in Fabriken nicht",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONnF4Wl81UGRSdnFrc0tpSVFRVjVXSlhRM2ljX2dmbEpjdzVDNWJ5WGVaN0FJWjBabTdVMDg0enBxdjctVkpFU2VJbk5QWS1MYlFNU0hXVGNKeGFaUkxibFRSS0RIcVRRSlBZa3B5V19nOWRXazJ4R0pQUkc3dXFiZjBNRkwxek1hMUZUVE5VSW5WS0VzWEJfelV6RGdRcXppdXhNTg?oc=5",
+  "quelle": "Golem.de",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "\"Blinder\" Roboter kann skaten wie ein Mensch",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNM29Ib3pSTG1NaTM3UjhrTUVmZm5kZnR3Y3FlTUdWd3J3X0NPZDkwbXpqakFvQUI1eE5DYUJnU2hwTzUwRF9jVC03bWFrcEx3emRnQmVqRGlOYkZuazlaMlMyVUtNZ2k1dGJ0aUdPRFVyRGtZVFFmcVkza2xlUE91ZUVTWUVrNEtrakhIU3hiN3BxWmJCaG5ZTkdnc2tOckVJY1R3?oc=5",
+  "quelle": "MDR.de",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Humanoide Roboter: Kawasaki-Chef warnt und baut selbst einen",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPYUVrSlpwNnJPYjF0dVRWcVFEWXdTdVdYVExXQVNkN20yVWlXWG9hX1JpalFsNzAxWEhaWWVzcWV2QkNITmQxWVZMcjZpN2ZBOElxcTZnZGFGdlBmQnVWZ251S3N0VjZTbF8tUndXYUtXZlhIbWoxMFdYU2NTRU44eXFR?oc=5",
+  "quelle": "AktienCheck.de",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Ausblick auf die CES 2027: Physische KI rückt in den Vordergrund, Roboter stehen vor der großen Prüfung der kommerziellen Umsetzung",
+  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zU25idGdtYWFLaUZmZ0xwUlB4OUNZLTNIdklSazU3dmtneU9wazFyRVVkcEtNS1FYSld2RnhteGZyeklPc29WOHE2WWl3dXVibWhJ?oc=5",
+  "quelle": "36Kr",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Humanoiden-Fabrik baut tausende Roboter für deutschen Traditionskonzern",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV21VWjhnTWxWb1ZBcXZsWFlTdXZBdDRHMTl0UDlZX0p1NzZoMUNuc2U1cGt3UWVLSkxXb1dEdVNMSmY5c0NSdjhyUjRaRnVad0g2Mng1N3A2eWdlOTFDQUJuUkpES3V6TEt1UnFsX29ORmxJa3lKZ2h2MEllUTdTWWkyM0E5Qk9jczlDWlZUWTlmaUZMWGxoZmVMZkFiUDlobTc5bEdCX3ctYnhxTkpyUUJkekZLX1E?oc=5",
+  "quelle": "STERN.de",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Kawasaki-Chef hält humanoide Roboter für Fabrikarbeit für überschätzt",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWczWWVXRENMQ2hfb1YyS3J1cGloMnlCUVZ1d1lkWTUzZVpHQ28wbmxkZTlXT1VrYjdwX09DTzQ2NDY2X3lOUnJ4OEkyRnNhdV9LMWV6V2xMaG9uSVVZYWt6NTVXa0NQWWFOeUJDc0phak5ZQTRvem1jRzVrVzZjbm15MlVhcDdtdVBzcFdWRmc4ZUdMVVhJWQ?oc=5",
+  "quelle": "aktien.news",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Humanoide Roboter: Kawasaki zweifelt am Nutzen",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRW81UzZVZFNsdFlGaU5iYWhLazQxc3gxWmpodmpzTUxTUXdBZFRWT3g5dUlYcWRYX2FWM1VDMnZucmFQZVFkSUxsbXJES2xfa0kwemp3NW5NdEdQQkg1aTVhLTJuMXEyekZobUs1cWRhLTloMjItdkZkaUR5MDhGenhic1VGM2RmTFI1SDk1UERKdmdXRTV0QlVLSHppZEdUS3doWnF2YUFyZ09xQm03VHdsSnFuc3FqWHc?oc=5",
+  "quelle": "KarloBag.eu",
+  "datum": "2026-12-27",
+  "sprache": "de",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Forget humanoids for routine factory work, says Japanese robotics boss",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOG5EaEYyQjVDYW5QNGVGQXByQnVfOXlMZUIwbkFDMV9LNk9NcnJOLUt3R3J4SXRDQ1FvTkFsWFVDbGNRanVDWjlVbXpGR2NxdXZZbTBlZU5pVFd0cFd6RWxLU3BzS25lMklvSGpKV1hDQjR2Q1FLQXRvN0p2ZU12ZnRXSHU?oc=5",
+  "quelle": "Financial Times",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Company video shows humanoid robots assembling other humanoids on a pilot production line",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOb1VVaU5aNHdKc2FQX1RVcU01NUVDa3F4X3VTeTM2MkZnMFVCZFAzb2JoSEJJVU9wNjhWZlI4aDBTbDB6SW5QWW95emNZbTVVcFFHelVHa1I5UmttdTNOcFFzV2I5SmpmY01WeDFBeDR6UDkyMy1ta3ZJa2VwLXJ1Y2VTT1JmRHB5a2M2R2JQODVQU19y?oc=5",
+  "quelle": "Yahoo Tech",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Korean giants step up humanoid robot race at CES",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE55V3AtUlkzdlFPWTM4RUtWSVhKeVNJVy12N19vYTVuOURaaHVabEdTR2xBNElWWUVhM3pfR0pmSnQ0R3ZoLXFYb05WSGxOYjg5QTA3WFJxZw?oc=5",
+  "quelle": "The Korea Herald",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "China's humanoid robot output set to exceed 100,000 units in 2026",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNS0dwZUhFVmtHaWZXYVIyMkhCVER5cVJHaVZEN0RRS0lKZVQ2UlRWdG03b252Z3ZoaDNJZnJIeVFJSkxHRlU5X1NWMjh5VnZPbnRvaEZsME84eHJiQUJKd3hoSmtQTWNVZThLR1hqNnZhU0JKbEdqYnZWSUNkc0NvUHFNckV2N2hmMjlNYjdXWEY2S2FjcFZxWHF2RE1nZG9UWmRMbW13VFJld2tSZk14Rzk2dWIxYWRjWkNLNV9PVQ?oc=5",
+  "quelle": "CGTN",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Kawasaki CEO calls humanoid robots almost meaningless for mass production",
+  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd1JzaWx4aFRNekRfb050Z05QTFBtWkdMN01abVg4eDdDMkpyckQ2ZXNrNnpUeThNdGthWVJ4d1FjbFVRYzUtWnJ6NUNWcDRnaTFrMWpvTm1WOG5VQjM1NUJaYTZraGd2dVhRVXpPUnJyMTRtM2VpenFDZzQxVU9Fa3FmUm9xaU53dkU1OHlhQnFZdlplVUJScXlFNnllQ1BnWFhv?oc=5",
+  "quelle": "Startup Fortune",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "From racecourse to factory floor – a year following humanoid robots",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1GTVJzT2tJRUo4aVdCZVoyM2dyNVVHOG5GWjJpRGxZWmU4OTRIamI1QkxyaHlyUzZ6aTlLMmM5OWtibDVoYm5WODc5WGVpYXdBa0RxQW82Qk96MFh5VjdrWkpB?oc=5",
+  "quelle": "Global Times",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "SOOP Unveils Supers Humanoid Robot to Film Livestreams",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15VnhBdTJsOXA5amZhTWV1RTN3aTNrVndqSGtQdFZSY0lTTUhWS19YR09ia0Z4WlNFMHhfelhWMkhJLUtzTE5CNEVBck5TME5wU1pzMF9WMFFQSGMtU1ZJSElwUDZBaHpMVy1yNnQxZDJmUkRhSHdRaVN0Zw?oc=5",
+  "quelle": "Emergent",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Fauna's $50,000 Sprout humanoid robot is built to give way when pushed",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSFUyWkdJOTFtMmNkYlZZSk9RNGdVZGVTeUdkQmJwdXhIZzV1eUZrbmpMTDVGdnlrNzY5NmRlSElIbm45YVI5emQ4clI3aUVKU1JoX1VEaHpjSUlPZUlTbnB1dS1NSUlfQnZLY2JZWnh4bnpDT3pEZ2FlWmZrOXNGd2dXNzE?oc=5",
+  "quelle": "Yahoo",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Nearly 30 Chinese Robot Makers Collapse in Two Years as Bubble Fears Grow",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPdEwtVHNEXzZXQjhHaGt4VW1ZUWZrN3ZyQWdRV0FJNFlnSXpjTTZmRGdXTnRDTWNxc01pYy1xRmFnSVBqTUtVYTZrczZZQmtmTFhxWEdSNWtTd0NIWjVBaE1sZk0yT3BrZnJIeExlWG1Za0JvNXFVdlVwTGFHUGswYS1sYmU0TW1uZ0g2SFZoYmEzdkVPdGJNbEY1bjcwam9MbVdNQ3plNFhIXzhBZVlhLU9B?oc=5",
+  "quelle": "Arageek",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "Kawasaki Heavy CEO Calls Humanoid Robots 'Almost Meaningless' for Factory Mass Production",
+  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcDNpd0ZmV1JFTWFLcG9KN0ZBZktwQUV0MXFpSms3dFdmUXJRQzF3YVFZaTRCeWlYUFlGYkVER2RaaHRUMkRJeGlab0pfc1d0ekM0alRseUZnR3BKMmlBNjFjR3hxMWV3a29vRXc1Y2ZTNk1EWlItcFNYRmI5OF9ZSXFrN1laei1FTGZJNFduUVlUVVpERjV4WUZITE00N0dEbDJxLTFn?oc=5",
+  "quelle": "AI Weekly",
+  "datum": "2026-12-27",
+  "sprache": "en",
+  "feed": "Google News"
+ },
+ {
+  "titel": "400 robots working in a single kitchen: Figure AI showcases a large-scale AI training experiment",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRWo2WmZSQ0pCVHBlRUlEX1Z4T2ZZdkViVFVrZFlQMzRYVUx6TllkV0RmZDZlbjU5dlhiSG1wcXIySFM0TnJfdnBQaXdyN1BHNF8yWFE3ekkxd3FOYnlHWXdEand4dGpnTEtod2dfS01rcU5hUkJkcmVvWkZkX0QwYzI3VkpMTGdfQjdpaWlmVGs3NzdKSkJsaw?oc=5",
+  "quelle": "Root-Nation.com",
+  "datum": "2026-12-26",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "figure-03",
+  "lat": 37.34,
+  "lon": -121.89,
+  "ort": "San Jose, USA"
+ },
+ {
+  "titel": "Figure AI trainiert 400 Roboter im Geschirrspülen",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTVdLX0YwcXJjSXM4dENRdFVBc3JqOEJ6dnhfN2RUcVFmSFlmOWVSTU1HcnpENXEyS2JSTDQxV08wUW9WdVBVR015ek5fNjhYMWFoVEpvc2hGT1N2ZmdaRi1mUG94akNaRmRmcXVuUlNRRWl0UE1IYlgtMEl1ZFhTMFg4enBnX3poWXBfbDlFR3BQR2JzSXlfag?oc=5",
+  "quelle": "Root-Nation.com",
+  "datum": "2026-12-26",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "figure-03",
+  "lat": 37.34,
+  "lon": -121.89,
+  "ort": "San Jose, USA"
+ },
+ {
+  "titel": "Agility Robotics Brings a Digit 5 Prototype to CES 2027’s New Robotics Hall",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb2tZOFN2OE91MUlqLUNpWjVWbFB5TGJmT2pldl94MU9VNE9DSmhHdXhJbEZPeUl4czNTcGNvTkpPWllDXzA4aXFBckU2ZEhaYkNVSEV0ZGw2eEx5WDZ3el9QTi1JcGhObUxLaDJidjV1QWhtM09ZSFN5ZFFqdnNTZw?oc=5",
+  "quelle": "stupidDOPE",
+  "datum": "2026-12-26",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "agility-digit",
+  "lat": 44.94,
+  "lon": -123.04,
+  "ort": "Salem, USA"
+ },
+ {
+  "titel": "UBTECH: Humanoide Roboter, Walker und Börsengang in Hongkong",
+  "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBCM092MUFCWnNhZUMxTm96NkQ3OVFTUnRTTDVFLW9wMUJpY19fZ0RfdUpZdGdwbVp6WXQxUmM5a1JnLWZ0N3JBeXhNZmFNNmx4SmRyT2ZpZzZWdVAtdUE?oc=5",
+  "quelle": "Forschung und Wissen",
+  "datum": "2026-12-26",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "ubtech-walker-s",
+  "lat": 22.53,
+  "lon": 113.93,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Jacky Gu Reportedly Moves Full Time to XPeng’s Robotics Unit",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPVERCSkpZZy1Ga3Z0X2Rvdkd5ak1MY0xpT0lrc293VG9kVFZzMkR2MXY0bm9td0wtS19zU0d6ZGhmVzRsaUU4RVZsSkdmdFJaenRRWkw5MTJtMUlhcE1fT0lsZTZxVmVORDhIeWo2RkFXekp2YUV1Vks5ZndhRXlWX0hFQzVzdFBGVmVWRUxmWWMyZkZKenVn?oc=5",
+  "quelle": "CEOWORLD magazine",
+  "datum": "2026-12-26",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "xpeng-iron",
+  "lat": 23.13,
+  "lon": 113.26,
+  "ort": "Guangzhou, China"
+ },
+ {
+  "titel": "Roborock-Saugroboter | Kostenloser SmartThings-Treiber steuert sie lokal im Heimnetz",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wdWVVazcxaE1zaVNaVmFsaHlFYXlFamxWX01DMXdLRWZKYS10VGlET3ZwSnF2SXFibHdzOGp1WFVBV1BYQ1FHTkxkLWYwMDVMRFFQZVFYUVItX0dmOWNNVjNOV01MZmMtb0E5cUM2ZjVtb0NXRi1TQw?oc=5",
+  "quelle": "SmarthomeAssistent",
+  "datum": "2026-12-26",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "roborock-saros-z70",
+  "lat": 40.07,
+  "lon": 116.3,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "Intuitive Surgical Aktie: 84 Prozent kommen wieder",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPYVpxcGpuX19EaXp0ZUlsLVVaQUxBYnRyVjRQTFVTM2NxRDF3VW5peVp3NVZ1TlM2VVhCNFo2M0tSYXNvS0R2VWx2cHFDbjB5bW5UeEZfY2tzeUs2TG41ZDlXa0x3TS13TThCMW15ejA0ODVOdV8teFVUVVp6ekJHVTBpMTc1SzVSZ0RpMVFlU195Zi1UNWlkbVAxRlF0bmM5cFE?oc=5",
+  "quelle": "AktienCheck.de",
+  "datum": "2026-12-26",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "intuitive-da-vinci-5",
+  "lat": 37.39,
+  "lon": -122.03,
+  "ort": "Sunnyvale, USA"
+ },
+ {
+  "titel": "400 Figure 03 humanoids train together to wash dishes in The Loop",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPY3BlTmxqYUlaQ3V6MHVJTlVCel9Ud0c1ZDFfWHlvQTdrQjZNVUVpWmIxOWU3RHgxUzFMUk9idGVRZG1idWE1YkszMV9YN1k5cVppNGdCT1pWX09MRmNHbENPaHpqU1FxUXBobTZyOTZwamFzNHc0amNKSkpyYlp4YnA5d0Vma2V5ZXJPYkJxTDQxSjJsUDVzLUVn?oc=5",
+  "quelle": "news.lavx.hu",
+  "datum": "2026-12-25",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "figure-03",
+  "lat": 37.34,
+  "lon": -121.89,
+  "ort": "San Jose, USA"
+ },
+ {
+  "titel": "US-Indizes im Plus: Agility Robotics springt um fast 23 Prozent",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMHNyQVF5MXNObENxRkxqZ3NtYVlCa3o4ODFrTmR6eWY4V2plN1l5Q1JfVGFNX2kzTTZma3A5X19CTEl6RmtfbEhQVzZLMTdrLUVlTnlPMUJMT1hPQlhjYTF6eDRxdGFtQm9HczJyYVZlOTdIU2ZYQmxDakNDSU5UdmxSQVM5bDluSDU5Y000VkF5ODVuNHZfUTNweGxUTkJZdFNfekdISGdtTnI5bTlLTGVhd3Vldw?oc=5",
+  "quelle": "wallstreetONLINE",
+  "datum": "2026-12-25",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "agility-digit",
+  "lat": 44.94,
+  "lon": -123.04,
+  "ort": "Salem, USA"
+ },
+ {
+  "titel": "Unitree Puts Its G1-D Humanoids to Work on a Car Parts Production Line",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ3RkbjU0ZkxHbVY4R093cW16MWlPc25COGFpWXlaU2xMdUR0U0VEZW1iQVg2UkFWNnZKTHZ1NTRscXlmU0Y3NEduVXJEYXk0SFp3ZS1uSGQtYXNGUWFIU2ZSOVRYQlFieS00bmtpdEJRRE5nZ0lPVVZweW80X3FWMDdrNFpRd1loRDdRc1RtbEVNTEtkTmRFWVEwVDNVdW9HeEZnN2hoU3FEZw?oc=5",
+  "quelle": "Arageek",
+  "datum": "2026-12-25",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "unitree-g1",
+  "lat": 30.21,
+  "lon": 120.21,
+  "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "China’s 50,000 Humanoids Are $675M at Unitree’s G1 Price",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRmtkYjdBT2pSM1lOeENRTFl3bXlmbGRqNjBPRi12T2dZbFUwVk9DSEFBR2FUUU5xSFpLZmsxNWNfUGhuMVBRcGthWkpJUnBaaUZ5YkRlRHU5aUxBaVZwbnd1SDk2QjF2cHR0LTM2SndlWDJsZE92ZlAzdmdHUXJPMlVLZEFHbjBMaGpOeTZEcldDNkhDRTVOR3FB?oc=5",
+  "quelle": "FourWeekMBA",
+  "datum": "2026-12-25",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "unitree-g1",
+  "lat": 30.21,
+  "lon": 120.21,
+  "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "AGIBOT and Chimelong Launch Daily Parade With a 101-Robot Finale",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMXd6QllzTFdSSkRoekNPMWxRMGtzMWxTZEM2Y2FSWmJCX2wwaGdEUDNoeHFjUmJlQ0hOUG5FMkcySVFieHVSSi1RZWJBLTJLYjdFQlRRVjdFVVlzdjdURzFBeXN1TUdJNEJIdFNxLV83QUtiYzJFUVZJX2hYa3E2QVl4UkdOQk1YOV82Mk1zWFk?oc=5",
+  "quelle": "AgiBot",
+  "datum": "2026-12-25",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "agibot-a-serie",
+  "lat": 31.22,
+  "lon": 121.54,
+  "ort": "Shanghai, China"
+ },
+ {
+  "titel": "Xpeng accelerates robotics talent buildup, expects R&D team to exceed 1,000 in 2027, report says",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdjJ2Z2dTYWpST29FSmxHcHYtSlBWbUFEV2YxWWdDMWRrNmNVZENuc25MZzRSNjFJREtpbWRqWWQtQjh0a19vallNV3ZJaWdPWWN2X0JBcTR4eXBKTG00UzdqdHduOFNwM0cwaHZ0elZFandzZjQ3N1NvVTV3bXNrX0ZPVXJ1Q2h0Rm9VNnkwc08xX0p4TUpn?oc=5",
+  "quelle": "CnEVPost",
+  "datum": "2026-12-25",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "xpeng-iron",
+  "lat": 23.13,
+  "lon": 113.26,
+  "ort": "Guangzhou, China"
+ },
+ {
+  "titel": "XPeng Powertrain Chief Moves Full-Time to Humanoid Robots: Report",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMTY5SmFaS3ROYU83TEd3XzVNSlRwN19GRGNTMkM0RkhmVUpQZFlKRG5YMXhuaFpqZ2NtUGwydW9MRzZoeGQyWklmbWEyc1NpemlibXNudkg2SzlDVDVIbW1fM3JWNWt3cDZ2YzdZOGtDc0hWbXlVWktIS3hQXzNUSlMwZFhGU1NRd25DeG11a3ZZMU1ReXhSak5JRDJOUVozUXc?oc=5",
+  "quelle": "Electric Vehicles",
+  "datum": "2026-12-25",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "xpeng-iron",
+  "lat": 23.13,
+  "lon": 113.26,
+  "ort": "Guangzhou, China"
+ },
+ {
+  "titel": "What Is XPeng (XPEV) Planning For Humanoid Robots In Homes Within Two Years?",
+  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBwN1B4T2gzMFpwYWZRZS1JM3JDdlVYZTN0REtEQ1JlNDZRbTAtWi1Ya2JsQ1BEQW40eUFmNnRiaUtiUDlJZDJVcElnVWdnY25objIyLTNzYmE?oc=5",
+  "quelle": "Webull",
+  "datum": "2026-12-25",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "xpeng-iron",
+  "lat": 23.13,
+  "lon": 113.26,
+  "ort": "Guangzhou, China"
+ },
+ {
+  "titel": "XPeng L05 — Santa Stayed Home, IRON Takes the Wheel",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNUVEWHlYSklmbGJ0ZVByaXhCQUxfS2VxSE1LTnlUOUp3SDlieHJhVS1tVTJKakl3RWpRT3ZFTndBSVVPTGM3M0dMREZJaHM0MWFnczlQS0djSXcxRnNCVFUxVEZHenVfNHlmXzFMR05udmowVTFQRkpoenVQWFNyTVFQNVhUWWMweWIyeU56UVF3VlFORDZCbWpnd000MWY0RUE?oc=5",
+  "quelle": "Electric Vehicles",
+  "datum": "2026-12-25",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "xpeng-iron",
+  "lat": 23.13,
+  "lon": 113.26,
+  "ort": "Guangzhou, China"
+ },
+ {
+  "titel": "Would you trust a robot to take the winning shot? 🏀🤖 💥⚜️Toyota’s CUE7 basketball robot made an appearance during halftime at a game in Japan, standing 7’2” tall and weighing 74 kg. It successfully landed a free throw but missed its three-pointer. Robots a",
+  "link": "https://news.google.com/rss/articles/CBMirANBVV95cUxNUDVZajUzYUFXTVBJTmFHZlR3dHpVRUZBVmVjQTFmZHRZb3gwRWVtVkZpRGZyYy02NHZSVXlPbFo5a1J3ZEVWUGVKOFRRX2RlRGtlMGdzRUs2dTMtZm5CRkZfNDg1alRfTjJTSjB0ZTF1QV9vQ3dmVGV4UnVZTEdSaUNMdUtINk1jS3g3VFFEcXNGV0tfY2pHX0swZHI1MHRhUnUza081TG0xRUwzV2hlV1NQVWNFSDZGLUVsQVBpenVXLVhMRW1LWHlzMUl1bjhVd0dZUHAzQVgwV3RwbU5maWV6eDFSSXY4RjFkR0ZSWDRuanhFa0NHNzJENW9LZTJvUHFvWTlhS2pTQzl0dTBmSTV2aUlzek0zUHctUC0wdm5rYlIzODktN0lIM0dWall3Z0ZyNXQzT0RIcnpCaDUyVVlyX0RGRXd5NGRETU1oZEs1NXRXWjd1SGp1bzlSV01oTHFWeHI5OHN4dnVMd21nSGtmOXJuS1hvSW5EcmtrdXMxa1U5MkNPbXN0dG5LUFQwb25SSldxWi1oTHkzWERYR1NVblFBeFNaYk96ZQ?oc=5",
+  "quelle": "NewsBreak: Local News & Alerts",
+  "datum": "2026-12-25",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "toyota-cue7",
+  "lat": 35.08,
+  "lon": 137.16,
+  "ort": "Toyota City, Japan"
+ },
+ {
+  "titel": "Fast ganz oben in der CHIP-Bestenliste: Roborock-Saugroboter mit zusätzlichem Zubehör für 749 Euro",
+  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeGdOTHk4ZTZxMWNoSUQ0bExMX3pVdVYzRlZBdzExS19PYmw0d3NBY1U0UnhvZEw1S3pQRUZsWXhWbEdEVUJpUVVtMmlWYWFKbkxwbnd3S2ExUlQ2TFFCdThTLXBPbzRzX0w1ekxrUVVGekc3WjZFUks3RW92Q05zNFhPY3E3dUY5ZjJucUZjbTFLV2FzTVc5Umh3SWRiWk5Jc1JuLVFLZkJWWTRna3N6dTdkWEw0NmxFX29WZEZPb0J3Y2g2b2ZsOFRsZzZhdHd3OXlUeWRtVXlpVU5pbWVHZlAzcC1zS0lNOU40ZWcxQlFRNjZXREtMTURER2EwRkdzT19lUllBNXhlTjNhOUE?oc=5",
+  "quelle": "CHIP",
+  "datum": "2026-12-25",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "roborock-saros-z70",
+  "lat": 40.07,
+  "lon": 116.3,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "Inside The Loop, Figure AI’s 400-Robot Dishwashing Lab",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSmI4bHlEd0RudzNHZ0ZkeDZFdGNKQm14OXl3akFCQnJOWnh3RVN3NGhoQjNNV1FNMmZkRmdMbXB0OGp4VndoTFVtUFVTYWpwZXlDWVlMOVo1R0dKOE8waUFRcTFuZGxqTnpmbHN6Zlh2SktEcmxkWkFaYjF0V3dkNlFFQV8tNzQ3WDNYdjhR?oc=5",
+  "quelle": "VICE",
+  "datum": "2026-12-24",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "figure-03",
+  "lat": 37.34,
+  "lon": -121.89,
+  "ort": "San Jose, USA"
+ },
+ {
+  "titel": "Atlas Meets the Driverless IONIQ 5 Robotaxi: Hyundai Teaser",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbkRERlpFajd4QzZXQUJ2VHNSTkxrNUlNQ29zY1FtcEJCMENEclpld3pWSnJSbDZDN2hlTEJHZWt1bHZObVo2aFREenhGNDFmeEFDdkEyX1J6b0lGenM3WFNWRkNONUF3MVZEUFBPZTdTR3l4RC1IVGhUWWtOb2Z0ZHR2NkZnd3gybTlsMFpNSVpmSjZ2eVE?oc=5",
+  "quelle": "Korean Car Blog",
+  "datum": "2026-12-24",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-atlas",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "Hyundais Ioniq 5 Robotaxi trifft vor der CES 2027 auf Roboter Atlas",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLUpfSmM2YTNmREtkTUxaN3U1alVOSlMxVHhDcHlVTUVWWkd1T0xHUEdDdTFLX2pYeFFxUktvTWh0YzM3QUVwVTExREpuTnZDZVhhSWdwVF85alZTbXozZEoxeXJFLU0zc2NtZjlmNnhMOUM1TXk4dzZRZHZhU2VoazYwWXZsQkpfNS00V2ZtWQ?oc=5",
+  "quelle": "Tuningblog",
+  "datum": "2026-12-24",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-atlas",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "Agility Robotics Stock Soars: What's Going On?",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONURmV0JXNXhXWDJLTnFwelVfc2NiVkpMVDdzR1RtcjhBazhaNncyV05wblQwOUNKcTNFTmNsdDYwbEZNTmY5VHFZWEpuZGIyYzg0OEVqVm1PRTZPbEJURnN4U2JtcXlhWXlEREN5ZTlMUWYyYzVubXBOUzhOWUVha2xDYWpERm5mQk12VEpZd1F4dlRiaWk1MjUxQUE1SVRCUjctYzhZQQ?oc=5",
+  "quelle": "Benzinga",
+  "datum": "2026-12-24",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "agility-digit",
+  "lat": 44.94,
+  "lon": -123.04,
+  "ort": "Salem, USA"
+ },
+ {
+  "titel": "Unitree brings humanoid robots to a car parts line as it pivots to industry",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5vb2VIM1FsM2RSZ1BQTjBXbnlSMFFaeG9SUVRZczJjSE52eEFmWXU3Q1BMbEVnOV9sZm1rZ3QwTWw1THRtdFBIY29XRWZJYWtmWk9YZjg1Tjl1eGFkM1dYQ2xFMC1aVEVtQ0tMMDlxSlhYTnZMcG93?oc=5",
+  "quelle": "The Next Web",
+  "datum": "2026-12-24",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "unitree-g1",
+  "lat": 30.21,
+  "lon": 120.21,
+  "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "Unitree Deploys G1-D Dual-Arm Humanoid on Auto Parts Line for Loading and Unloading",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVjNLcnl5VnVIbi1HUjF2YXdxUHd3SUM5WW1XbU1uRWNTbTRJSHZjOFd1SFJmbUExdHg1bFJSVUhQcnRZSlh6Y0oxX0hUa0JNYVg4S19HTWx4bTdrWUtWVnA3Nk5qTEFBQk41M2ZZdmplRXhFdnl5X0g4LXp6VU9yakdkOUtUMDRPdTNwVFgyRFRrb3pxQUVLQ2ZENmg?oc=5",
+  "quelle": "Pandaily",
+  "datum": "2026-12-24",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "unitree-g1",
+  "lat": 30.21,
+  "lon": 120.21,
+  "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "Humanoid Robot Production Line Deployment Ignites Sector; Unitree Robotics Market Cap Returns to CNY 300 Billion",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5NZHpmV2p3OEloZEpZa3hFR2RHZURlakJlZkZkTFFVdU1MaUJfODh5QkdUS3BGLWstaFQ4elBsc1FFaWVITzJlZVBvUkJHNktoM3dXR1VHaTNLOWRTNVhLTU1hbjRlSGNxY2VRMFNLNlBoWTREVEE?oc=5",
+  "quelle": "BigGo Finance",
+  "datum": "2026-12-24",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "unitree-g1",
+  "lat": 30.21,
+  "lon": 120.21,
+  "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "Honor Launches Robot Phone in China With a 200MP Moving Camera",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16ZW5EQ1U2Y2x2RjEzNllyMV9MTkdBeTRVX0l6YXJRdXVXWlZBRG5tMmVYR1FQN19jSE9pRkxpZFNvbnJDMjZlN3p4Q2tEWE1HT3BzZmQ3a0p0TGhiVkVqNGFKbVpoR3kxd3ZCSmozVWpKdVhYM1E?oc=5",
+  "quelle": "eWeek",
+  "datum": "2026-12-24",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "honor-lightning",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "I have 3 kids and a dog – this Roborock vacuum made it look like I don’t",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5DVVZyQ3d4Y2dCQmpPamxOTFVJTjFheWVzem1XVy1hNktWajlrQnRVaFRXR2hzbXk1MFlCdEk2MnMySEtPVHp1Um1Tem5rX011ZVptNXU0VUJ4Q3V6N0lIVnFHYlpKeHRJMnVPWlJyZUY0M3pmOVY0?oc=5",
+  "quelle": "ZDNET",
+  "datum": "2026-12-24",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "roborock-saros-z70",
+  "lat": 40.07,
+  "lon": 116.3,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "Hyundai Brings Boston Dynamics’ Atlas Robot Face-to-Face With Its IONIQ 5 Robotaxi",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcTJ3cDA0ZXJhMDl1S1ZUNHpSem1hM2NNbVZzTm5hSkNlendtQWNtUmxTcHNaSUE2MURndS1KVjJ5MHB5czVHY0ZFTEprSTZNNzI2T01oVHhmOE1Dd0FFd0dqbzdxQ0djS08xV1NUOGhqbDhiMENPN2k1MTdGcXBSanVBQkFaZlN6SlRnbmM1U3pLZmY3YW5NZ1dIamNuNEtZcFNZVFllNFVQTV9nVHBjLW5iNXEyQURzMTFoQWxB?oc=5",
+  "quelle": "Electric Cars Report",
+  "datum": "2026-12-23",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-atlas",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "Atlas prüft Sicherheitsgurt… Hyundai Motor Group veröffentlicht Teaser für Robotaxi",
+  "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5xdm1EUjZURDJ0QWUwcXFSelc5NkJXVkVvME5FenM2aVhZV1BUbDFZNnRNWFFiTjZrdXpiREVCWmw3OVJsV2V1Und2YUFhLUdpcTRSbWRpV2lFSkR5N2p3Sg?oc=5",
+  "quelle": "재경일보",
+  "datum": "2026-12-23",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-atlas",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "UBTech Aktie: Peking öffnet die Tür, der Kurs fällt",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSjU0MU1JSlVHbnFHeUR4SlFIdXM0TEVTQ1o5T2hnNHdJejk4LW1ROHVNSExwWFZQMXpPcGsyaUlNVnJCQzBndEFhOWVSM1dsRDFPNEtBZHpDR3lFemcwODBlZC0tTWJUUklqWFB5S3JBclBTT0ZNN2V5NGQ1eTY5dnVUQUtjY083V0E?oc=5",
+  "quelle": "AktienCheck.de",
+  "datum": "2026-12-23",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "ubtech-walker-s",
+  "lat": 22.53,
+  "lon": 113.93,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "XPeng Starts Small-Batch Output of Solid-State Batteries for Humanoid Robot",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUGdrOHNGckFaS1VYV2hkVUZYdnRHMVdiT1B6MllzaVljaEl0MDdFRDRfTmpUMk04cGh3cTdGdjlmWmdPR3licUYxMnpoa0NoeS11OGY2RVNPN2VNako2MlgwLXlBMHhwaVM0Zlp1UzBXd0ZLZFFuVThMUTJqRnZiYlNsdno2ekZJcFpFamNUbzNRTTUtT3hwTW5vZkFXc1RFZ3dOQlR5WFk5QjdNS0pkRW1lT1lsbTRuY3BN?oc=5",
+  "quelle": "Electric Vehicles",
+  "datum": "2026-12-23",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "xpeng-iron",
+  "lat": 23.13,
+  "lon": 113.26,
+  "ort": "Guangzhou, China"
+ },
+ {
+  "titel": "Booster Robotics Opens BOOSTER 1 Presale for Companionship and Development",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaFNLMmxWZk12R2pjY1JZWE9uNUhfT2pTSDhsVXJEVmVrbGdid2FjZzc1LUJJT1hFbWFTYnY4ZGxDUThYejRScnFhelUxTFBCVUFsNF9ZQnRHazBkYjhtV0ljZGxySjd6QmxNNHpMaDdPSHN0YVl5MVRGeGVyTEdnWkVkeE5NMFpUTXVYbWJnQVRWOC1Ed3hpUDJCTkE?oc=5",
+  "quelle": "Unite.AI",
+  "datum": "2026-12-23",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "booster-t2",
+  "lat": 39.9,
+  "lon": 116.41,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "Booster Robotics Opens Presale for BOOSTER 1 Home Companion Humanoid Robot",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdnI4RHB2OWhBR2l5ckstbng1SkdXOG11RktxQkdZYzl2dkFvVkwxT3NRanJJUWZmb0hLNUNxNlhmenEybDdCTl9UQWN5NkZ1RmphbkctUTJrTFNHejMzQlhPN0FCeU5PY3ZvenltOE85UVVhUWxYNmJJcDVibEZZYmZ5QmtqY3JRc0FoU3d3?oc=5",
+  "quelle": "Pandaily",
+  "datum": "2026-12-23",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "booster-t2",
+  "lat": 39.9,
+  "lon": 116.41,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "Booster Robotics Opens Presale for BOOSTER 1 Home Companion Humanoid",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQUx0dkJ1WnJzNzhBa3RWbmo0SHV5c0JGY09LbXhEWndWcVFZTDYtaGpHRUNtMlNYOEM2b3hBcGhrRjVTY2FON09IbEpXSmpncHh4bmNqM2taTkhPZ0FXX0dqNU5aV1FkUVhjcHRlbnlJMkJzRWY3a0NZdmJMUG8tZVcyQ1lHYzNjWWViVFR3bGpfSXBLSFZkbm5DOU9UUQ?oc=5",
+  "quelle": "news.lavx.hu",
+  "datum": "2026-12-23",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "booster-t2",
+  "lat": 39.9,
+  "lon": 116.41,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "Booster Robotics startet den Vorverkauf von BOOSTER 1 als Begleiter und für die Anwendungsentwicklung",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQRmhZVF9TRzAzZmtza1MyQ19sLWF2MEZzd3BjNV9NRERuNDNBTHN4eVRmNkl4RkVjSWk3dGJyNFBRR1lTdHIwbllPYlpYWTk1TFhUWTFfMi1reVBMZ2h5S081YmhFRHZ3UlhXNWtUVTlYVlFEUUpJeF9XeE1tZUJyZ0w0amk4SThsUGRGLUlWaEVSUXdXdXJmTHBja1ViQmpK?oc=5",
+  "quelle": "Unite.AI",
+  "datum": "2026-12-23",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "booster-t2",
+  "lat": 39.9,
+  "lon": 116.41,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "He Xiangjian: Vom Flaschendeckel zum Kuka-Eigentümer",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9nVTBlYk10Vk8zakxDaU5Mem4wZ0locUY4ZTlFTlRqVDBaSnJIamZqc1ZFemdyZW1RRnFqaGUzME1HdnA1LVdSTUg1NlVaLXVnYmVpSmln?oc=5",
+  "quelle": "AktienCheck.de",
+  "datum": "2026-12-23",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "kuka-lbr-iisy",
+  "lat": 48.37,
+  "lon": 10.9,
+  "ort": "Augsburg, Deutschland"
+ },
+ {
+  "titel": "Roborock Saros 20: Price, Specs and Threshold-Climbing Chassis",
+  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8xRVNtSlR3bHBhMUFDUENQdDhWWnB4c0JvYnJCZ1JBLXZXOUNWcFpnb3NOOFlqeTBvS3puTWdKYlcxekkxTGE2R0doY1NoZnlCeEo4QzNNTTBxS29USTJndl9XNVhuNjZ6M3p5cF9BOA?oc=5",
+  "quelle": "stupidDOPE",
+  "datum": "2026-12-23",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "roborock-saros-z70",
+  "lat": 40.07,
+  "lon": 116.3,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "Roborock reduziert Saros 20 und Saros 20 Sonic auf 799 Euro",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZldmeHhib19OXzJCcUhfOS1GWGRPWlA3S2NUUXcxa29JZHdfTmhOYVF1Si1QUFEwMGFZRFBlQ252clJ4cDYyV1VVTllNcDl3MWFlQm5rQi1SZ0EzZ1kzaWhKbGJEVkRGVHY2WDFBaUFNY1ROUUJtbHJGdEJRWmpDMGI2T25tNXJudnRqUnUxdXc?oc=5",
+  "quelle": "ifun.de",
+  "datum": "2026-12-23",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "roborock-saros-z70",
+  "lat": 40.07,
+  "lon": 116.3,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "Korean rival to da Vinci surgical robot faces approval delay as regulator requests clinical data",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBYSTZZQjJDRWFJOVQzTndmOEFPQ2VHbl9STHJnSTBYSVZ1Yi1TckFnbU5DS0JzWUo4andWZzNBUkw2YXRNSHlTSGJsVDV4azlGWExnMjh3OGNoUDYtM2FXM2xVTkR0OWhvMjUzMzZn0gFyQVVfeXFMT1l5dF8xV0ZTWlNrVEY1TGtOajVOdVBIRWUyR2w0TmVVLXBCNWdCM2xOOFR1QTdNRDRVeVhBRWNwczJGSFdKU0N3aGtMMHQycENPQzFoUzNYN3pSUEM4SFNjX2o1U3QzcFFLcmtlclo4azRn?oc=5",
+  "quelle": "Korea Biomedical Review",
+  "datum": "2026-12-23",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "intuitive-da-vinci-5",
+  "lat": 37.39,
+  "lon": -122.03,
+  "ort": "Sunnyvale, USA"
+ },
+ {
+  "titel": "Robotik-Spezialist: Tesla erhält Freigabe für Emag-Übernahme",
+  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNeW5OeFBwYm5LbnU5QmliTXhDU2RSejBWSDhqUmhRblg0RnVVSk9CalU3c3N5SlhUcmlsdnpac1lrMlV1RkpHZG1iM1NyMzRBU1pzRVFycnh5OUlUN1ozOVJCMnpsZ1drMl8tczVDWjdhWTJvYVpKMlY4aEt1Z21YN2Y2UmxRelRmS0dsVU93eFpqS2xKcXQ5TXgycHpibUJZQ3BHWnpvVVlCU3hzNHA0QmVRZERXakhTR2loLTVn?oc=5",
+  "quelle": "autohaus.de",
+  "datum": "2026-12-23",
+  "sprache": "de",
+  "feed": "Google News",
+  "robotId": "tesla-optimus",
+  "lat": 37.39,
+  "lon": -122.15,
+  "ort": "Palo Alto, USA"
+ },
+ {
+  "titel": "Grünes Licht für Elon Musk: Tesla kauft schwäbische EMAG-Sparte für neue KI- und Robotik-Pläne",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPSVc1by1VZWxibWFVMHdvOXVfMzNLaFl2N0lzSzAySnZNYVpIRzZRVVlXczYzMXQxdENfcDhnc2tJRXFqUGt6eXVsZkI3NTItdmdON05oakRhV2RQY3JpM1hyMUdDcHBzZE5nZmtvdEt2Rjd2NjRVWHMzVS1ObFdyTVRmZUZISVU3ODZSNDZjMk44LUdPMDJ1a3JudVo1SWVxcUMyeHZhWEhVQQ?oc=5",
+  "quelle": "Frankfurter Rundschau",
+  "datum": "2026-12-23",
+  "sprache": "de",
+  "feed": "Google News",
+  "robotId": "tesla-optimus",
+  "lat": 37.39,
+  "lon": -122.15,
+  "ort": "Palo Alto, USA"
+ },
+ {
+  "titel": "Figure AI lässt 400 Roboter nonstop Spülmaschinen einräumen",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOMl93UnpUVENYOHA3Z3ZCMHgzMk1WbTQtNlZkN3BjRlNieEFzTGhiVldFRnBHdFJvVE9xUHliaTNJTVd0dS1idFdmSk5VZk10cnZVdWtGMHI4WjVwMzIwbWFUeWJFNGNjaDU4SFF4OVRfYTQtdUViSXhMZFpxRElEYnZvd09BNWRrbGtPajRRTEpmZk1ZeFprMGNpUVVVLU9iQWI1dlo5YVQtdUNNLWlqSmh6VWlLN0FuR25WLXYyUWo4dS1DYk1F?oc=5",
+  "quelle": "Forschung und Wissen",
+  "datum": "2026-12-23",
+  "sprache": "de",
+  "feed": "Google News",
+  "robotId": "figure-03",
+  "lat": 37.34,
+  "lon": -121.89,
+  "ort": "San Jose, USA"
+ },
+ {
+  "titel": "Verdopplung 2027! SpaceX, Nvidia und Neura. „GPT-Moment der Robotik!“",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVHhHZ0tzY212N1E2QklnbTNYUUE0MUdsdjRycUJLRG9kSm1xZ2I1SXZ3ZEdjT3cyeDNueWVEcGR6MW80T2t0ZnppSlA2dC0zVjQxdFI1Q0ljQXlHVU1JeWFBYTRnVEIyZ282STMtdHFicllrelFHRUZDZy1uX01YWWUyUkV4Z2NtcmQwX2xfRENFLTBLbHNTeGZYY3FPbkgwZkMzLW5wRnZPSXBudS1LejZNTnp6dFc1NHkwU2dqVQ?oc=5",
+  "quelle": "Der Aktionär",
+  "datum": "2026-12-22",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "neura-4ne1",
+  "lat": 48.54,
+  "lon": 9.28,
+  "ort": "Metzingen, Deutschland"
+ },
+ {
+  "titel": "Boston Dynamics’ Spot robot is making deliveries this holiday season. Here’s how it actually works",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOLV84WE5fMng0MzB2WXRJN3o4VkZ3WWhkRzF1X0wyX2V0YTh6VXRXRXlzR2U4UjZmMVlDUEFNd0ROQ0c3YV81V0RoZjFjakpOQnM3TFF0bFVDbUVwbTU3bUlpdC1USnVLSkllV0dNc1NiN0RvYVRKOTdkVTJ3S3BsZnJnWV9CeE5JTGFZX1RzMHRkUUswZ3pPUy1zTGlxbkJLcHRiMWF5Y0t5ZDVDR1NFQ29MeEl0ZWtGaEhUQXBLU2kwQm5rdHc4dUN0OA?oc=5",
+  "quelle": "MassLive",
+  "datum": "2026-12-22",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-spot",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "China-Exportkontrollen für Roboter: Countdown bis 29. Dezember – trifft es auch die Fanuc Aktie?",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2toTUctMnNSLThOTTFEREVLMVJiWGpZZ01jY1E1RVpHREpKQXVHemVjakxYbTZuZFB1cDZfS2ZtVHhZME1CUEVmNmFiX0pjN1lMY1V3Rk5rdVN4LWppenZVT2szQXFwbEYyNnVlV3J1WGhNdkl5bDNyeGtJdV9OdWRqaEU4dWo5dmJUbm9HTHVQX0Z0bmhHLXNaT0hQd2ZEQkM2QmpDWVAzMnNOUUZzSg?oc=5",
+  "quelle": "AktienCheck.de",
+  "datum": "2026-12-22",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "fanuc-crx",
+  "lat": 35.46,
+  "lon": 138.84,
+  "ort": "Oshino (Yamanashi), Japan"
+ },
+ {
+  "titel": "Roborock Saros 20: Preis vor Weihnachten wieder im Keller",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdVFKdnhhcjZ0eHE3azJSM2QwdHdFejBBNlljVHcwSWZEU3hWdENjSHhiRE9kcWxuS3NvZk42bDhuZVFidFM5NVNFNjRFTXRLSGJKdjgtWFlpTWxySnRsMk0tNTA5aC1XOFRtb3dDM0Z3eERDVkNqdndlM1Bma240TUJqaVJJc2FxNUc1cnJpWk9ydzFlS1M4X3ZSMA?oc=5",
+  "quelle": "appgefahren.de",
+  "datum": "2026-12-22",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "roborock-saros-z70",
+  "lat": 40.07,
+  "lon": 116.3,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "Roborock Saros 20 Flow Complete | TEST | Der beste Roborock aller Zeiten?",
+  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOU3JXeW91QWgzS3ZxNVZHQXE2NXZyUVJWNExSX3gzNExBNE5DX1FjRFpQaFJsUXNPLTJSNGg5MGp3SEJyVE5EYmFKeVRpRlNJZUZ6cGViMDJmcTg0NV9DRk9uaEczUXYzRExudGJJQ0ZOQ1NpUFFhMlhieENEM0dnSGYwRlY?oc=5",
+  "quelle": "SmarthomeAssistent",
+  "datum": "2026-12-22",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "roborock-saros-z70",
+  "lat": 40.07,
+  "lon": 116.3,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "Intuitive Surgical vs. Zimmer Biomet: Which Robotics Stock Wins?",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUpJZnBCNmlWYWJwVkZ4azU4TGh4ZkZ2TzlwRmZueDAxekg2TUNwOGtoZG9QdWhTc2VPNmxoSHNvR1BVRlMxSEtNelpYN3ZDdFZqaWY2UlVfenBRQXBRTkVKUUNPOHlGaGMxdTh6aFZjSmtpVXBFNmd1VHlma1JiX3pSbW80VllQSTBKNjFLVjlfRk93eGQ2cA?oc=5",
+  "quelle": "Nasdaq",
+  "datum": "2026-12-22",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "intuitive-da-vinci-5",
+  "lat": 37.39,
+  "lon": -122.03,
+  "ort": "Sunnyvale, USA"
+ },
  {
   "titel": "Elon Musk claims Tesla Optimus will replace human surgeons",
   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN3hZZXkxN2ZuTGUycHlwNFJXWjZCNHQzWHJQUl9jVnlRZ3czdWVOZDRQamg5Q2UzSXV6TmRMaUF3NDlMYnE4ajdjN1l1ODd2dF8yRDY5YnZQR0l5dThDSXJxZXJHb2xQWVQ1NEthMHVWOUdQLU1FVEFBdU40V25UZ0x2VnhnN2gwc1ZzUDRIbXZhYU0?oc=5",
@@ -97,78 +1825,6 @@ window.ROBOT_NEWS = [
   "ort": "Shenzhen, China"
  },
  {
-  "titel": "Verdopplung 2027! SpaceX, Nvidia und Neura. „GPT-Moment der Robotik!“",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVHhHZ0tzY212N1E2QklnbTNYUUE0MUdsdjRycUJLRG9kSm1xZ2I1SXZ3ZEdjT3cyeDNueWVEcGR6MW80T2t0ZnppSlA2dC0zVjQxdFI1Q0ljQXlHVU1JeWFBYTRnVEIyZ282STMtdHFicllrelFHRUZDZy1uX01YWWUyUkV4Z2NtcmQwX2xfRENFLTBLbHNTeGZYY3FPbkgwZkMzLW5wRnZPSXBudS1LejZNTnp6dFc1NHkwU2dqVQ?oc=5",
-  "quelle": "Der Aktionär",
-  "datum": "2026-12-22",
-  "sprache": "de",
-  "feed": "Roboter-Suche",
-  "robotId": "neura-4ne1",
-  "lat": 48.54,
-  "lon": 9.28,
-  "ort": "Metzingen, Deutschland"
- },
- {
-  "titel": "Adam Savage Demos Boston Dynamics Spot Robot",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUXVoYm1oRHhHV2lDSDdMcmhSQk5rWlFsV2FjN2dLRGRWT3F0c18tc3paV0pLbWZNVWNkUG5xcmw4OGtfVXlKbFg3TkR5YS0xTFRILXBPcnRmcUV4bzk3Ulh0NXYwZGZQS2RnLVpDWFg3OU9BckwyVzNuTVdiUkp0dGdB?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "boston-dynamics-spot",
-  "lat": 42.38,
-  "lon": -71.24,
-  "ort": "Waltham, USA"
- },
- {
-  "titel": "Boston Dynamics’ Spot robot is making deliveries this holiday season. Here’s how it actually works",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQ3pJdGpLTU9Cd3ZCQ0NqMFE4RUgyWFBSMHE4LWEtNnU5RTByLXNvWkFCcWNJbmhMNGFjLUtSeFF1akhtUmxxS0hnTlU2Z1ZOa3ZuekpiN1RUdDJfWTJhZFBFdzJnZk1wc0h2MjQySzhNU3pGZHdjZ1dORU83YkM2SV9Mc0xwTDRONG5DTFF6Wnc1UQ?oc=5",
-  "quelle": "Yahoo Tech",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "boston-dynamics-spot",
-  "lat": 42.38,
-  "lon": -71.24,
-  "ort": "Waltham, USA"
- },
- {
-  "titel": "China-Exportkontrollen für Roboter: Countdown bis 29. Dezember – trifft es auch die Fanuc Aktie?",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQ2toTUctMnNSLThOTTFEREVLMVJiWGpZZ01jY1E1RVpHREpKQXVHemVjakxYbTZuZFB1cDZfS2ZtVHhZME1CUEVmNmFiX0pjN1lMY1V3Rk5rdVN4LWppenZVT2szQXFwbEYyNnVlV3J1WGhNdkl5bDNyeGtJdV9OdWRqaEU4dWo5dmJUbm9HTHVQX0Z0bmhHLXNaT0hQd2ZEQkM2QmpDWVAzMnNOUUZzSg?oc=5",
-  "quelle": "AktienCheck.de",
-  "datum": "2026-12-22",
-  "sprache": "de",
-  "feed": "Roboter-Suche",
-  "robotId": "fanuc-crx",
-  "lat": 35.46,
-  "lon": 138.84,
-  "ort": "Oshino (Yamanashi), Japan"
- },
- {
-  "titel": "Roborock Saros 20: Preis vor Weihnachten wieder im Keller",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdVFKdnhhcjZ0eHE3azJSM2QwdHdFejBBNlljVHcwSWZEU3hWdENjSHhiRE9kcWxuS3NvZk42bDhuZVFidFM5NVNFNjRFTXRLSGJKdjgtWFlpTWxySnRsMk0tNTA5aC1XOFRtb3dDM0Z3eERDVkNqdndlM1Bma240TUJqaVJJc2FxNUc1cnJpWk9ydzFlS1M4X3ZSMA?oc=5",
-  "quelle": "appgefahren.de",
-  "datum": "2026-12-22",
-  "sprache": "de",
-  "feed": "Roboter-Suche",
-  "robotId": "roborock-saros-z70",
-  "lat": 40.07,
-  "lon": 116.3,
-  "ort": "Peking, China"
- },
- {
-  "titel": "Intuitive Surgical vs. Zimmer Biomet: Which Robotics Stock Wins?",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcUpJZnBCNmlWYWJwVkZ4azU4TGh4ZkZ2TzlwRmZueDAxekg2TUNwOGtoZG9QdWhTc2VPNmxoSHNvR1BVRlMxSEtNelpYN3ZDdFZqaWY2UlVfenBRQXBRTkVKUUNPOHlGaGMxdTh6aFZjSmtpVXBFNmd1VHlma1JiX3pSbW80VllQSTBKNjFLVjlfRk93eGQ2cA?oc=5",
-  "quelle": "Nasdaq",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "intuitive-da-vinci-5",
-  "lat": 37.39,
-  "lon": -122.03,
-  "ort": "Sunnyvale, USA"
- },
- {
   "titel": "Galliera Hospital: the ‘da Vinci 5’ robot is now operational",
   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZFlWMXJ2ekRjUTR4ZnA2RzFDUjdSZ08wbEFwbEYyTVR0UzRKYXpXN2R1LWVtbTQxSU9IdWFKZDJ2LXY2Q3dqSnNqRFNFdHU5SnRNdmoxS2dscTQ1VnVTZGl4UFRpTUExVE5SUnJGejNBVTh3VFNCRUZydFpXT2RIaTdwT2lYa1drMnVJUWIxUGxKYUVVSHpWQ2k2R1NlakRLZ21Lbm1KN2VWckhBVm9USGdxSzd5V1dHYWtWcFpHQ0w?oc=5",
   "quelle": "la Repubblica",
@@ -229,374 +1885,6 @@ window.ROBOT_NEWS = [
   "ort": "Salem, USA"
  },
  {
-  "titel": "Robots in society, business and culture: December 2026",
-  "link": "https://robohub.org/robots-in-society-business-and-culture-december-2026/",
-  "quelle": "Robohub",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Robohub"
- },
- {
-  "titel": "This bacteria-powered computer gets more powerful as it grows",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261218221246.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "Badminton-Roboter muss sich Ex-Weltmeister nur knapp geschlagen geben",
-  "link": "https://www.heise.de/news/Badminton-Roboter-muss-sich-Ex-Weltmeister-nur-knapp-geschlagen-geben-11568996.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-12-22",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Mac, Windows, Android: Arc-Browser wird heute deaktiviert",
-  "link": "https://www.heise.de/news/Mac-Windows-Android-Arc-Browser-wird-heute-deaktiviert-11568904.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-  "quelle": "heise online",
-  "datum": "2026-12-22",
-  "sprache": "de",
-  "feed": "heise online"
- },
- {
-  "titel": "SoftBank beginnt mit Tests humanoider Roboter für Bodenarbeiten im Bauwesen",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS25zLTVVN2RTVS1MbVE0OWJwMWhIYzdveS1sdjA5cVJrcTNGUGl1TzNmSTZWcy15T1ZYTmp5X0xaQUtEdy1ubnRFdWQxRkw2eW9CNjdWX3RJQ3dsMmI1YTNuRTJNaXY5eEFiUzdYUEVKck9kM3lLUW5CZjBFbHJXVmRQYUNVOFBMazVEUThsemdqV19E?oc=5",
-  "quelle": "Unite.AI",
-  "datum": "2026-12-22",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoide Roboter: 64 Prozent erwarten Umbruch laut Umfrage",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1VNWVCY3o5cVJVWlhmQW5tSmlneE5meXFid1cyQTR1TWRDOWd3d3NZbGZ2M3dicTJwQ0Q1OXc5VmVIZmxYajhjbG8wd19saHNZTkxmN0JFZ3MwUkN2dHduczFMY0Npc05Eb0xreFAwaU5ESEdUZEE?oc=5",
-  "quelle": "Netz Trends",
-  "datum": "2026-12-22",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Die besten Roboter-Aktientipps 2027: Acht Häuser für Cognex",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9vSDU2YURudDZKQU5OLU9PQWg3QnBvLW5sd2hWVVpCSkxoOE1sVi1JX3pOSlpOM0VndGpHQnNKTDA4QnN4TUhaeXJlSUR1U1RhMVM3bTBXU2N5c3BRWVU4dnMwbGRTTnRuSE1pajJB?oc=5",
-  "quelle": "AktienCheck.de",
-  "datum": "2026-12-22",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Nvidia’s Jetson T5000 Robot Module Already Carries 128GB of RAM. Micron’s Humanoid Memory Math Isn’t Hypothetical",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRlpFVktaSHhLZXY0REJPZHJCS0tGNXloYmZ1TzhWQjd4SjBWb1VDd1RYVGt5dWNwZ1NoZzBmbHlISk5iZkhpLWFENWY4Q2dwbVQ2cnNhYTc4VGRPcmxDNkM5eG5uQVliTGprRENYckdtcGFFa0xjZElTb3h6ODZzSXpwZHU2RGZGTnVCdllaZTduT0Z3RGRnTlQ5OXJjNHBJa0M2VG1iTmZFWlM1VE03UHgtendiVW8yWjhnNGFYaC1RNHdvUWJMc1dMNnQ4bVZ5MmdoZQ?oc=5",
-  "quelle": "TIKR.com",
-  "datum": "2026-12-22",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "China Is Teaching Its Robot Workers to Make Copies of Themselves",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcGsyNU12ZG5lXzIyeUVRREJUbkNsdjJ0dzdpUGwtVVFnTXZLeDNVcElTbEJsLW81UFdRVW9kQkZlNmN3VnZQV1FEdFlkVFdIVkE3cC02dm42ck1LV08wWVZFV012dTQwSS1ycmpScHZxUHRiNVhrZ1VNcTVSbjE5bGt1RkxaT2w2dFZ1MjE1c3VDVDZwWmRUY0t1aG8yZXAtRXN0cGQ1LWVLY28?oc=5",
-  "quelle": "Business Insider",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "SoftBank and Daiwa House begin testing humanoid robots for floor work",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZUpMM1AyMHZ6VnlOMXd0c0RrRXpsWExUN05TS1VaYU1yWWhjMTdZbUMzUEo0MnJhcnM1ZE5XczJzZXpjX1pwaTVrVFJTOUNXS2pob1k4cEc0elVaUGFEOVVxWDJLY0hsVWJ6V19qOUpvRWNLcS03Y0x0ZXVlLXEzSlQzdlFFd2xKdDJvLWZ3?oc=5",
-  "quelle": "The Next Web",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Where Could Humanoid Robots Earn Their Keep in Commercial Buildings?",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZUF1cDJaSUk2d0U2MU5xc0Rad3cxZDc1bjczLTBfUGVxVWRaai1FWVhLWkpmRHcxblpoMGRpZENHQ1hDOW1IbTZad2txTUtxeGpmT3ctZDBWb3o1dXRZOHJfaFdiOWxUMUlFckZLa2RURXpxc3lTdG0teTdLclYwMHhNVkNXUnJpZzNBdUdDeEVzVy16aEN4aXlGbUFDR3FVS2tPdGFTZ2l4NzF3QkhoOFJXUjV6eExxcWNHVTVzbG02YndJ?oc=5",
-  "quelle": "www.buildings.com",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "The Secret to Improving Humanoid Robots? Humans",
-  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNktuUlJmMmFQdm5BRXhBMVh0clVfNGtqUmNVYmhfTndDMklNa0hiaGtVZ3FKWmlBWGpLZnVoQXZfSjN5cEZDeVpaYjdvaEYzNGp4LVJtQnRfdXVSSTlOUjNiSi1XS1Q2a0kxMGdNaTlPVHZOaXBCQ2RORHhPNWJ3M1dNc1ptLXEy?oc=5",
-  "quelle": "Kiplinger",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Taiwanese AI startup Graphen shows humanoid robots at New York AI summit",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNeHJZeGwzcTluTGRqclZHNXUtcUVyWGRJdWg1bzAzY2JmQU1NeWNvQUY5bml4dWgtcUhkYUVBSC1iOU1oMGRBT29oNVFBTTM3dXZMMFA1c3dJMUlITFN2R1dOTnVFODBISUY0cm9OQk5jYXFzZDUwdzdDQUw1Zy1oaldjQnRfZk5kSlljeXJhMk9oX3dIWDljZU1ETDN0aHFEdUtkZlRXdw?oc=5",
-  "quelle": "Bushwick Daily",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "One year of Alpha: Humanoid shares the story behind its first generation of wheeled robots in a new video",
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPS2JxY2hwWXVGTUlRVTlQZ0JxOFZJUEFaclZkalBoNXZnajdBbDEzYW9LSG9HQTZOMy0zdE5CQ2FHa3pZVEV2QXpLTU8tMEthM0JoaVhDU2h0ZVJ6Uk1pc29nZ0d4ZFl5UElsa2lVRlFVOTFvWFJ4REltMnljWE9ZSEkwZkhJTzBBTzMtOFZheUZQc3FsaFBRVVhIQnhaa1RZcjlmM0l5V1lGZ3FwbGNEb05YVHBpb2RJNmNEdTlLT0VrQUNXNDZad21kNHI3X3VRRmRkSlR5YmxNazlRRHFDZzkxVzZIcEh1UV9wSTkwbXVFdw?oc=5",
-  "quelle": "Robotics Tomorrow",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Elon Musk called med school 'pointless.' Now Neuralink wants an M.D. to help improve its surgical robot",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQlNJc3BmNkZ2eWdsbkVaM2t0SGE3X0VtWmVxUlAyYXFrbHF3TGNaM29mZEJIRGhhWmFNVmFRQ1I4SW15c1JsYzI1N0xFOFVFaHlkMlRiUGd6ejJOS2YtT3VpOHJSX3NxTUZ3Z1UwUWIyUEhfdzRtdzFVaTd1QjdKVWd2NUd2ZC1ORG9aS0tGZjUyYk1W?oc=5",
-  "quelle": "Fortune",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Two students from Nice develop humanoid robot capable of running and dancing",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObGxzZUl2UHpKSFFIMHY4WC1pSTdFSWRhbTVUU183blY2dVNvejJKMlpWU2gtUlcxZzdSdmFXWXA0VTZVVlBSY0V5NU51bjlUVHNkWWh5cHpyOW9aTWo5TkpXYWpRNkZyMzVTNnNwT01FN2JPVUVmLWFSWk44YzBYYVZTbFcyVDdnZ211UmduOVZYdDVVdFNHMWlZbE1vb0ZKbU1ZRWRJLVVOTHBacFZFUHp4TmFpR1RLLXJNWWpXaHg?oc=5",
-  "quelle": "Riviera Radio",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Home Robotics Faces New Challenge After Proppy Humanoid Malfunctions",
-  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1fWnRZZnRRWDRFMmtFTk05dzRxQ2t0cFEtaGJkNWxYRk11dVFSWTlIX3E5NGgyOGYzSzEyWEotNFdSOUlhNkxZYmN5WURKeVJGN1E3bzdxbVdZaEp1dXNCblBualBNVFEwVnIyekh3?oc=5",
-  "quelle": "International Business Times",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoid robot hand: products and guidelines to grasp the challenges and seize the solutions that hold onto the future",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBveUo0bGZyVkxnRVJJOUt0RjNFa3NZOWhLeHIyMEcwdkliOGwwbWdhQmtOLVZPenhveWhUUDRkRzJneE9nR2M0TFA4OE1tLXdDTmc?oc=5",
-  "quelle": "STMicroelectronics",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoid robot struggles in real living room test",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV0FLNUpBWDdCaE0zSzRuTm1sdkRUcUVFZmN2WEh0S3QtbENQRm1idDZoWkNkOTVZWFcyV0ZYTDl5VFlVTGxabm9rd2gySGVsYllobmU1QXNtMWtscTVHZUxudFlyNWdwN3JUZ01UT3RKQUJ5S3hMZW9YWHdJTzFaWFRKamFsWll2Q2gwTFo3YXFaMUlIeXhfWTZwdnl2Y2Z5VndNc1BUa1VzQQ?oc=5",
-  "quelle": "CGTN",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "SoftBank, Daiwa House Begin Testing Humanoid Robot for Construction Work in Japan",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZzVNVEJvbUJOYzlTTlVPM2RQSlBDN2pXLXNJdzJvWmxBVUgtN3lWMGlLQTJ4cXdMaUJMbmwxdTZsZUdWM1Q2RVJGTkdVZVRnY1UxbF9fRDRsdEN1aS1VUnQwR09nWUprX2ZvR0d5RkpYREZWRGsySzRtQzRDQ0dwUVE3VnFEVU5uTWdZZFh0TWVXSFg4WVhqRUlFQU5GTEhiNmlkWVU5VjZyaE9QV2RMdTZIV1hod3Y0WUE?oc=5",
-  "quelle": "AI Insider",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Futronic to Unveil the Next Generation Humanoid Robot Actuator Lineup for the First Time at CES 2027",
-  "link": "https://news.google.com/rss/articles/CBMingJBVV95cUxPMDRXeVRNVlBSMHEteDFOSE9OWjM1ZE5iNnh1QzM3a0tnVC15MkE2R09WdHluN2FmeV9mY294SF9wUDczZ3g3RC1fOVk1OE5KQmJRbWVxbDJZenFhMEFxN1BmUXNsQ1VKdWJpMnltUFhjREktY3B0ZElqSGZhem5oS0JKYkREbTl5ekhVTkpsWjdjWmhwR005SFhUdi1Bb09UOEZDb2pkdEU2aXVZR2x2dFpMWFZSdTBiYzFOVS1ia0dHTzRQUDNHZXZHNVR0NEp3bjJndy11MGpqWmtBZ1hwckZ1TnJBZEFfQ28wMWdRQWRONXpWUTlvTkxBaFpsX1NueFBaRThXSERYZ0lCQ04ydnBlNlVHMnZMN2ZrRHFR?oc=5",
-  "quelle": "KITV",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Hon Hai, Kawasaki to establish AI robotics venture in Taiwan",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5pbGpMZ0tVM1prTHA5NUdKWFotaUhJWVVwc1VRM1hfSG5ZVFJvWE1sLWRnQ3pyUkx3UHdoQWpmYkFzdUEyN1d3bnk3dTN4d2lYTXlTZW9qSElOcWFGbmZ3S1ZMNzdkZGlvUHBnY1ZtWDI2T2FtclE?oc=5",
-  "quelle": "Taipei Times",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Is the \"Era of Disorder\" in Embodied AI Coming to an End?",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdHVCUktLNHA2RDhWQnFVLVdGS2pJZkw3OTd6QUVkdUZOWlBfTGoybmJ5N0MwenBPbm53N0hzODNMSmlkVDZ5VmRnR0Y2aDUtWjRuWUlZVmhvanExYmhCSEV3YWlpUDJnR0Z2OHdzT2hMbnAyYU9QelZnLTR3T1dFa3JnVGVQNTRiLVJWMEh3MUlEa0dlY2dnaUcwcGZkcUNYeVMwZ05GSGZwb2JBX0FUZVloZk93UjQ?oc=5",
-  "quelle": "Gasgoo",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "SoftBank Begins Testing Humanoid Robots for Construction Flooring",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNQlJZbkY5LVRFand2WTVKbmRmRzgwMU9wWmxJSU1FZlhaNmVfUmdOMTBvbEg2UloxY2NhM3NPN09VWnA0UGFoUkdXMlhhLTlPcTl6bmtudnEyMjFVTDJDTVk1N2hjQmduUWJ5TUV5MGgzMlFrTzBTRmFFRTB1cTVBQlhBREpmdTdySExzTDlXSlk?oc=5",
-  "quelle": "Unite.AI",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Top Article 2026 - Predictions for 2026: what’s next for robotics",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSk5OWVFEX0FTZDAtY3czZ3pQdWI4M2FBLUNMOF9ESUxxSThWTlREU0dpb0Y3aGxQblNLb2hQRjhaYk5QRm15WGJpeDBnOHJuTE1fUl9lSkc0YmdBR1ZXMHV0R3JwM3E3S21YeDg5UndSSHUzTWdVTXM2TG4wdExzM2dxNmd4T0l4V2NqRmxKbzBRR0N1T3FyTHJPSkttSFZ3aUFiZVQxMkdDYlFPNXlCS1lZVjdhUVk?oc=5",
-  "quelle": "Robotics Tomorrow",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Insights into Best Practices for \"AI City\" New…",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbmhoRWVld3BRVHlsRHFIMFd1Z2xmbW9xWmRfY0xncGFNZXpTeERQakNhN01zaWFzTW16elhEeGNPQVJiMTZrU0hWQmNlaUh0UHc3THB1TWJxRXpRRU5QWWNfSktqRXhTRDJFdHRRSFZHT0F1Nl94dURoUXJLMXpqWXpuWS1wZDVNWlY3SmFpUzVObm5TT1l0RjcxcFBCdm03ZW5DWEJUbFM0Wk1N?oc=5",
-  "quelle": "Counterpoint Research",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Figure Opens 400-Robot Lab for Real-World Reinforcement Learning",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRDNXbm9mclFmcERPMjEzM2dNWGtNd253X21LTUNQUmtBengySU9GMzlFWF9sTWFjYXlOQU1hT2tyOWFkQWpESHBiN1pDcllHbjdYXzJaRUVlOWcyWGVmMnRBR1dSZFFEb2o3RTZxLXNVd2swUThOU1BDY2l5WHJZOWxlcTM3LTdKUGM2eWQtYw?oc=5",
-  "quelle": "Unite.AI",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "CES 2027: Pudu D9, D7 Robots to Make North American Debut",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQUDRDeU5qZGRkNzROUHF1b2RKX3N5dEtLM1hidGhxdmlDR3otbHJoRmx5YWhtLUxBTFFkSkF6Z0JscFdyMWJKbHVrZEMySnVhS211TXBHN2dNcFVlUWhBVG9GbE5QVkJDM3pDVWpaZlhpWE43bjR2b3U2RWFWTC1NSEh0emVZSy1JNU13Q0tsaVJSSk1xc2tUbndyX29BenNGSDA0R0hnTDNPLWVHRldpMDBYSDNBM05N?oc=5",
-  "quelle": "Gasgoo",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Meet Ardan, a ‘kooky-looking’ new AI-powered autonomous worker by Heirloom and Verne Robotics",
-  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPS0RKY0M1akxJVlprZGlTRG1hRHZ2U0RNeno5VXVUYXVoLVVnSENqZzFTcTVsVmwxUXB0aGFBLWtPbzhIUEd6aWwydmUzdFJjSTE3SUZ2R1NVSXhhVmdUNmxiczRqTC11UC1vYzYwblRrYThVSVNFaXQ3N1ZMOGoyMDlZY0NobS0zOVBhcjBfSHd5R0c5?oc=5",
-  "quelle": "Wallpaper*",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Toyota Plans to Establish Toyota Robotics in January 2027",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOcFlRT0ZWOG1YekxfcEJZN0QzcjNnS2F3QTFfRHROcEJvY1ROamd2MWdUYW4zbjU1Y1RHR0lNRndaWnBBbnY0Tk1aUVFyVmp0X3BRaFpBSUlBV0pNSmExelU0NEJZV244LU1BR1I1cGV6czlmRFM0b0lhejhZZFZ3ZGN2N0xrQ0ZHNTkzNUdObzZxYzlkZERIWkxDeUdnQV8tMkUxNEIwNlNPWmwycUFSc01tb25RdUpHSVFr?oc=5",
-  "quelle": "Gasgoo",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Beijing Humanoid Aims to Go Beyond Leadership in a Single Area",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQT2RiSDF4UTRYdFFiVFpIQVB0M1hIQk1GM0lETm9aaHdjMXFFVTZTaXlseHJFaHZEaU9KRDdTM01lYlNfcmR2VUx1MGFadlZxTEUxYmxUand2cnowVldKanZfT1EzWC1lUlQtX1lsNXFYOXRzNE9Odi00X0U1UFZZV1Y3cHozeDdGX2NqUW9LVGFfalA3QjBSdkFBUzJSOFdPSUM2OV9lRl9xSldnNmEzcUJXVWFBSVludFRPVlhvci1HZw?oc=5",
-  "quelle": "Gasgoo",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Guidelines a boost for robotics industry",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBuWnU1eGVfWkxkVVU5S1JMREpocjBrbzFiNmlpMk9fX0NnZlo3ZC1iN3ZhRjRSU2VCSjhFSFJSVVg2ZUFfWVZoT3lRbkwtQzRwTE1DUFRxZlBaOWx5ZTRtRUtJM1hFWUpNWTltVnBjNFN3cE5jTzZJWVhVUVZVQQ?oc=5",
-  "quelle": "China Daily",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Japan’s Edion Tests Humanoid Robots for Customer Service at Osaka Electronics Store",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVzZBNktUVDJPX2twY082d21MZWw2RDh6dHNFcEVDb1VZb3VaV1ZENzlVRW0tUkoyYkJkSjROQ200UXFVdU1KenFqNGJ1NU5xNG54Z0VJM2NFZVBWWnpYbTVrVTdTRmlzbFc4THY1b1dIbjRJWGZ2bVB4eTAzdHBFM183SmRLOG44OFV3ME5MZ0dYSGZkR0hlTC1sWTNZcklrQnBsNDF0Wjh6WE9fYmxHeS1LLUV6SzNfS1pyaw?oc=5",
-  "quelle": "AI Insider",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "China's X-Humanoid bets on wheels over legs for factory robots",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOGhnM2F2aVIweno4R19QNk5fUkItYkE2cFFLRXF1ZFZjdFVid2tNREVkRm5kenBtNHlIMlNCcDdYNS1MTnQteURtRDZXZnlzNGNtS2hWQThjdW9VTGZ5Mm9ONWI0aE5GZU1hdVlyY2VTY0JTWTZMbHl1M29qQlRlR2Fkcw?oc=5",
-  "quelle": "digitimes",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "The Fight Over How To Teach A Robot To Walk",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNTkZIM1FBaXI3MEt2TGdZMHJLd0pFQmtnMXlRNTJtVU5YUEoxSk1mYWVJOWdqa1N4VVV2bXliNjJOaEtYUGRiWFRUQml6V055S1k3aTc0c3RjcWYxb1JCb2Y4b3UwMldMQWRfOG1tVFA0WDhCazBDR0UxRXhxNi1FaGhXQ2dUMkFfdlE?oc=5",
-  "quelle": "Yahoo Tech",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Wrap 2026: Physical AI steals the show, but isn't factory-ready",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OZU5JYkZWZ0xrbzNZblpONDlNdGFwdlpFZU9PUFFRVTkwYkVaOXVfaHlWZExXSVh3TzVxMDk1THk1SWk5RHdjcGQyakk5T1JuY3hhWGJuV0M0ckk?oc=5",
-  "quelle": "Aju Press",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "NVIDIA Releases Humanoid Robot Model SuperSONIC and Plans to Open-Source It; Chinese A-Share Concept Stocks Surge in Early Trading, with Minglida Hitting 20% Limit-Up",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HQmsxZWJPS1BRNHJvNktYaE92Nk5wak00enRCUm9CM1BHRmJ1UWc2dUVTVkQxVnJuM28yRmhLNzlhTmVWYlMwNWxEOU5YMVNqV2NkakFxX2VJM0YydGZ5RU1wT2syN1hTMzl3WnlWM2huUlJWd2c?oc=5",
-  "quelle": "BigGo Finance",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Foxconn and Kawasaki form Taiwan joint venture for semi-humanoid robots",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObVRudTR3dXVXQ0k5d2NTby1sZkU0ZVc5UnhpLW16VE5oVFhLcHl1MWdQbko0R21hYURoOU8xUDRpZnJ2RHpvUHQxajlyRnJoRkN6VFUwTTNpTWlxM3Q5NmJlUzhYV3BuZGRneURSZ2dLU3FweUdKeUJUZHNKaU5iakwxWXBRZmZDTktKcFZuTFB4ZWpkOE5F?oc=5",
-  "quelle": "MLQ.ai",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "When Hot Money Recedes: How Embodied Intelligence Returns to Commercial Reality",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBFMC1hck1feVVJQVkwZ0pTWV80TGpyV3hxVGJhb3kzQU1EY2RQQ0JkQ2lQNzBId2RIOUlhSlh5UEZVNDZNblhVb1A4d185NzVJMVFB?oc=5",
-  "quelle": "36Kr",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Beijing's X-Humanoid shows robots fitting chips into its next humanoids",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQU1ZtZDh6OEdxZ3c4ZTV6bjVCbVJ5U09GU19JSTZmWkJ4eDQyR1dGQ0IxREsyYWV6MFA3NUFjbUxKOTYyN05hQ2ZUeGxXRjByaTVOdXZjSl9DSTRTbm0zdzlnU3l5M1UxVlpTZFZ5RU9rQnJnOEstT3ZUZnVLTTVnZVkyclZCcG5KV3d6LTJ4eEMzT2Nud3c?oc=5",
-  "quelle": "MLQ.ai",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "The Daily Heller: Announcing a Census of Robots",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9OQlhWVWc0WGlLekdHMzFnQ1ZFODVTYWVrLW55NHhqT05xaHdNRGFXS0tJQ0xYS25na0ZianNYSzVaSnpSdlVHRDZsaUJpQ2Y1eW5wbVQ4QzFGeDhKNHFjUDVVYnp3TXR5WVdONGNldTRvU1pSQzk5M2pQcTFrTUk?oc=5",
-  "quelle": "PRINT Magazine",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Pro Fighters Pilot Humanoid Robots in Front of a Full House at ARC Robot Fight Night, Presented by NinjaTrader",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMDRJRHl5emRqY2Vwa0ZlOHpJNG1DZ21SNWhhSFZvQWczUUpLYkxFeXo3VG9VVDdlQVBUX0FwUnJfNWZSdHMzOEdFaDhrbFViWmJyX2FGalhGdnhqX2FpWGM4aDJUeEkzeHRPbFNjRk50ek5qeDBNRnBxZmsyWnZuZUY0NXpYaHo2T20zM0doVHpYNU1leUpKZ0RXbFZvajl4cEM4YTNHVU1TTnBwelI2SFdwekhxVEhoYVRUcFdhWnlITEpCUFBiQW5yQ3VhVlhfVFJ1WXRTV2dNZ3M0Tkpr?oc=5",
-  "quelle": "Kosmo Online",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Elon Musk wants to build another Tesla.",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9kakNjeFJqRndvSm9wLWpLZlRydDNRT0tGX096dFRma3E1aTQyM0NIRENJMUU3VXpMMWd3aExxMGFYZ2I0M2tKTWh1aXZ6Si10MGtZ?oc=5",
-  "quelle": "36Kr",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Innoscience and Uniontec Intelligent Target the $138 Billion Humanoid Robotics Market with GaN Technology",
-  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPcDQ3cGd4Q1B3WmVleHVRbUc2NFI1UzRzanpsNUFYclJqM2RlOWJjRGtSdUNSWHRtdkpmQ0FDa0M1RFAweFJ0SHlCNl91eGw2ZUE1N09tVUFUUlR4bnllQTk4bEdUQ1k0VlRteUpFM204aEV1SVA2UEZXTzBrSkM3REwzSmpMUXlMQTMyNTFpZFJ3bHdwckVTeFp3U3pjRUpOWU9nX1FWRGZxcDh4TTB5XzBjT2Y0NVVzUkZvOEJSMkRkMm1jY2xqaENiU3U1WnpScTVIeW1nRklScWc4RWdhZGZQOUFrMVY5dEdJOFRJSEhjQQ?oc=5",
-  "quelle": "PR Newswire",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "China shows robots building robots: Is the future of manufacturing here?",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYmdtUEpnbF9zYkd0akM1Q3kteGFKbXJiSzZZS1EwN2JlNUQ2bkp2WTY5SzhDdU40WmtkdFZZRFhzY193UFFvMmV0SGRqdklOT1pvZXFxN01DeVFTdXBXZ0EtcnFhbDlVQWF6TWlaR2gyRTF5Y2JMemZnal9oczY0aWhKdUtsN2s4RWY5Um82WVpWa2YzRUdRcTFzSW54ZHdpZUNrbG5TZmtYNm9UODV0NU94eVjSAboBQVVfeXFMT2Qzbm1fYWY1RFR3Uzl2dU8xaW5YNkpMMlVOZFBJay10akRnaTlPVWF3OG42U3IteUs1OHU5cU1KVGlHNFJPYmhUMzB4QU41VktjWWFzZl9STFcyTS1Pd2lnSXFPV0ZDbmt4VTRvdDlYeDNDSkZzOVN4eXRJVXVIRzVyUTdnQVlocWdqUVhOdENaSW5tYkhyLXZfWjRpeWNuaG50b1pIbjhVcmxsdUExa0JzZldtY2NPV19R?oc=5",
-  "quelle": "WION",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "SoftBank and Daiwa House to Test Japan-Made Humanoid Robots for Construction AI, Automating Underfloor Support Work",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB5TDFSNVNkQmxQV183MTBRb3g4ZGFYX21JRkpBMzI0ejRlZllvVmZOU2laTVlycl9oUEI3TzFlSHBsTXB4NDFiRC11N3JpSXdsZC1ZUkU5eXpqQXVTd012eWdsTVFKeWZaYkE4MERyS1NxLUlVNFE?oc=5",
-  "quelle": "BigGo Finance",
-  "datum": "2026-12-22",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
   "titel": "Boston Dynamics Puts Atlas on Wheels to Test Motor Limits (Video)",
   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBva3pHUjh1bk9OLVJ2VkpySHR5WEEyOVNvZ3pNeTFPYWJJMWRXM0Vaakx2TjhVVkFMSHBfTHZhaEN5dFppYWNPRFRZNU1Bc2JNUDhlZ2lLNzYtZlpyYkZ2S3ZkMVg1U0l1Nlk3U09GbXFYWGF3alB5MGd3?oc=5",
   "quelle": "Thomasnet",
@@ -604,6 +1892,42 @@ window.ROBOT_NEWS = [
   "sprache": "en",
   "feed": "Roboter-Suche",
   "robotId": "boston-dynamics-atlas",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "Roboter Atlas sortiert eine Woche fast fehlerfrei Autoteile für Hyundai",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUldMZkRaVG9vQWExSVZsTlQ5dk0yYThZYk14TEJUUUxFbkRsMG5UaGNGcUVnazdpc3JWMHdxaGZ3RTdvbzA5RHlpYi0yOWRuTlh6VTg2bEJfNG5sNE9aWkNqY2hJUnhNOFNxelJhczJZbXpBeHQzaUdWU1ZMRDMwVjNzSnl2c1dYbmpQYnp1Zm9lT21ETXlfb25odkhpdEUzWGk4UmpuamtEUWpDRF85SUxQSVhDaHkySWd4LTlRWXZpRzdOb0hDMEg0VVhVR3pFSW1DWQ?oc=5",
+  "quelle": "Forschung und Wissen",
+  "datum": "2026-12-21",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-atlas",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "China's EngineAI T800 robot executes 3 aerial flips | Tap to know more | Inshorts",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0lSSWlzWmhQYWgtU2dDSzgxd1NNYzVqalpBRkNWQ3NQMzYxdUttTURUV0QzSzBoNjJ0aXdWRkxCQTJhdm82V0Nfc1huc3RkUUh6UjNIczkzM25uZTRLZ0cyNEFWOWd3eFJJVkhKOVVTMWc3UGJmLXJpXzgyUkItV2JrTTA0VlBZczlLR3FYUTdSSDNVUDg2ZHlB0gGfAUFVX3lxTE1NdTFicWEtcHJXZE1TemFycng1cE5uZ0Rnb1VjOFhfTlRtREJtUmtGQ2VETmRHOGx1anlBM3NKbTNCLTBGNzhYNjY4aXZZYjZxcUo2elFrVUFleXVka2d2dGFsM3NRZnpuWVpkWDAtQnRQTVBCOFhaaUxCc1M5YUlva2xlcWV3Rm9kclNEUHdSNGNZOFpUWHJwTW9xZHpDMA?oc=5",
+  "quelle": "Inshorts",
+  "datum": "2026-12-21",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "engineai-t800",
+  "lat": 22.55,
+  "lon": 114.05,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Boston Dynamics’ ‘robot dog’ Spot learns to walk on two legs for the holidays.",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUjA2M0c3cTFoZVktQzJnazczWVBJbzh2MTBrMkg1N0pHeS1lNmZGejlPaEp2T1JIcEJuZzFxUWNidjV4RkxXbWFReEpCR3FmM1ZvTy1LNW8zOHU4VE5uY09sYkFMNUtUeE5hQ3ZGNTZaaFFFTWF4anVLRGdnMEN5TUlWbzFvUlVOb3l3ZGN2WnAtaG1Pcnc?oc=5",
+  "quelle": "The Verge",
+  "datum": "2026-12-21",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-spot",
   "lat": 42.38,
   "lon": -71.24,
   "ort": "Waltham, USA"
@@ -638,18 +1962,6 @@ window.ROBOT_NEWS = [
   "quelle": "AktienCheck.de",
   "datum": "2026-12-21",
   "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "boston-dynamics-atlas",
-  "lat": 42.38,
-  "lon": -71.24,
-  "ort": "Waltham, USA"
- },
- {
-  "titel": "Roboter Atlas sortiert eine Woche fast fehlerfrei Autoteile für Hyundai",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUldMZkRaVG9vQWExSVZsTlQ5dk0yYThZYk14TEJUUUxFbkRsMG5UaGNGcUVnazdpc3JWMHdxaGZ3RTdvbzA5RHlpYi0yOWRuTlh6VTg2bEJfNG5sNE9aWkNqY2hJUnhNOFNxelJhczJZbXpBeHQzaUdWU1ZMRDMwVjNzSnl2c1dYbmpQYnp1Zm9lT21ETXlfb25odkhpdEUzWGk4UmpuamtEUWpDRF85SUxQSVhDaHkySWd4LTlRWXZpRzdOb0hDMEg0VVhVR3pFSW1DWQ?oc=5",
-  "quelle": "Forschung und Wissen",
-  "datum": "2026-12-21",
-  "sprache": "de",
   "feed": "Roboter-Suche",
   "robotId": "boston-dynamics-atlas",
   "lat": 42.38,
@@ -729,18 +2041,6 @@ window.ROBOT_NEWS = [
   "ort": "Shenzhen, China"
  },
  {
-  "titel": "China's EngineAI T800 robot executes 3 aerial flips | Tap to know more | Inshorts",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0lSSWlzWmhQYWgtU2dDSzgxd1NNYzVqalpBRkNWQ3NQMzYxdUttTURUV0QzSzBoNjJ0aXdWRkxCQTJhdm82V0Nfc1huc3RkUUh6UjNIczkzM25uZTRLZ0cyNEFWOWd3eFJJVkhKOVVTMWc3UGJmLXJpXzgyUkItV2JrTTA0VlBZczlLR3FYUTdSSDNVUDg2ZHlB0gGfAUFVX3lxTE1NdTFicWEtcHJXZE1TemFycng1cE5uZ0Rnb1VjOFhfTlRtREJtUmtGQ2VETmRHOGx1anlBM3NKbTNCLTBGNzhYNjY4aXZZYjZxcUo2elFrVUFleXVka2d2dGFsM3NRZnpuWVpkWDAtQnRQTVBCOFhaaUxCc1M5YUlva2xlcWV3Rm9kclNEUHdSNGNZOFpUWHJwTW9xZHpDMA?oc=5",
-  "quelle": "Inshorts",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "engineai-t800",
-  "lat": 22.55,
-  "lon": 114.05,
-  "ort": "Shenzhen, China"
- },
- {
   "titel": "China's EngineAI T800 humanoid robot performs 3 aerial flips",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb2FIeVFZbFJDd2xBN2ZyUThYRFJ1cEwxZ2J4am81cGRlODZQUUVHamlIYXdzYmtNY3ZKTW1CWE9LazY1bXNuY21hZ1I4YWxzTUIyRkc0YUIyWEtYeVhjakpuVnlIYkZZZE9hd210YUF4eWpkRkVPRVMtMjltQ20yM1RScVdDSVFhUWtHNnVzNlRFRUt2b3VvN0VGZC10R2MwMmhBZV9qbDFwUQ?oc=5",
   "quelle": "NewsBytes",
@@ -751,30 +2051,6 @@ window.ROBOT_NEWS = [
   "lat": 22.55,
   "lon": 114.05,
   "ort": "Shenzhen, China"
- },
- {
-  "titel": "Boston Dynamics’ ‘robot dog’ Spot learns to walk on two legs for the holidays.",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUjA2M0c3cTFoZVktQzJnazczWVBJbzh2MTBrMkg1N0pHeS1lNmZGejlPaEp2T1JIcEJuZzFxUWNidjV4RkxXbWFReEpCR3FmM1ZvTy1LNW8zOHU4VE5uY09sYkFMNUtUeE5hQ3ZGNTZaaFFFTWF4anVLRGdnMEN5TUlWbzFvUlVOb3l3ZGN2WnAtaG1Pcnc?oc=5",
-  "quelle": "The Verge",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "boston-dynamics-spot",
-  "lat": 42.38,
-  "lon": -71.24,
-  "ort": "Waltham, USA"
- },
- {
-  "titel": "FANUC America to show robot arms and mobile platforms at MODEX 2026",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeFpYbVJGdlR5ZzJUdzAyTkxXTEFhYXJRQkx6WUpXd1lyeDNoRXV4TnRxcnlkaE0tV0RxZTNvNGhkbm04WTcyT2J3VHdxM29tVWVzWTUwSTBWSDZNZnZnRnNLZndlRnNMVnF0Q3M2S0lrRkItMjY2NkFQSmc1dkxsX1VaQ0VDY2ZlQkJjYXlNeGM4eGFkdzZ2eGw5aklNUGha?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "fanuc-crx",
-  "lat": 35.46,
-  "lon": 138.84,
-  "ort": "Oshino (Yamanashi), Japan"
  },
  {
   "titel": "Roborock Saros 20: Sent My Dyson Into Early Retirement",
@@ -837,236 +2113,76 @@ window.ROBOT_NEWS = [
   "ort": "Waltham, USA"
  },
  {
-  "titel": "Human Stories Behind the Robot: the human doubt behind intelligent robots",
-  "link": "https://robohub.org/human-stories-behind-the-robot-the-human-doubt-behind-intelligent-robots/",
-  "quelle": "Robohub",
-  "datum": "2026-12-21",
+  "titel": "EngineAI video shows humanoid robot landing triple flips in both directions",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMm1DUURpSWR6N3ppSjB0RFAwdW1NSDBxbk1IMkpDcEU1ODJRcGFzb2t6a1ZhbU5XdXd1NzU4OU1SbjlVM2tjRlZfTG1PUVV0WWNmYnZIbV9JeTZXUjZ0a3dLT2Z4XzZaaHdpVExzd3pudHR2MjJYcEFObFJqOUJGdjVMUTliTkNmLWp5UENzVkVwZw?oc=5",
+  "quelle": "Antigua News",
+  "datum": "2026-12-20",
   "sprache": "en",
-  "feed": "Robohub"
+  "feed": "Roboter-Suche",
+  "robotId": "engineai-t800",
+  "lat": 22.55,
+  "lon": 114.05,
+  "ort": "Shenzhen, China"
  },
  {
-  "titel": "Max-Planck-Institut: Roboterbein reagiert in 0,1 bis 0,2 Millisekunden",
-  "link": "https://www.heise.de/news/Max-Planck-Institut-Roboterbein-reagiert-in-0-1-bis-0-2-Millisekunden-11567570.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-12-21",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
+  "titel": "EngineAI releases Awaken-HI simulation weights and 970,000-frame teleoperation dataset",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOGQ4a3IwcEVRMEd5QXN3SkhTejN0N2piaFVKaHA4cDZJVVU1dFE4Y1JwVkw3bEZfVlF6RzBJLW43bXFlM1htV3Z3RU5wV1hKRFVFSWoyS1A1ZldmbkxJbEM0WUM0NTVzZWF2N3phRzFMZlBOMi10ekNSWUkzeHg4N0c2UmFzRUdPVUVyYlBXbW5rUFQxSXlEaU50aVNabWEzNGRHZ0FlZmxMMUpjX3ZxazI2eHp2Zw?oc=5",
+  "quelle": "news.lavx.hu",
+  "datum": "2026-12-20",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "engineai-t800",
+  "lat": 22.55,
+  "lon": 114.05,
+  "ort": "Shenzhen, China"
  },
  {
-  "titel": "Android 18 Beta 2: Google öffnet Sperrbildschirm-Shortcuts für alle Apps",
-  "link": "https://www.heise.de/news/Android-18-Beta-2-bringt-beliebige-App-Shortcuts-auf-den-Sperrbildschirm-11567764.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
-  "quelle": "heise online",
-  "datum": "2026-12-21",
-  "sprache": "de",
-  "feed": "heise online"
- },
- {
-  "titel": "Robotikjahr 2026: Humanoide zwischen Hype und Praxis",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPdG1pZ0V6Y3VXamUyRFoxSTdnUlJTQU5HeDlGN3MzY1k0NU9WUmctbjR1akpQaGFGRkw0N1YzZElBdW92SHNGU3BlQVozWDVKZC1ZeDhzeUJQeFd2RWlpX0lCaG0xMWpSMlZqcjZDU3oxbHAtWDdNUGNBX1JCNUlDVTJnTm13LWtVTHptdXJTRVVWX21CRFFrTHJLdHo4NktX?oc=5",
-  "quelle": "Automationspraxis",
-  "datum": "2026-12-21",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Hörbar und beweglich: Der Boom humanoider Roboter – welche Unternehmen sind darauf vorbereitet?",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SNDdtX0haTUhZM3BvQUxPQnc4dF9ZcVExNnRFS0JabzFIVTg3X09yXzQ2UTJxaTBjbWd0cG1UNlg3NFA1dlJtT1pPZjBfSGpXd3JR?oc=5",
-  "quelle": "36Kr",
-  "datum": "2026-12-21",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Nvidia schickt humanoide Roboter mit einem KI-Modell in fremde Wohnungen",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVFdRZXJhRGNyQmpLTF9HUUdWR1VyY0k2bmFvX1IyZGpfenB3dkQtZEZSOWt4eUtOSWpnelZmTFNnWVdkazBCSDBoX3BrNmpOSGVyLVBmMU1iRXNUNU1DV3U3TlZwdER5MnBtN1hHMS1oQ2RIeGZnN0hyVzJhbGxZZXI5a1luQU16YldxMmV1LWh2UGJEQVRoMHBjT3J3R3djXzE4RjJCMVVXZGZUTjhfZFp1dy1xVUhocWRHQ1VSclNpdXc4dUhHYWpFeTdlbXUtbFpvUg?oc=5",
+  "titel": "Chinas Roboter T800 landet weltweit ersten Dreifach-Salto aus dem Stand",
+  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMmt6SlhCdS1FdjZtRU41cDEzU1BSVkpsTW1Sb0VPMmdUU3ZIUURmRVpFU2VyYTRrWkVJVVNvWkJfRTBJbGw0aV81Qy1yTjVrRXV1QVN0a3NTRWNqWjFFZHg4Zm5uYlZrTEFXTldyZ2k3TWtJcTc1V24wblU1X2h2ejFnWmhzMThrTVVGR2VDUDZFQWNPaTA1YV9RQ3hQdHRneDliQXFWdURtMmkzQXlyVDh1cUlyUjhEbDNlNVlZUVBETEgxZzZRSFRHZmc0MFVON1pR?oc=5",
   "quelle": "Forschung und Wissen",
-  "datum": "2026-12-21",
+  "datum": "2026-12-20",
   "sprache": "de",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "engineai-t800",
+  "lat": 22.55,
+  "lon": 114.05,
+  "ort": "Shenzhen, China"
  },
  {
-  "titel": "Der deutsche Roboter-Markt: In Deutschland sortieren Humanoide Socken für die Aufholjagd",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSFNXTjQ2MkdzOTlvWUpVdWpPeG1tSEFjRVVVeE1XZm54d1lXTzYtNGVoNkRXMGNZX21XWkRUaEhQb3NpSk5Qc0oxZmowTG1Pdm9wLXNvckM3emxDV2hYR0d6b25mQjc5MTRDcFQ1Y1VxclEwNjk5eENLN3dUVlNhdmxyQ3IwcUNJUXZR?oc=5",
-  "quelle": "Finanz und Wirtschaft",
-  "datum": "2026-12-21",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "BTU Cottbus erforscht humanoide Roboter auf der Baustelle",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOblVld053ZUMzWXd6SkxOR3UxeUdQWF9rR2pSa3JnWFlyRGFvelRJX2hzTlFZdTV6dWJpcmpROVExM0VBQ0QzTnl6VFM3V1dGaTFPYng4UnE1Um90ZEpMNnBYT3N5TG9KeXBSTmtnRzRqS0ZNSDU0M1hYMHJRUTRZZ0pQdy1JXzg4bWZGUGpOM3RiUEp2dnV3U3BTel9PMGlUcUtUMzQwbHdJSUNVVVk1NVZiWThUVVRsLWV1UlRZYmxvY0lHY1BHMnJQMl9qNVVwWnlj?oc=5",
-  "quelle": "NIEDERLAUSITZ aktuell",
-  "datum": "2026-12-21",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "NN Aktie: Humanoiden-Aufträge treiben Kurs um 23 Prozent",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9UaWpBRWNRZFhCWWszdUF3S2hWNVVjQXdyOW0wRWNaU0QtMGZ2UkhNRExzSWRpeUI3NGxTSTdtTy1PYkRJeU42MTJLUDhiVFA4S2o2QnBIWHJqUl9scVczcE14emZkZW10c001Y3liZzdJOFVXMHc?oc=5",
-  "quelle": "AktienCheck.de",
-  "datum": "2026-12-21",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "BBS Technik Cloppenburg: KI-Konzept gehört zu fünf bundesweiten Pitch-Schulen",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWThMbEtoMTNvWmhaZl8ta21kOWVGY2tQTng1c2FJREJrcXFZVDJnU1p1RERJUHl4dnp4MFpWVGdZZ0RUWDY2c01lMzBFV3FFLUNWcnRkLVV6X2x3QndxNmxFWDdlNEVrRm9RVllFbURQS05UbmVGbjh4bmlTaHcxMmhlZEwxSG10REp5NFRFVmMzbzd4aUJJTk44bjJoYjhfOURteDQ2WlpFcUdYNldsYQ?oc=5",
-  "quelle": "OM Online",
-  "datum": "2026-12-21",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoids leave the lab",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdzFUc0I1a1k4U3RyV0RsTjBvWFNRVEQ0ZTkzbVhiVVBEMFpVWk55ZGpkRXprUy15Yk43c3pibDNfWjlYQnhKNXJoMjRZb0Q0WWdybXZQdGVISWJkbHd5Q1pvM3ZDRzIybVNtNklmTTFHRGRoSlZidjZnMFctd2RGU3RfT1l4b1o0bjRtQjM5YlNJbjE0WHBn?oc=5",
-  "quelle": "The Economist",
-  "datum": "2026-12-21",
+  "titel": "Robosen Transformers Optimus Prime Flagship Auto-Converting Robot Updated 2026 Edition Rolls Out",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVXk2dzRSYy1VdE8wS2hfLWpJZzIzWklJUVhMaE0ycE5ZRnhxZk1IMGxTM1hPQzkteWd4MlZYa0V2aGsyYU40WkxvQS01YTQ2anFMRUg0elJIeXhpb2lIQXZTQlR0ZFVRTHpkdG4teEQwZWk0bVZWOWVOblRVUGpRNUdjWERQTTZPQTdva0lkdjJLUGVvUXp6ZXREaDRDZFJmMlk4cVQ0TURNRS0yYThBTFhmWE84eEUxMEEyc0w1MXgyWF9aLVNkNW5jUjY?oc=5",
+  "quelle": "Tformers",
+  "datum": "2026-12-20",
   "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "robosen-optimus-prime",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
  },
  {
-  "titel": "Engineering the Humanoid Robot",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYmoyT0RpdDZQNjdtLXdnV1B2Tk5BNkctWi04YTF3QXp0bmxYQXpXWTVrU3p5VU9nMmxrVWtQbTJ6cTVESGQxckIzN0ZWak9IdjQ4ZG5adEdPdnF3d3VTQ2x4RjFDQmZ2U2V3U0o0Nkc0aVJqSURsNm1WaWQtZnJycUF5VU9sVjRUTnZGdXlOQlRoM1pYZm9URWNBdm85UEw2dzVhMmFB?oc=5",
-  "quelle": "Machine Design",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
+  "titel": "Roboterhund Spot: Was er kann und was er kostet",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vY2VIUmpCb3JETURnOUdQT1BsdVE3aWRfLWt4eW83T0syZldSejhPRnNscjlEMjJLMDJLV21tLU1Cck5FSFZITVZSSlRWbmtZSXZaeldCVzR0bXlmbnM4dDlVZ1l4cHc4N2hYbXJqcmJkTVI4cUE1OUVzNGM?oc=5",
+  "quelle": "private banking magazin",
+  "datum": "2026-12-20",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-spot",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
  },
  {
-  "titel": "Investors Give Agility’s Humanoid Robots 2 Opposable Thumbs Up",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPOW5zZjlEQ1RMMmR2aE5vcWRzMHl0QmN4YzJBc0p6ZG1lQXgtcV9VYlpkb2ExMjZnUWo3VUwwd05QNnRsZjN1eUhOWGNHcnZxSldBNTZwb29MZl9OSW9QTUcxUmpJekhfaHZQQkp4eXdkX3M2STg2ZFgwLXFoTGRKOU1GOFM1dkZrRU8yR3p2M3dPRFpwTFpKNlFCNVpOSEgyeTRhbHZZS3lIZHB2SUg3cFdnZEs1cE9WR3U2TXhqdTZodTdoOWRF?oc=5",
-  "quelle": "The Daily Upside",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Xsens integrates motion capture technology with Nvidia’s humanoid robot training platform",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOSHp1T3U5QmFpWWxPRFcyZDJOTjRyLXNNc0VlUUpxMVF5YWtiSFU0THBvNWYxMUoyaWZnRDc5a1dEdEFPa3FBM3VLYzRtaDBqdV9WVFI0cUk1RGdLanJUcHdkNzh2X2swZDM0MHp4cFJIbU5YVGxHNEhtaFF0ckU2dW9DQmhWQmVzVm9JU3FycGZQN2R3MFVvV0ZOT2ZLN3dkUWJDQXYtRTc3VUlVaXh3S3BGNjhnS0lFd21oWGIyU2h2QU8zX0NWYjNsSjNkVzcybmpjUVAtQWhfUGt1Z2c?oc=5",
+  "titel": "Fanuc introduces high-accuracy robots for machining large metal components",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeDdyazk0aTVQT2pnMTBycGVOMzFzSElSbVNNSjNjV3F6MDZwRWdXOXkySnhlVzJ3VDlVV29oOGk3YVR0ZlhvMDUtRUZqNTg1NERGdVUtSHFnUVBfZy1FdExrU1NSZWptSTRXcmNxa0RTSmkwN1J3SVN4WERKQUY3M1pHYnczWGtFbzdoS2hISUNaRjdkMHJCUi05QlJCRjhMNkNSbnhCMkFwTkRUN05nekN3aDFJa3JrWDc3NnNoSDRLYzVFanpPWlRucw?oc=5",
   "quelle": "Robotics & Automation News",
-  "datum": "2026-12-21",
+  "datum": "2026-12-20",
   "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "China to develop at least 100 standards for humanoid robots by 2028",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxONHgxRU91UUIzeW9HWUEzNWs0eVhtb3BqN25FdEd1TkYtMUZnc1FrV21NbWlBWmh4Xzk5OFppaENqYlJxOGJob093UnRySW4xWUJMeWJMZHpGc1I0Z0h5UUp3dkl0bC1ET280RkwybWVQS081YndmQnZiYmV3S1ppM2ZYV3c2RG54ZUt3R3ZJUmN2ZS1ablM1bE1xRU4?oc=5",
-  "quelle": "TV BRICS",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoid robots can dance and work, but getting them into your homes presents more issues",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQYVpoSl83Y0FhTmlNWjdJUWtMNkd6Mnl0R1R2VWZsVzc5SWJrX0JXUnAyaGtvOHJ4c3I4RUZGaE5SU2FPNm1WZlpGSXdkeG1SQkRET2FJU3VhR1FaYWtPWEdWN05PN2pyQjltWElIYjhRWmt6cHNtNjV2QlVEZFItWUhJY3dodUlFV1A4?oc=5",
-  "quelle": "Yahoo! Finance Canada",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Physical AI manufacturing: EU has world-class know-how, but risks falling behind",
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQM2pCNWtla1RheGN2dFVKYno3S1gzZ0YtSXE1clp3bTVXR3RZR1pYYnY2MTFlOHFZR1V0cUF5TmpkTXdQZUN6TkVFenlvR1R0dWJvSU9qQWE2dXdydXVybzdZeGZqQ3Qta2JYYnZ3MUpDS05YWVZBcjJZNzdjUUp3djhhby1mRElDNExKenM0YmppWmJ0VjVDbFdDRU9ZOGZWckZwcGlrSUFldUoyaTI2RlNIRFlJSHBIV3c3andERG02SnhPYzRHcm9JaWZrQjgyNVR4N0FheW9nT0R0QkY5LUJEekYyUFk?oc=5",
-  "quelle": "EU Science Hub",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "A Pixar Animator Helped Bring This $20,000 Robot to Life. But Is It Worth the Hype?",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWVRta3V3NHV6NmxDQ0tmUnlQUlN2a1dadi1DQU5nREFCQ25zVFBMa0NudTZHVWVsZlBNZUU0UGFEY0lINDdZOVhFSnUtdDJJaVlEa0JNYURGYUlqdTNTR1hDYzNweW5qQ0JqRXBZUTlnbE45djItZWZGSGg4SDlmZDVucWJVYWc5MlV3UFV1OUdwbEpabk03aEVKTlg0cmZRcVk5bk5LNlNYcC0wek8yZmI1Z1hiZ2QxNld0VFVn?oc=5",
-  "quelle": "Inc.com",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "China targets 100 humanoid robot standards by 2028",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE8xYjFmUHZTU3BHYVhJb19DQjJGWC1QUm1FZXlkSi16aEVkM2JGLU1jcTVfM3RkTXJMaGpqUjJoVm9KVnVHcFdLbXdTTDR0UHFQVmJub2Z6aTVwZlp0c05XWVhNcnR1YU9aOTdXVVVMbzhLWkYzVDZ6NjVLbw?oc=5",
-  "quelle": "TNGlobal",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Thematic Symposium on \"Guidelines for the Construction of the National Humanoid Robot Industry Standard System (2026 Edition)\" Successfully Held in Beijing",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFByRDhHUU15cHRJbDdDOVowaFc2MlU4dWFZQ0ptTzZaRERPV09aZ3VTMlUxRGRPZm1PMVhSNkVoR0pkZGkzdFdXYUx5b3lIME13S1VN?oc=5",
-  "quelle": "36Kr",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "X-Humanoid launches $447m plan to boost embodied AI",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1pY0xoam11blhoMHN4cFI3NmlKLUQzSTJnaVRYN1h5alRCUFppcm9BMTI5eGJwQXhiM0IwQlJQZldUckZZNHNRWTJhTUpVaERXMS1LczNyMTltall3VFp3MnI2eElNYTRqOUpqWEFFZy1lYk1rTEs1R1E5WWdXdw?oc=5",
-  "quelle": "China Daily",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Jensen Huang Thinks Robots Will Be Nvidia's Next Big Market. Here's What $10,000 Invested in the Chipmaker Today Could Become.",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOS2NMYjZQY0k5MEhXVlo2aTRYdHFZX1FIM1c5SGVkVF9lZ2JFaEZMcXV3eF80bWZNX09hUnFzQS1HVjRyZ0VrQmNsX2IxZTdWT24tRlpMbkNMNmhmMHpjVmljR1VJYlNWaEJPRnRUZmhHYkgtcmgyUS01a2s2cVJ3RlFESWpnTEtBVkdmX0hGS1dCOUJKUGVWaFJYTmJxZ0pUeVpkaDBPMXF3VERFZjh2VFZ1WUdiek0?oc=5",
-  "quelle": "Nasdaq",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "AI Cooking Robot Startup Aniai Raises USD 15M Series A from DI Dongil, Sets Up DI DI DI Robotics Joint Venture",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsVEVNdDF1QVFhZ2gwY1Q4LUV3R3NialRVcGsxdGZnZkZLbGh0ZDNjQTI4aGVvWVFweGN2Zk1PV3ZHOHJmRk5fX21OZGVIbzk2b2gw?oc=5",
-  "quelle": "Wowtale",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoide als Retter der europäischen Autoindustrie?",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUGhvOF9qTkdJbE92WlozWDNGWHNxX3BYTmlidGF4RDZoTlZoYVR1cF9DM0N1b05CWW5QckpHeTFUR1NZaUk0N09Ic3JGM0loWHgxdVIzazZDMDN6SVVjQnF6UloxVXlxWGVERi1oNXFJeDVFOWJCVUFNdHZwUmx4bXFsN0lxM01LemFjNjhxS2drcTMzcXR1bm04UjBuZ1ZrUWc?oc=5",
-  "quelle": "Automationspraxis",
-  "datum": "2026-12-21",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Meet Howl, the Egg-Collecting Robot With a Gentle Touch",
-  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JZm9kYnFiWWlfZGFXOGtTczhqbkZRUnFRWkpLV2ZzMWdJeENfeFFhQnVMeHZyQ19KZFVtdEMyQWhlNElHbkxXZjJ5STgzaDFqUHpyZkxPWmhTUFB5ZUQwR20tc1hrMHlGQUJJLTYxU1ZKUkxzMV94ZVFR?oc=5",
-  "quelle": "Thomasnet",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Can Hear and Move: In the Wave of Humanoid Robots, Which Enterprises Are Ready?",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8yZDNpazVwLTRTdXY0TjFBQmpKSzgyUEhxZE5rLWxaN3BGME1DbFgyMm5QTHBGbzNmVnNUZ0RqZEdRcjN4T3hVdTU3SWxRUG5ielpv?oc=5",
-  "quelle": "36Kr",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Beyond single-axis joints: How spherical joints could transform humanoid robotics",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNZ2ZLTTU4dmRvMzhVM2JzMVl5YXBvOW14NlNPd1M1SFFBTVYyNEkwclhOMGVQQnhUT3JEQ3c3dzVWZVcza05yNnpyYVBuQWladUZIakp4RHZUa2lSbV9VR1VsQUFvLTVlWFRMeDN2aWJwb1lrbVVVcFA3eFc5Rjdjc3VpZmJqVzI1cDFEVnNqSnRDVnFhV2NBM1d3eTBEQmRwTWswSURZaGswOW0wbU9zRjhXOGNhdktGemozeGkzQkxlb1VzRE02LUNYcnppeUp1TnFV?oc=5",
-  "quelle": "Robotics & Automation News",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "China Accelerates Industrial Revolution as Robots Begin Assembling Other Robots",
-  "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1WeFZQSDhUVEJNNzBGQTctVnlyNHNLOHRhbUJPS040a203QUZyNjBUQ1pDZEdJS3BMSXFIbXJkMmc0bjdaRnMzOWZqSGkzQjh3dFM3RmlwX0tiQkdSVHBQRlNSaGdvZVFCSUZN?oc=5",
-  "quelle": "International Business Times",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "How To Think About The Robotics Market (BOT)",
-  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQS0tGQnlyMlZZX3BFcDh2YU8wUHBGRFJvTkVsbWd1Q09IWXZoQU1QSWZ1aDZmSXRBRzFZdEVlYTR2cnY4Zjc4UU9kaWxZT0VKWTFFbURpT0d1anZELXI0aEFVU1BCYzZ2T0V2VmFhOVB6Y3h4SHNqRmtIb2F4ZktKbA?oc=5",
-  "quelle": "Seeking Alpha",
-  "datum": "2026-12-21",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "fanuc-crx",
+  "lat": 35.46,
+  "lon": 138.84,
+  "ort": "Oshino (Yamanashi), Japan"
  },
  {
   "titel": "Boston Dynamics reports 98 percent parts-sequencing completion rate in Atlas factory trial",
@@ -1117,42 +2233,6 @@ window.ROBOT_NEWS = [
   "ort": "Shenzhen, China"
  },
  {
-  "titel": "EngineAI video shows humanoid robot landing triple flips in both directions",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMm1DUURpSWR6N3ppSjB0RFAwdW1NSDBxbk1IMkpDcEU1ODJRcGFzb2t6a1ZhbU5XdXd1NzU4OU1SbjlVM2tjRlZfTG1PUVV0WWNmYnZIbV9JeTZXUjZ0a3dLT2Z4XzZaaHdpVExzd3pudHR2MjJYcEFObFJqOUJGdjVMUTliTkNmLWp5UENzVkVwZw?oc=5",
-  "quelle": "Antigua News",
-  "datum": "2026-12-20",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "engineai-t800",
-  "lat": 22.55,
-  "lon": 114.05,
-  "ort": "Shenzhen, China"
- },
- {
-  "titel": "EngineAI releases Awaken-HI simulation weights and 970,000-frame teleoperation dataset",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOGQ4a3IwcEVRMEd5QXN3SkhTejN0N2piaFVKaHA4cDZJVVU1dFE4Y1JwVkw3bEZfVlF6RzBJLW43bXFlM1htV3Z3RU5wV1hKRFVFSWoyS1A1ZldmbkxJbEM0WUM0NTVzZWF2N3phRzFMZlBOMi10ekNSWUkzeHg4N0c2UmFzRUdPVUVyYlBXbW5rUFQxSXlEaU50aVNabWEzNGRHZ0FlZmxMMUpjX3ZxazI2eHp2Zw?oc=5",
-  "quelle": "news.lavx.hu",
-  "datum": "2026-12-20",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "engineai-t800",
-  "lat": 22.55,
-  "lon": 114.05,
-  "ort": "Shenzhen, China"
- },
- {
-  "titel": "Chinas Roboter T800 landet weltweit ersten Dreifach-Salto aus dem Stand",
-  "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMmt6SlhCdS1FdjZtRU41cDEzU1BSVkpsTW1Sb0VPMmdUU3ZIUURmRVpFU2VyYTRrWkVJVVNvWkJfRTBJbGw0aV81Qy1yTjVrRXV1QVN0a3NTRWNqWjFFZHg4Zm5uYlZrTEFXTldyZ2k3TWtJcTc1V24wblU1X2h2ejFnWmhzMThrTVVGR2VDUDZFQWNPaTA1YV9RQ3hQdHRneDliQXFWdURtMmkzQXlyVDh1cUlyUjhEbDNlNVlZUVBETEgxZzZRSFRHZmc0MFVON1pR?oc=5",
-  "quelle": "Forschung und Wissen",
-  "datum": "2026-12-20",
-  "sprache": "de",
-  "feed": "Roboter-Suche",
-  "robotId": "engineai-t800",
-  "lat": 22.55,
-  "lon": 114.05,
-  "ort": "Shenzhen, China"
- },
- {
   "titel": "EngineAI zeigt T800 mit stehendem Dreifach-Salto in beide Richtungen",
   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdjRvLWFZM2JZQlJBbS0yZFBjb0tEdkgxaGJzN3pqYWVEd3dCaHNnOTVnZmMzY01BQ05TajFzaXZCNzRiaUJiZTZGTGctWlZFRkdkczZoV2F3SWpxeEw5OEd1bmowUUlqb3lJMU5qUFJVYXBub1pjcnphN2lhNnNkLVpyMlZXdW5MOWJOTl9wTExmSnpCemRhR19BVlNYYmk1S0hSbW05MA?oc=5",
   "quelle": "Welt Stimme",
@@ -1163,30 +2243,6 @@ window.ROBOT_NEWS = [
   "lat": 22.55,
   "lon": 114.05,
   "ort": "Shenzhen, China"
- },
- {
-  "titel": "Roboterhund Spot: Was er kann und was er kostet",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1vY2VIUmpCb3JETURnOUdQT1BsdVE3aWRfLWt4eW83T0syZldSejhPRnNscjlEMjJLMDJLV21tLU1Cck5FSFZITVZSSlRWbmtZSXZaeldCVzR0bXlmbnM4dDlVZ1l4cHc4N2hYbXJqcmJkTVI4cUE1OUVzNGM?oc=5",
-  "quelle": "private banking magazin",
-  "datum": "2026-12-20",
-  "sprache": "de",
-  "feed": "Roboter-Suche",
-  "robotId": "boston-dynamics-spot",
-  "lat": 42.38,
-  "lon": -71.24,
-  "ort": "Waltham, USA"
- },
- {
-  "titel": "Fanuc introduces high-accuracy robots for machining large metal components",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOeDdyazk0aTVQT2pnMTBycGVOMzFzSElSbVNNSjNjV3F6MDZwRWdXOXkySnhlVzJ3VDlVV29oOGk3YVR0ZlhvMDUtRUZqNTg1NERGdVUtSHFnUVBfZy1FdExrU1NSZWptSTRXcmNxa0RTSmkwN1J3SVN4WERKQUY3M1pHYnczWGtFbzdoS2hISUNaRjdkMHJCUi05QlJCRjhMNkNSbnhCMkFwTkRUN05nekN3aDFJa3JrWDc3NnNoSDRLYzVFanpPWlRucw?oc=5",
-  "quelle": "Robotics & Automation News",
-  "datum": "2026-12-20",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "fanuc-crx",
-  "lat": 35.46,
-  "lon": 138.84,
-  "ort": "Oshino (Yamanashi), Japan"
  },
  {
   "titel": "PAC Machinery, CMES, FANUC collaborate on integrated bagging system",
@@ -1213,108 +2269,52 @@ window.ROBOT_NEWS = [
   "ort": "Augsburg, Deutschland"
  },
  {
-  "titel": "A stunning breakthrough could transform video calls into lifelike 3D holograms",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261211205619.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-12-20",
+  "titel": "Nvidia SuperSONIC Runs One Vision Policy on a Unitree G1",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43Mlp2OWRkaGhHcUhESnVEazRCeXFMOGs5bWY4VURuMFUxOXdUcEtlZmVVYnV1YlJWSjVEN2I4ZkdQZnFkcEQ0dVJTeWt4eTdGejRWcmJOQ1psTFd6cDdlaTF0aHhXb1FnWG40X0ZTeURDY2c5TjBxS010UQ?oc=5",
+  "quelle": "Emergent",
+  "datum": "2026-12-19",
   "sprache": "en",
-  "feed": "ScienceDaily"
+  "feed": "Roboter-Suche",
+  "robotId": "unitree-g1",
+  "lat": 30.21,
+  "lon": 120.21,
+  "ort": "Hangzhou, China"
  },
  {
-  "titel": "KI-Roboter-Boom 2027: Neue antizyklische Chancen",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQVjNQZllhOVhsWlBQUG1BdlhVd21nRWtvcHhQWnp3ZUVoNGJfQ3FIQjB2Q1U3U1QyMWlZTGNYdFhzUjV6eF93X1cxVlJOdk92a3BtMVI1RjlUOGdad1J5T0pvckZ5YWp4ek1WZnJ0YS05bDdBdmFaNmFsWmhaaHgzdFZSX25VZ21aeFFWUmpQVHlEWFE5OGRQMmhUZWIwR21lQWNPcjlNUkQ?oc=5",
-  "quelle": "Der Aktionär",
-  "datum": "2026-12-20",
+  "titel": "EngineAI T800 soll Dreifachsalto vorwärts und rückwärts geschafft haben",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcHVYVGtTWHpRUHJoTFp5ZFhzUUs3Q0lBRTFqZFk2X1JuSm9ya3d1eG5LeXJHWEpKOVg2VVEwTDVWbWdKWGhKa3p6VnpmUk1XTTd4aWtUYjVzd2pXZ0o2T2N2b2FmRHdodFJPcTVralBPaTZZS0l0cExaS2F0VE5PMHp4ZnNYZk9KbWNr?oc=5",
+  "quelle": "Tuningblog",
+  "datum": "2026-12-19",
   "sprache": "de",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "engineai-t800",
+  "lat": 22.55,
+  "lon": 114.05,
+  "ort": "Shenzhen, China"
  },
  {
-  "titel": "Militärische humanoide Roboter: Rheinmetall steigt in einen Wettlauf ein, der die Rangordnung der Mächte umwälzen könnte",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeEh1RXF3a3JkeVF6aFBlZWlfX0daZ2t4dUJQRVBmNE1ZSkZFSjAxcUVIU1RtM0d6RTl3eGFXUTUtMHdxNWgteTU1aTlicmRnV1pGakVlU0plUFhMZlJDN1JTTmdyZnJMQlpkRDhRWXFvZTNnWGhPMjZpeFh5OWJndHVaRnluQWNpZkRGdzJiZUtxTVRfUnc?oc=5",
-  "quelle": "Meta-Defense",
-  "datum": "2026-12-20",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Marvin in 180 Stunden gedruckt: Berchtesgadener Jugendliche entwickeln sprechenden Roboter",
-  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQX05BUXMzSE9ab2JmMmZkUTZiRFR2dnppa1N5M0V3Vm5MR3B0LTRVWm9YYWJrc0dYcUdXWFc4d1h1bm9ZV2VjYnpTcEhqVm5zUlk5UXRBNlJzYVptZWhxUFRCeWZmZ3lzeDdYZkE5bVI5U0ZIVjd1VUpCd2VLTGw4cjB2cExKNHlXLTFrbDZtaGxGdXB6Y1hEempKZmJGOW5ULWVvUUg4eEM0aE1PZmlyd0xuSmV6cTNicGwtSE82TzBCcnVYbThncDdfSElBSTNEYXFiTEdudHlSaGc?oc=5",
-  "quelle": "BGLand24",
-  "datum": "2026-12-20",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Generative Bionics kündigt Tests humanoider Roboter im Kinderspital Gaslini an",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRTNPOGlpTkFuMjhIZWJmNmYxcWtNNDhOeFlSNHlLSTRvcDhtSGl2cF9WRXlmeTZIVmlDdXRiYS14Z3kwRjNfdFJSdWN6RE9ZV0lhN2dkZEFsVXBXRE91X0RKN3hCbmFNelFCQU1rZWVFT1ZhZXMwR2UwTmpERUNWaXRXQzh1aThOQ1UwVFJpd21YRWFYc2lVTjdUVFVQQVoxckNiTnI4Z0t1cHc?oc=5",
-  "quelle": "Pasquale Pillitteri",
-  "datum": "2026-12-20",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Ein chinesischer humanoider Roboter verblüfft mit einem dreifachen Salto ohne Anlauf.",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORzM4dXZqbmhKc2duOWlacFc3Zm5hTUNHQVZXUWt6c1hsaWw3Ti1CSV9zS3NsUUFDZzFRVThmRFBHSXNMVmdQV3dRR1MyME1pMVEtZzVTUTVER0x6YkdMME1LV2pxbElpNS1sMVh3ZExScTJHaXNxcjd4Y1NjcE8zd0FOTTZacGpMdzIzaktwWnlqaVUxRUFBWXFTRW0yNVViQ202MmFn?oc=5",
-  "quelle": "Vietnam.vn",
-  "datum": "2026-12-20",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Könnten die USA das Rennen um humanoide Roboter mit China umdrehen?",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeWVrN0hmSkFtalpvcGtCR2JPM1NXTVFkZk4xSy1mRGduME5uMFpReDVqdklFaWZlei1CWklaZXlhNzJab29lRy1NeVd3YnlxS2dqSmxEd2x2dU9TODFib3VCaHF2eTBZXzN3NW52N3NEUEo5aUkwN1VfQ2FkQUg3cnMzWHkxSTRuaDlIUFVzbw?oc=5",
-  "quelle": "Vietnam.vn",
-  "datum": "2026-12-20",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "China entwickelt 100 Standards für humanoide Roboter.",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZGU2T1NuTjAxZk9mY0wyZjBpZTR3d3NwQlg2eWdCdUlzdFQwOWUyREo5OUVlcThod2l3VWdjNEJWcTVyLTVUMm54b2NrTzdFeDNkMmRxZkwwbk4zZ2w5M3F1S1dUajAtakltU0hMd2FlYnpfMUhGNXJHbVB1aW13Mm9pWQ?oc=5",
-  "quelle": "Vietnam.vn",
-  "datum": "2026-12-20",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "China unveils standards roadmap for humanoid robot industry",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LWjcxY09NZE5FNTQ1bFNCVFp2cDhLQW9XckNrTmtzT3JIejdObUltOGNZNnRIaS1uRG5peE10NEF1c1VPc0VaZDBoWEltUU9aY3pGYzB2TVYteW4xczQzZFJwbVNmYWEtWWNwX25hc3pwOHNBQV9fUjhWYzE?oc=5",
-  "quelle": "CCTV.com English",
-  "datum": "2026-12-20",
+  "titel": "Richtech Robotics launches ADAM livestream for AI engagement",
+  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOckRCTmJmQlRpTWNJVXB4Ml80YXRjb1J6YnhlZDFvamZPcTB1TUk3N1dnaV9fdkNPQmlITkgwdnF6cVNYMEFWZklVS3lUVno4VURzV2xBQjNJRXVoMTRiblRQekdTejc2UVA4bXlrc3ZXaldhMlM4TnQyYWFNU2xMcEpaNEFXc1p4OV93MTBuVUtUNzNmSS1DWlRERUtYLWVEWExUZjN1aldrSnp0bTNqaW91ZTNEZUcw?oc=5",
+  "quelle": "scanx.trade",
+  "datum": "2026-12-19",
   "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "richtech-adam",
+  "lat": 36.17,
+  "lon": -115.14,
+  "ort": "Las Vegas, USA"
  },
  {
-  "titel": "Micron Says One Humanoid Could Need Over 100GB of DRAM. Robot Fleets Would Compete With AI Servers for Its Wafers",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNN0dvUGFJTnNDdk03ZFVsNnZwekh0OUItQzk4RHl2Q2ZnaTVvRWgtVzlHN2NBcWg1ODAxamhFd2V1cVA3WkZaTHFLdy1sd3Vwb1hWZzJUTXIyZjg1LWQzS25QdHIxQTFyRmFUX0FQTnJlb1pPOXdhM214aUprQ0d5SVBTaER1RnFIUmtPU2ZUMWFuNVkxSWszd2t1NTZSa3k3eGs3MloyeEVqb29FMHBBQ2ZVU3NqeV8wSGJYS1oxUnpjRHRFeEdCeVJjTzkzQ3FYUWF6Tg?oc=5",
-  "quelle": "TIKR.com",
-  "datum": "2026-12-20",
+  "titel": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXRJMm14V0xzckszUlJ3cjBnZmtFZUNMcjZzZVdrblcwaFp1VkN5TkFfS0l6TnhzR1VlMlRNelRRaGtIRUJYSHh4Z1ZPMWp6dUpiZHNqSXhxczVSajVXU1JFR2NVUDVoc19aUDM1c21iWUNnUkNpZ2hSSmVCRS1WYXN5cXVZeEM5b2ZEZWp5ZG1pZC1SSnhiRUhR?oc=5",
+  "quelle": "The Robot Report",
+  "datum": "2026-12-19",
   "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "China’s humanoid robot makers accelerate industrial deployment through open innovation, growing partnerships",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hWnVWSUZ3cFJyS2dLeDFtOHRqUEZ4cHIwNVlOeWZtZUNBRDdqVWNHeE1rTUs2NExpOHRodHJ6YlFsNl9oOEVXcUxZQW8xVGhuQTVJZ09nTHRjVkdNZURvUV9n?oc=5",
-  "quelle": "Global Times",
-  "datum": "2026-12-20",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoid Robot Shipments Top 16,000 Units in 3Q 2026",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbFpEUERKc29lMF9yYTJ3bnJTblpBUWV4YmpzT0lxcmdBOWF6X0o2WXh3Q1NhVmt6blcxazlTc2JDQ2RubFN3bTJlSkVRUzFDM2dEZldGQ1JIN3UtRUsyVmtiOTNGTGw4b004SHNpQ185Z083MDVXUHo5eVI2R2V5OC1B?oc=5",
-  "quelle": "EE Times Asia",
-  "datum": "2026-12-20",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Robots are already on the battlefield — and techno warfare is just around the corner",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQXBhQVJFZDloTEZmTGVyY29DTjVmY2RGMWwwWnViS3I1a0JlUlVSTFZjZU9sazRZNjhHVXg4ZUYtWVFVMTFMM0I5M212SnJSLWJOQkMwMDZqOEJSeEFvV2VOUktGaWh5NnFVRlFkRDVEbFRzV25BTkpiWVRlUUtTV2E5RkhlbEFJWG1Jb3o4QXhXOUpDX29lOElKMVFJaXBrSUFiTDFoR0NCVzZNUEtDS3FwWjRidw?oc=5",
-  "quelle": "New York Post",
-  "datum": "2026-12-20",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "The Robot Report",
+  "robotId": "boston-dynamics-atlas",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
  },
  {
   "titel": "Tesla Optimus 80% of Revenue: 0 Outside Deliveries",
@@ -1339,18 +2339,6 @@ window.ROBOT_NEWS = [
   "lat": 37.39,
   "lon": -122.15,
   "ort": "Palo Alto, USA"
- },
- {
-  "titel": "Nvidia SuperSONIC Runs One Vision Policy on a Unitree G1",
-  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE43Mlp2OWRkaGhHcUhESnVEazRCeXFMOGs5bWY4VURuMFUxOXdUcEtlZmVVYnV1YlJWSjVEN2I4ZkdQZnFkcEQ0dVJTeWt4eTdGejRWcmJOQ1psTFd6cDdlaTF0aHhXb1FnWG40X0ZTeURDY2c5TjBxS010UQ?oc=5",
-  "quelle": "Emergent",
-  "datum": "2026-12-19",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "unitree-g1",
-  "lat": 30.21,
-  "lon": 120.21,
-  "ort": "Hangzhou, China"
  },
  {
   "titel": "Unitree open-sources 300-hour UnifoLM-WBT dataset for G1 humanoid manipulation",
@@ -1401,30 +2389,6 @@ window.ROBOT_NEWS = [
   "ort": "Guangzhou, China"
  },
  {
-  "titel": "EngineAI T800 soll Dreifachsalto vorwärts und rückwärts geschafft haben",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOcHVYVGtTWHpRUHJoTFp5ZFhzUUs3Q0lBRTFqZFk2X1JuSm9ya3d1eG5LeXJHWEpKOVg2VVEwTDVWbWdKWGhKa3p6VnpmUk1XTTd4aWtUYjVzd2pXZ0o2T2N2b2FmRHdodFJPcTVralBPaTZZS0l0cExaS2F0VE5PMHp4ZnNYZk9KbWNr?oc=5",
-  "quelle": "Tuningblog",
-  "datum": "2026-12-19",
-  "sprache": "de",
-  "feed": "Roboter-Suche",
-  "robotId": "engineai-t800",
-  "lat": 22.55,
-  "lon": 114.05,
-  "ort": "Shenzhen, China"
- },
- {
-  "titel": "Boston Dynamics’ Stretch ready to automate trailer unloading",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZG5VanJCcHN2bUtnUmNub1NCMG1ZZU1TVEdDVGRfREtDODhkVzd4dF9UUDk0dmNsRjd1dElnS1BNVzJiSDlDb3lpeG5RYnowaUg5dGlzNzM4bFJxY0FRbWxHUWFFTWZGbW12bURIekJwWjAtYzFEN3FfalJybzFCUmNmRHFkQ0FjTzgyZm9qajRtLVZlZ2c?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-12-19",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "boston-dynamics-stretch",
-  "lat": 42.38,
-  "lon": -71.24,
-  "ort": "Waltham, USA"
- },
- {
   "titel": "Kuka and Contoro bring automated trailer unloading to logistics facilities",
   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQkZiTjg3OEpibWpac1lhUUxyR2NxUDdzdVFJVDE3S3E4WUVOWmZIYWRmWTVueWhYeFhENUVIMDg3d2xPajJDbENxRG5KYXQ3SVM1dFM4U2hPNkNla0ZqazY4QklDXzRTRC1tQ2QwMWZrRkZBTlVEN2FFbDRackx3Y3Q1WkhpREFKLWx1Q00yeW1NUkxiVWVzZ0hqQmpZWnpMUk05aFZDQ05fQQ?oc=5",
   "quelle": "The Robot Report",
@@ -1449,30 +2413,6 @@ window.ROBOT_NEWS = [
   "ort": "Augsburg, Deutschland"
  },
  {
-  "titel": "Fast ganz oben in der CHIP-Bestenliste: Roborock-Saugroboter mit zusätzlichem Zubehör für 749 Euro",
-  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeGdOTHk4ZTZxMWNoSUQ0bExMX3pVdVYzRlZBdzExS19PYmw0d3NBY1U0UnhvZEw1S3pQRUZsWXhWbEdEVUJpUVVtMmlWYWFKbkxwbnd3S2ExUlQ2TFFCdThTLXBPbzRzX0w1ekxrUVVGekc3WjZFUks3RW92Q05zNFhPY3E3dUY5ZjJucUZjbTFLV2FzTVc5Umh3SWRiWk5Jc1JuLVFLZkJWWTRna3N6dTdkWEw0NmxFX29WZEZPb0J3Y2g2b2ZsOFRsZzZhdHd3OXlUeWRtVXlpVU5pbWVHZlAzcC1zS0lNOU40ZWcxQlFRNjZXREtMTURER2EwRkdzT19lUllBNXhlTjNhOUE?oc=5",
-  "quelle": "CHIP",
-  "datum": "2026-12-19",
-  "sprache": "de",
-  "feed": "Roboter-Suche",
-  "robotId": "roborock-saros-z70",
-  "lat": 40.07,
-  "lon": 116.3,
-  "ort": "Peking, China"
- },
- {
-  "titel": "Boston Dynamics targets 2x speed improvement after Atlas pilot",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYXRJMm14V0xzckszUlJ3cjBnZmtFZUNMcjZzZVdrblcwaFp1VkN5TkFfS0l6TnhzR1VlMlRNelRRaGtIRUJYSHh4Z1ZPMWp6dUpiZHNqSXhxczVSajVXU1JFR2NVUDVoc19aUDM1c21iWUNnUkNpZ2hSSmVCRS1WYXN5cXVZeEM5b2ZEZWp5ZG1pZC1SSnhiRUhR?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-12-19",
-  "sprache": "en",
-  "feed": "The Robot Report",
-  "robotId": "boston-dynamics-atlas",
-  "lat": 42.38,
-  "lon": -71.24,
-  "ort": "Waltham, USA"
- },
- {
   "titel": "Watch: Stunning triple aerial flip pulled off by China's T800 humanoid robot",
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWnJYVEFQaWRVQ0NMaHM5Rm1WaWRSazdHTDU4OGxodFN0UnZtcjdjZWw3NFd1dHNHWGpmeTd4MFVDazlva1pzbUZ3cXd1UmVpelhieEpGbk9tTFhWcThqdUZLb20tWmhSVUR5SnJoSU1vbFFTeVZFMG83RWc0b0hrWW1sV3ZUTi1MOHRpNHlsal9Ja2g5bmVESHhqbUdXZXpxRGM4aE1zZ256R3RQekZsNmV6SEd3RDFYdGI0dk9iSmxsMlMw?oc=5",
   "quelle": "CGTN",
@@ -1485,68 +2425,76 @@ window.ROBOT_NEWS = [
   "ort": "Shenzhen, China"
  },
  {
-  "titel": "Just three simple food swaps could make your meals healthier and up to 34% cheaper",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261217201321.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-12-19",
+  "titel": "AGIBOT Expands Real-World Robotics Applications with New Exhibition at Macao Science Center",
+  "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOanNGc25vODN4RzNpTkFkMVRVMkV2WGktUkNBOE5MRlFTdXhsNzlZek5nU05CMTBEdWxsMFVXRU5JQkV4Z2xhcEJKMFFZSDM2amdKZFBHa1RGX2Jtb0hfMTJKNXhjWHBXcFhTM3k5YTZDX2kwN2VobkJycXlLR25zT1dNMTF2blR5X0tWVzBWczRwZUhaMV9jR0Z5WHp3V3I2S0RIeE5kQ3ZUSzc3eXNqak9BYzFsY1ZtYjY1Qzh0MEgzVnV0ck5vdmlEVTFobEFJbWJLd242X05feWs?oc=5",
+  "quelle": "巴士的報",
+  "datum": "2026-12-18",
   "sprache": "en",
-  "feed": "ScienceDaily"
+  "feed": "Roboter-Suche",
+  "robotId": "agibot-a-serie",
+  "lat": 31.22,
+  "lon": 121.54,
+  "ort": "Shanghai, China"
  },
  {
-  "titel": "AI can predict your risk of death from just one photo of your face",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261217201312.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-12-19",
+  "titel": "Machining reimagined with new FANUC high-accuracy, high-stiffness robot",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHUzYjVVTURtMF9xcXN6MTZQS2NSSmFMLVJtUWIzUE5IeXZ6NFhLb3VHOGQzVGNjRkFrNjltYnNxYTdnaGF5dWxRbnhidUR4R1U2OEhZODZyTm5EX29BN3hwU09VTXhuTjh0RW1zX2NpT0xQUW8wMjVqYVdFMnVwYmx3bXo4OFZBRGh6d2lScE1Mc0N5ejMwVk5WVEZ4MWRMekI4Rk9DOGRGZF9hTG42NmUwbDhKbHlWM2c?oc=5",
+  "quelle": "DPA Magazine",
+  "datum": "2026-12-18",
   "sprache": "en",
-  "feed": "ScienceDaily"
+  "feed": "Roboter-Suche",
+  "robotId": "fanuc-crx",
+  "lat": 35.46,
+  "lon": 138.84,
+  "ort": "Oshino (Yamanashi), Japan"
  },
  {
-  "titel": "Humanoide Roboter als Mitarbeiter: Woran die Technologie noch scheitert",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQVotM2s1aFRPN3lWM3ZRMUZmSWNKNDJqSnlUZFA2NmxnX2drQV9mczBENzE5dHByR3Buc2RjVXpfZnZvYVhsSDYxdHZ2VllDVWJRREV0cFhULW1TaXRVUXlJbDNMaFl0TGpmREI3N3FkeVczaDJsbVdKbmJaM25jaVhmMFdvRDlVVUdyUDVjXzZNdEl4a3RQOFlrNXZ4T2U4Rll1dTh2bGptSmlqR3ZrTWRDM2xYT2ROalhHS013?oc=5",
-  "quelle": "Deutsche Wirtschaftsnachrichten",
-  "datum": "2026-12-19",
+  "titel": "Maui Memorial receives island’s first da Vinci 5 surgical robot",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWJIaDBzTW1yODVrQWNzbjRhYU9tdzRvTjBCbmVCTFBOYzhiMWRSMnRERGNQV1RRdWJfQVhBSEVfa1FPTHozbjhETHk3ajJmRzREUmR1SWU1NkoxTjdkNmg3c1dET2M1NHZZVW83djFDOU9FQWRTUlc0aHBJc2xZRWZGVHhudWVCSXlOZjNhQ0djX1N1MWE2TQ?oc=5",
+  "quelle": "The Maui News",
+  "datum": "2026-12-18",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "intuitive-da-vinci-5",
+  "lat": 37.39,
+  "lon": -122.03,
+  "ort": "Sunnyvale, USA"
+ },
+ {
+  "titel": "Maui Memorial Medical Center welcomes Maui’s first da Vinci 5 surgical robot",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZGRuV3p5RW9Dd2ZYbkZIN0xURFVBbzRrTGhKVTN1Z3dyR2w2eUVnR1ZsZXpxcnMxMFlXNFJ2alJjWjhSRUQ0OG1KSTh5SVBMdkNhVVg2NUZsRTBPd0ltRUhzU1VGUncwZWtDSUlzRjFDOXFETWVDRTRCeTdkNUE3MDZFTDFqTEJubWpHUUFxaHM5N2pWOFN6eWg3SlNVSVZxRzJhU2FTcjJWNjA?oc=5",
+  "quelle": "Maui Now",
+  "datum": "2026-12-18",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "intuitive-da-vinci-5",
+  "lat": 37.39,
+  "lon": -122.03,
+  "ort": "Sunnyvale, USA"
+ },
+ {
+  "titel": "Zweiter Da Vinci-Roboter verbessert OP-Angebot im Klinikum Gütersloh",
+  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQk9TN3NBTzljOHF2aS0wdEwtTGd3MzdEdUhhZzZPbkZZckloVkdSVHdQckJaeDZJejlrdUMxb1pRRXFSeUNsTVhIZGxvVFJ5Uk1mVVY4RUF0TFRWMThJeEZCbTd6U0JXd3ZEMXFmT0UzOHdsenAxdVEtME5HLXhrVFRrbGRIMXFucTlaREdkMXJPM2JicjJQRGpiRkhPelpmNnJSQ1ZzS0xrd2U2ZzVhTkdBQkcwMFF3SEVOcGpfaGJOSHNRRDZEVk5LTElONXM?oc=5",
+  "quelle": "Radio Gütersloh",
+  "datum": "2026-12-18",
   "sprache": "de",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "intuitive-da-vinci-5",
+  "lat": 37.39,
+  "lon": -122.03,
+  "ort": "Sunnyvale, USA"
  },
  {
-  "titel": "Beste Robotik-Aktien 2027: Gewinne schlagen Humanoiden",
-  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBGSl9pRm1tcEZhaDlBbkF3MmFIMFNicmtZcEVoeHEzSTdsRzNCZ0dfbDJmTnp0WmFTNi1uZE8tYjdOTldUMklkLUFzSkJ2UmNJaGkxRXZJaGlpak1GMGdlSGRZN2U3NE0?oc=5",
-  "quelle": "AktienCheck.de",
-  "datum": "2026-12-19",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "China may lose the lead in humanoid robot race against US, industry experts warn",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWUQzRENvcHFaZDhGRmZXRWdkTHFndnh0N0xvZV9GSmxPYzM3RnkzTDJjaTVXa3VBTmRvOWxwbmxmVmdQeWFnWkV2ZGJtQU9sQUg4RjlMSW15UDMybjJ0UGRCdUllQXZ1M2pTdWpMeTF1QVJINkhXTC01Q2JuZk9LcE1pZW10VXRtb3dFdW0wTHdWVTd3RnB3c1l6QXdaQmU1THA1Yk9OcW9aZ1NRN25VMWdhVG5DcW1mN2hIRWNJVlRwMy1nenF0bGhR0gHKAUFVX3lxTE9UQUY5VTU4UEdXaldoZ3BSS0U4SmZGVUV1NFgzZ3I0SzFKRlpnX09aVENteDVLb1NoaG1paUE3WGt0bjE0bk1OeWVrcnBTaXdlT1ZlUXBtLXFJWXV5LXVpOE0zb3FvaVZOQjZ5aklUM1o2LXJGZG1FXzlYVWE5UUQzQW5kd0RrVTBDcFdiOW1NVG5fZXJTeEFuVlo4eVktZXR0ZFZqR1k2M096dTAwby1pbGx1VzJ0ei1mNk5ONTZqTnQwc0hSSnV6SEE?oc=5",
-  "quelle": "South China Morning Post",
-  "datum": "2026-12-19",
+  "titel": "Lifeward to Host Investor Conference Call on December 21 to Discuss Landmark National Distribution Agreement with Numotion for the ReWalk® Robotic Exoskeleton",
+  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX0pjZnR6OWE4WEhuNTZZT19FYUctTXNwRVBUMW1jZTlJVEI0TjlmdXRDbVhUOWFQeXBTTHBwRWtTN1g0dXVlU1ZkWWtlVl9EYjdBTXI3MGNMNEl3ZkxQQ2FST1M3LU1aVXljRHdWSE9yVS1wV0I0S2RVWi1UTEVnY3NNRXhHcUJiYzlNVnd6SDFuak43TktDVmM5enFZTnpr?oc=5",
+  "quelle": "Yahoo Finance",
+  "datum": "2026-12-18",
   "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Improved standards eyed for humanoid robots",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOcTdZNThNa3dKQXZ3eTBIRVVETTlNb0tmbDBTSGlvVUFfM3FXS0Y4MGs3bGNXdXJ4N2JISk56MWZ3MHFvRnR1SVBwWDlmZjJWa3NjUlRudGhWVWFxRDNvdUFuZlZvY0FnMU05M21oV0daSE9oeXJmYzZoSURua2Q5NHdsZ19CM1Riajl4dzZNRkNwUS1uWEhHdQ?oc=5",
-  "quelle": "China Daily",
-  "datum": "2026-12-19",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "From viral 'shy run' to 'shy dance,' humanoid robots takes the stage in Beijing",
-  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE8tSmJtQlM2NzEwX3pTWC0wUE5ZSzhtU2J5SVM1NFR6RjJERHQ2ZTRoVzlhTnZwZDllQ2c1eGMtQU1DaEdabnNrRFdXV2FrUUk0Sjk2emFuRk1PNkRhYkxaNW9n?oc=5",
-  "quelle": "Global Times",
-  "datum": "2026-12-19",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models",
-  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSnVEM0JDakh6MzRNTW9yb2Y1dWRuYVdpUXpUNk9vSjJfUU81T1ZTVjJpVTRDZGREalhzb2Z1M0k2dVM0MUN2NlU3STd2S0xoeXNJU1A1WEpKclJWYlRuaDNmOXowTG9tU3k4bjBpdXpwRUctcGJYNzdSaVVGY2FnVnNFdUdwNEE?oc=5",
-  "quelle": "Pandaily",
-  "datum": "2026-12-19",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "lifeward-rewalk-7",
+  "lat": 32.66,
+  "lon": 35.11,
+  "ort": "Jokneam Illit, Israel"
  },
  {
   "titel": "Tesla's Optimus Training Footage Emerges: Operators Walk Over 7 Hours a Day as Elon Musk Bets on 2027 Mass Production",
@@ -1633,30 +2581,6 @@ window.ROBOT_NEWS = [
   "ort": "Shenzhen, China"
  },
  {
-  "titel": "AGIBOT Expands Real-World Robotics Applications with New Exhibition at Macao Science Center",
-  "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1rN3NkaHlZMi03NzU3QVExRFNtS1hIanhJZGtWLTVsSDZQb3NiUVF3ZkJ5WU14a191a0plai15UVVaNjJoM2hIUUtiS0FuX0N1ZDVYM29OUTY?oc=5",
-  "quelle": "Webull",
-  "datum": "2026-12-18",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "agibot-a-serie",
-  "lat": 31.22,
-  "lon": 121.54,
-  "ort": "Shanghai, China"
- },
- {
-  "titel": "Machining reimagined with new FANUC high-accuracy, high-stiffness robot",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTHUzYjVVTURtMF9xcXN6MTZQS2NSSmFMLVJtUWIzUE5IeXZ6NFhLb3VHOGQzVGNjRkFrNjltYnNxYTdnaGF5dWxRbnhidUR4R1U2OEhZODZyTm5EX29BN3hwU09VTXhuTjh0RW1zX2NpT0xQUW8wMjVqYVdFMnVwYmx3bXo4OFZBRGh6d2lScE1Mc0N5ejMwVk5WVEZ4MWRMekI4Rk9DOGRGZF9hTG42NmUwbDhKbHlWM2c?oc=5",
-  "quelle": "DPA Magazine",
-  "datum": "2026-12-18",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "fanuc-crx",
-  "lat": 35.46,
-  "lon": 138.84,
-  "ort": "Oshino (Yamanashi), Japan"
- },
- {
   "titel": "Roborock Saros 20 vs Dyson R2 Nurovi Wash+Dry: Which Robot Vacuum Is Better?",
   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQS2FrMDNuN0dVUk51dHVvNDRHUWhBd05Ra1h4VXI4OVRFWTh2RXJ4QlVXUU44LWdINHBOdzlPd0hLTkU4RGlwTDE0N2t0WFozMjI4ejZMVDBra0QteVd3dkNLeWpOMHVOb1g3UnREeE41ekltZHNtbjd0U1daekNRcVFXX2VTOV9Tdy1rQ1h1X0VJc3A5T1dLWUk1aEZtN2JKNzFYYTRiU0syajNpSExOU3luMl8?oc=5",
   "quelle": "RTINGS.com",
@@ -1667,118 +2591,6 @@ window.ROBOT_NEWS = [
   "lat": 40.07,
   "lon": 116.3,
   "ort": "Peking, China"
- },
- {
-  "titel": "Maui Memorial Medical Center welcomes Maui’s first da Vinci 5 surgical robot",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZGRuV3p5RW9Dd2ZYbkZIN0xURFVBbzRrTGhKVTN1Z3dyR2w2eUVnR1ZsZXpxcnMxMFlXNFJ2alJjWjhSRUQ0OG1KSTh5SVBMdkNhVVg2NUZsRTBPd0ltRUhzU1VGUncwZWtDSUlzRjFDOXFETWVDRTRCeTdkNUE3MDZFTDFqTEJubWpHUUFxaHM5N2pWOFN6eWg3SlNVSVZxRzJhU2FTcjJWNjA?oc=5",
-  "quelle": "Maui Now",
-  "datum": "2026-12-18",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "intuitive-da-vinci-5",
-  "lat": 37.39,
-  "lon": -122.03,
-  "ort": "Sunnyvale, USA"
- },
- {
-  "titel": "Maui Memorial receives island’s first da Vinci 5 surgical robot",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeWJIaDBzTW1yODVrQWNzbjRhYU9tdzRvTjBCbmVCTFBOYzhiMWRSMnRERGNQV1RRdWJfQVhBSEVfa1FPTHozbjhETHk3ajJmRzREUmR1SWU1NkoxTjdkNmg3c1dET2M1NHZZVW83djFDOU9FQWRTUlc0aHBJc2xZRWZGVHhudWVCSXlOZjNhQ0djX1N1MWE2TQ?oc=5",
-  "quelle": "The Maui News",
-  "datum": "2026-12-18",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "intuitive-da-vinci-5",
-  "lat": 37.39,
-  "lon": -122.03,
-  "ort": "Sunnyvale, USA"
- },
- {
-  "titel": "Zweiter Da Vinci-Roboter verbessert OP-Angebot im Klinikum Gütersloh",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPQk9TN3NBTzljOHF2aS0wdEwtTGd3MzdEdUhhZzZPbkZZckloVkdSVHdQckJaeDZJejlrdUMxb1pRRXFSeUNsTVhIZGxvVFJ5Uk1mVVY4RUF0TFRWMThJeEZCbTd6U0JXd3ZEMXFmT0UzOHdsenAxdVEtME5HLXhrVFRrbGRIMXFucTlaREdkMXJPM2JicjJQRGpiRkhPelpmNnJSQ1ZzS0xrd2U2ZzVhTkdBQkcwMFF3SEVOcGpfaGJOSHNRRDZEVk5LTElONXM?oc=5",
-  "quelle": "Radio Gütersloh",
-  "datum": "2026-12-18",
-  "sprache": "de",
-  "feed": "Roboter-Suche",
-  "robotId": "intuitive-da-vinci-5",
-  "lat": 37.39,
-  "lon": -122.03,
-  "ort": "Sunnyvale, USA"
- },
- {
-  "titel": "Video Friday: All-Terrain Quadruped Rocks Arms",
-  "link": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
-  "quelle": "IEEE Spectrum",
-  "datum": "2026-12-18",
-  "sprache": "en",
-  "feed": "IEEE Spectrum"
- },
- {
-  "titel": "Congratulations to the IEEE RAS Humanoids 2026 award winners",
-  "link": "https://robohub.org/congratulations-to-the-ieee-ras-humanoids-2026-award-winners/",
-  "quelle": "Robohub",
-  "datum": "2026-12-18",
-  "sprache": "en",
-  "feed": "Robohub"
- },
- {
-  "titel": "New artificial muscles could finally give robots a human touch",
-  "link": "https://newatlas.com/robotics/self-sensing-artificial-muscles-robots/",
-  "quelle": "New Atlas",
-  "datum": "2026-12-18",
-  "sprache": "en",
-  "feed": "New Atlas"
- },
- {
-  "titel": "AI could spot early signs of Alzheimer’s in under a minute",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-12-18",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "In Chinas Fabriken geht das Licht aus – jetzt bauen Roboter sogar Roboter",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQY3RIcVM4OVJvWVZRTGJDV09lVmM2S0Z3Tm1HQi1FLUppWEtFci1QN1I2RnJ4ZkZRR3V0UkFUOWlacEZuZ2dMbXhfVExlbzF2cTdZdFZKLUQwSEJRekJ5cEZPcDQyN3VscXI0aHluU01fLWtYaGFvam96VndoSmZHbGNZS1dYZlFpRjlZQUUyWlRoWVlkQ1VOaXlUWFFpVXQwYk5MRzVQRkRSLXhHNzdwYXBTU0Z1dG05WlItXw?oc=5",
-  "quelle": "Berliner Zeitung",
-  "datum": "2026-12-18",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoide Roboter sollen Kostennachteil in Europas Werken dämpfen",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTWY0TjJTWHh1dzREY3N0MmRUZkpjZjRlbXQzc2wxMkw5Rm9UaXFOVGcyd05aNGwtTTVnLW91SmlhVmhVOHlmZnJxSVltVGFFcWdHT2NMNko2RkNoUVlmbG8wUlFOT3NpTVEyVmhybjdjZjJIWTZhd2VJeFJBMjhiN0ZCVzY1emEwOTRYV2FJSEFUNHR1M2RsbDVZeXlYeXFsLUtHTElLOXIwTl9YcWFWUURmbV9Bdw?oc=5",
-  "quelle": "Automobilwoche",
-  "datum": "2026-12-18",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Burro Robotics joins John Deere 2022 Startup Collaborator program",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVE1jdFZHWWlTY3V3Q2U3SjRrQUZiZjdidkdISnY5N0hzNVdRYm92UnV4V2VFZkN1b3d1UU5qektNZ0V6Yk5BMnNzOE5JdzVEeW5kdEd5b2VjYVRjUE5hMWs4cEdnOWhPQV83N3l4NG9GQU94SnF1WGtPSGtSSGZWVHJ3ZWNWSl9mNVBJMHFVZ0dUejRGTll2ZjBmRHRUUQ?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-12-18",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "DeepSeek backs robot-brain startup Grid Robotics at $70M",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOa3FBbjdqNjFZWWJuZUFMLUp1blFwMEFhRDBrQzMyVlo5OTFRaWhYd0xtblhnb29CWi14QWVKUVYxWjY0X1NfWlNnWTJKYUxrYWxNbGZmRFhVWGJpQ2thRHRaUzJKT1lzcENUdzg4UXgxX19WeVVNNzdVbWY3RFZ5TUNMVmVDUVQ2WlNxQlRmdVctQUk?oc=5",
-  "quelle": "Dealroom",
-  "datum": "2026-12-18",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Musk: “The Only Solution to Not Going Bankrupt Is Superintelligence Robots.” Tesla’s Optimus Has to Deliver",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc2QySThTWFk2U1ZyRm5ZWmd1VkJxVWNaS0p1WEVrQTdkWEFiLU56emdhd3BoX1p3c1NrUUpLSHR4aExva2VLblRHLW84NGgwSFkxRVltS1d6ZWdUMlNJcUliTHpYXzJrNXFJWlBNaTdOS1ZBdkpLY2MyNmx5YWM1bklGVXhxWlZaNW1KaG1WcnhfM014YVZ5MWNNeTRvRXB6cnViYUdwS3VSYWRQaE5wREJHR09VMlB4OVZ6Vzk1ajZiWHZDTGZv?oc=5",
-  "quelle": "TIKR.com",
-  "datum": "2026-12-17",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "tesla-optimus",
-  "lat": 37.39,
-  "lon": -122.15,
-  "ort": "Palo Alto, USA"
  },
  {
   "titel": "Anthropic und Arm definieren neuen Physical-AI-Standard – 200 Partner wie Infineon, NXP und Unitree G1 sind bereits integriert",
@@ -1793,18 +2605,6 @@ window.ROBOT_NEWS = [
   "ort": "Hangzhou, China"
  },
  {
-  "titel": "UBTech Walker S3: Produktion von 1.500 Einheiten pro Monat",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbzE1NHRJR3V2N3pXSmRUenU1SE1TcS1HNFBQRGpfMENjWVhxZHpjbWs3R2pHQkZRRGtWb0hKYVJkQjNxbDRodHBMcWVJdk1zREhvV3F3TDFhcWVMdDlPZmF5Vk51T180SDVKS0lZUXZZLTdOMVVIT0VicUtubEpSMXFDTTVOWG51bnZodHl0ZlQ?oc=5",
-  "quelle": "joinmares.com",
-  "datum": "2026-12-17",
-  "sprache": "de",
-  "feed": "Roboter-Suche",
-  "robotId": "ubtech-walker-s",
-  "lat": 22.53,
-  "lon": 113.93,
-  "ort": "Shenzhen, China"
- },
- {
   "titel": "36Kr Exclusive: Agibot Early Team Alumni Secures MiraclePlus Investment, Launches Full-Body UMI Data Collection Device",
   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5sWm1PdFZWN19SUmJlNDQxOTFqbjVSWlhGVzFjNVR6dUtpYXJFdnFQYXFrc3NNSGVvbURBb2J5VUQxaGt6eF9RcV9DZm9sUncwVTcw?oc=5",
   "quelle": "36Kr",
@@ -1815,6 +2615,162 @@ window.ROBOT_NEWS = [
   "lat": 31.22,
   "lon": 121.54,
   "ort": "Shanghai, China"
+ },
+ {
+  "titel": "Galbot founder: “2027 will be a year of reckoning for embodied intelligence”",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEdzVjNjODJVcTlQWHZ6b293TGdfNHIxVjJLM3VZWVBqS0lJUGp5SXRxTWV3QllzOEoyRll2ci1jTFJLSm5nTDEyRW5DbEFtd1J1bUgxZ2p5T180Q3dFN1F1V0N4eDRXSEFIc2lZYVlCdmxOOWw2QU1uSzVkYjZvR3RZb1YtNm9sNUNlTGhETWtrSDNrMVJUdw?oc=5",
+  "quelle": "KrASIA",
+  "datum": "2026-12-17",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "galbot-g1",
+  "lat": 39.98,
+  "lon": 116.31,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "NEURA Robotics Plans Stuttgart Center for Industrial Robot Training",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN1BKcmVPR3NoMFBJQ1BwTHBOZUlKc1BUMUNUUWRha2FGMG10dXctVjVwYmg1WDVkbElpbHRmTUlnbEU3ZGxvTERaM3ZWaTluYU12XzlpOVU4QXIwXzVoMG9qUmZrS1UwT2JabGZVQXpHYWp0dklJOFBRU3FxdDdvaGFpRDUxUVJFeE5oU1lqdjhkUm8?oc=5",
+  "quelle": "Unite.AI",
+  "datum": "2026-12-17",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "neura-4ne1",
+  "lat": 48.54,
+  "lon": 9.28,
+  "ort": "Metzingen, Deutschland"
+ },
+ {
+  "titel": "Neura Robotics Plans 6,800-Square-Meter Physical AI Training Center in Stuttgart Region",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONlZGanQ3MmlMTGN1bWJyaEVhYjRWRVJTS0hxUDA3U3ZkLVV0VG5LUTNPUnZjbDNIdXBWdUQzN2FPUkpyU1dWaU5LQUwtVkJXZHZnZmFJRzMyWENVY3p2Tkg1OGpUcU5DbWFZREFKY0RjR1h1S3ltbEU5bDJLNmdueTBoamkydi1OaDVPUVhrUURpN1djcExGREdUeGxPTW0zRDdnX1ktT0NGQzRkZFo4SXpLeWJhSThRN0Vwdk9rTXNpUQ?oc=5",
+  "quelle": "AI Insider",
+  "datum": "2026-12-17",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "neura-4ne1",
+  "lat": 48.54,
+  "lon": 9.28,
+  "ort": "Metzingen, Deutschland"
+ },
+ {
+  "titel": "NEURA Robotics baut bei Stuttgart sein größtes Trainingszentrum für Roboter",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA3Uk9rbDhTTEZFeWtVeHlTNzlsUlY5ZVhkajVVQjJQZnN0S0ZUZVVkVDJxZzJWN1NhbllLOGxZbHFEQUd1dkpuYXBtWkNpR19QY2FYa0RvVjVaWWltUHBJcWM0UjU5dnZJWFdoYTBabTA5cHNKbmc?oc=5",
+  "quelle": "All-AI.de",
+  "datum": "2026-12-17",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "neura-4ne1",
+  "lat": 48.54,
+  "lon": 9.28,
+  "ort": "Metzingen, Deutschland"
+ },
+ {
+  "titel": "Ein Fitnessstudio für Roboter – was lässt Neura seine Maschinen hier trainieren?",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmwyVGREclZ6cWtTY0w4bVFjaTd5NGVZYnJzVFRXUHpOZEtPbE52bzV2Y0RHMkViRW5MdG9vU3dNZllHUTBXM3lzSE1qSnRIVm5RQVRVV3VORVBFOWpwZDBteWZPYXlJQVFQZGo3ME5DSmdSN2x1cExNV1h5WkpOd3NKY2plMHFYRzhMSG9XLVN1M2dZSnJqMmg5R0cwbWpfanB3bmpxaG54TmF1dzdhVjE2WGU1ZExiRm1GTW9kMA?oc=5",
+  "quelle": "swp.de",
+  "datum": "2026-12-17",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "neura-4ne1",
+  "lat": 48.54,
+  "lon": 9.28,
+  "ort": "Metzingen, Deutschland"
+ },
+ {
+  "titel": "NEURA Robotics plant Zentrum für das Training von Industrierobotern in Stuttgart",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVnhSVjUyai1FLXJLdHE1dG1mUUF1QTBueDlmQkxKa1hjMER6Q0k5R2dVVzhnTHJ6bWh6RHdtS1o2X01zcHJYUEp5WVN5bDhoa1VLM3Itc1ZqTjVaZV9CMC1GR2g4cmhRUzI3VGRHV2RYLTJUZkJiMDZEa29XdWZGeWhZR0lvZERtMzJfQ0lfVWNHcnpGY2FF?oc=5",
+  "quelle": "Unite.AI",
+  "datum": "2026-12-17",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "neura-4ne1",
+  "lat": 48.54,
+  "lon": 9.28,
+  "ort": "Metzingen, Deutschland"
+ },
+ {
+  "titel": "Trainingszentrum für Roboter in Stuttgart: Neura-Chef David Reger: „Ich bin viel größenwahnsinniger als die denken“",
+  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMUxFRmZRSmJyNTFrN1Y3LW54eW5QUWRiYmljRmxGMjF4c3ZxWWU2WHVnZXlTTC1kb3l1VU1NZ0N4RkxPdU5PWl9UZHMtNXRqM1NtYy1zR09TQWFpMENNalIyTl96WW9aUkZ1aHJ4M2ZBdFFLNEplUUwxVTBXeTR4d3hIcW1ORDV6QkVNY1N1QU82ZHV6YWo4aW1rTWh6VFJhQjE5b1RzSWEzUE1vUkMzOVl5V094cV9aZVI2LWRrRXZoOExLajhwc1VwenFTQjcweS02UmZfRlhzeG54TS1JY3dEeXU5VGpXb3V2SHlEMVE0YzR1MFZYQ3lzZzZnOUtzay1LamdXYUd3UQ?oc=5",
+  "quelle": "Stuttgarter Nachrichten",
+  "datum": "2026-12-17",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "neura-4ne1",
+  "lat": 48.54,
+  "lon": 9.28,
+  "ort": "Metzingen, Deutschland"
+ },
+ {
+  "titel": "Physical AI in der Produktion: WZL und Neura",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNY3hJbFNzcmhzWGVZc1VqMEhGZGJLRnNTU0R6OXdybUhmUWdXb2VtOVNHTEU0cUhvS3ZHSWxCajVrNGtlQUxRX21KOG1HcWlnQWhLdU5GWTkwam1xZkdtYURicTA0V29oQ0xNdElzM2s5QlkwN1U2anJ2OWl3SGpPQlhOYVg5WkFUY3J0dTAtLUFaZWdHYzFycF9MeXR5WGtDTk8yWVRpMVI?oc=5",
+  "quelle": "Schweizer MaschinenMarkt",
+  "datum": "2026-12-17",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "neura-4ne1",
+  "lat": 48.54,
+  "lon": 9.28,
+  "ort": "Metzingen, Deutschland"
+ },
+ {
+  "titel": "Boston Dynamics Spot robot becomes a working farm dog",
+  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMFVod2N1aXJBQWxxQzVWRlctMjVJcGgyeGZkVkNFUV9LTGVoVk1oWDdTWVFZTHpuUHc0Xy1vT1BScGxrdEZTSElnYzZpWmpLUDNNTW1YSExXTk1zQWlZWkx1MC1ZeG1jNHRlSWR6LVRJYl9tRVVZUnBRWE0zUnFURE1vM25PdDY2bl81NFZn?oc=5",
+  "quelle": "The Robot Report",
+  "datum": "2026-12-17",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-spot",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "Industry Insights: Boston Dynamics Stretch Scales in Autonomous Truck Unloading",
+  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSmU4dmJEekVKZVFNVldoQUFsZUhlOC1seWh0enFJa3AtdENlcy10aGFPNXpYS0N6UWRIYjdlQnNLN3BCOGE2THA0QksxbG0tQTdfTjRUU3JJOGxaVWtSZVhtU092WnRmTmNZTmEzdTZxVTgxb1FyTHhoMEMtaE1KdnBUemhZYkFkMXNMZTVtRWFaVFVDdTJsVVNzdEFqWTNGVU5pNF9DX1RKRjh3d3dOanZqeFBMUDB1RGc?oc=5",
+  "quelle": "A3 Association for Advancing Automation",
+  "datum": "2026-12-17",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-stretch",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "Robotics giant Kuka eyes major expansion, 700 jobs near Detroit",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KWjY1enAtODBHbXJva09VcEhneHZmVWtvMmhobjN6a0huV1czNFcyUUR2bzNRTEtIRWxfSVJXb09jYWR6SzRWdnZtTTVnZUdvOGJWdnE0OWNUc29jZ0wwNzl4VGkyR2ZFa2gzVDg0cnI1Qlhk?oc=5",
+  "quelle": "Automotive News",
+  "datum": "2026-12-17",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "kuka-lbr-iisy",
+  "lat": 48.37,
+  "lon": 10.9,
+  "ort": "Augsburg, Deutschland"
+ },
+ {
+  "titel": "Musk: “The Only Solution to Not Going Bankrupt Is Superintelligence Robots.” Tesla’s Optimus Has to Deliver",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc2QySThTWFk2U1ZyRm5ZWmd1VkJxVWNaS0p1WEVrQTdkWEFiLU56emdhd3BoX1p3c1NrUUpLSHR4aExva2VLblRHLW84NGgwSFkxRVltS1d6ZWdUMlNJcUliTHpYXzJrNXFJWlBNaTdOS1ZBdkpLY2MyNmx5YWM1bklGVXhxWlZaNW1KaG1WcnhfM014YVZ5MWNNeTRvRXB6cnViYUdwS3VSYWRQaE5wREJHR09VMlB4OVZ6Vzk1ajZiWHZDTGZv?oc=5",
+  "quelle": "TIKR.com",
+  "datum": "2026-12-17",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "tesla-optimus",
+  "lat": 37.39,
+  "lon": -122.15,
+  "ort": "Palo Alto, USA"
+ },
+ {
+  "titel": "UBTech Walker S3: Produktion von 1.500 Einheiten pro Monat",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbzE1NHRJR3V2N3pXSmRUenU1SE1TcS1HNFBQRGpfMENjWVhxZHpjbWs3R2pHQkZRRGtWb0hKYVJkQjNxbDRodHBMcWVJdk1zREhvV3F3TDFhcWVMdDlPZmF5Vk51T180SDVKS0lZUXZZLTdOMVVIT0VicUtubEpSMXFDTTVOWG51bnZodHl0ZlQ?oc=5",
+  "quelle": "joinmares.com",
+  "datum": "2026-12-17",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "ubtech-walker-s",
+  "lat": 22.53,
+  "lon": 113.93,
+  "ort": "Shenzhen, China"
  },
  {
   "titel": "AGIBOT G2 The 24-Hour Nonstop Convenience Store Challenge",
@@ -1853,42 +2809,6 @@ window.ROBOT_NEWS = [
   "ort": "Guangzhou, China"
  },
  {
-  "titel": "Galbot founder: “2027 will be a year of reckoning for embodied intelligence”",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQeEdzVjNjODJVcTlQWHZ6b293TGdfNHIxVjJLM3VZWVBqS0lJUGp5SXRxTWV3QllzOEoyRll2ci1jTFJLSm5nTDEyRW5DbEFtd1J1bUgxZ2p5T180Q3dFN1F1V0N4eDRXSEFIc2lZYVlCdmxOOWw2QU1uSzVkYjZvR3RZb1YtNm9sNUNlTGhETWtrSDNrMVJUdw?oc=5",
-  "quelle": "KrASIA",
-  "datum": "2026-12-17",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "galbot-g1",
-  "lat": 39.98,
-  "lon": 116.31,
-  "ort": "Peking, China"
- },
- {
-  "titel": "Neura Robotics Plans 6,800-Square-Meter Physical AI Training Center in Stuttgart Region",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxONlZGanQ3MmlMTGN1bWJyaEVhYjRWRVJTS0hxUDA3U3ZkLVV0VG5LUTNPUnZjbDNIdXBWdUQzN2FPUkpyU1dWaU5LQUwtVkJXZHZnZmFJRzMyWENVY3p2Tkg1OGpUcU5DbWFZREFKY0RjR1h1S3ltbEU5bDJLNmdueTBoamkydi1OaDVPUVhrUURpN1djcExGREdUeGxPTW0zRDdnX1ktT0NGQzRkZFo4SXpLeWJhSThRN0Vwdk9rTXNpUQ?oc=5",
-  "quelle": "AI Insider",
-  "datum": "2026-12-17",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "neura-4ne1",
-  "lat": 48.54,
-  "lon": 9.28,
-  "ort": "Metzingen, Deutschland"
- },
- {
-  "titel": "NEURA Robotics Plans Stuttgart Center for Industrial Robot Training",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPN1BKcmVPR3NoMFBJQ1BwTHBOZUlKc1BUMUNUUWRha2FGMG10dXctVjVwYmg1WDVkbElpbHRmTUlnbEU3ZGxvTERaM3ZWaTluYU12XzlpOVU4QXIwXzVoMG9qUmZrS1UwT2JabGZVQXpHYWp0dklJOFBRU3FxdDdvaGFpRDUxUVJFeE5oU1lqdjhkUm8?oc=5",
-  "quelle": "Unite.AI",
-  "datum": "2026-12-17",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "neura-4ne1",
-  "lat": 48.54,
-  "lon": 9.28,
-  "ort": "Metzingen, Deutschland"
- },
- {
   "titel": "Robotik: Neura Robotics plant Fitnessstudio für Roboter bei Stuttgart",
   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQXRRdDQ4cE53WDFlMWVQSXNzelBXNjh5dHNhUkpyTGxTaUVFektyRVRJckdWSDZnSmRXRk9XOHFYblp4X0trXzlZRTA1ZldfNXExQXZzck04MXM3V3FMaUd2bFZMV1FKN3NDaWpxeHlHOXk2NDZuRTRHQlJvUXVwZi0xdTNsZHF4VTdDQkN2WW81OF85blJQWW1ydlNaY2JZY3lkRktRZnFhWXMxT3doV1ZB?oc=5",
   "quelle": "Logistik Heute",
@@ -1913,30 +2833,6 @@ window.ROBOT_NEWS = [
   "ort": "Metzingen, Deutschland"
  },
  {
-  "titel": "NEURA Robotics plant Zentrum für das Training von Industrierobotern in Stuttgart",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVnhSVjUyai1FLXJLdHE1dG1mUUF1QTBueDlmQkxKa1hjMER6Q0k5R2dVVzhnTHJ6bWh6RHdtS1o2X01zcHJYUEp5WVN5bDhoa1VLM3Itc1ZqTjVaZV9CMC1GR2g4cmhRUzI3VGRHV2RYLTJUZkJiMDZEa29XdWZGeWhZR0lvZERtMzJfQ0lfVWNHcnpGY2FF?oc=5",
-  "quelle": "Unite.AI",
-  "datum": "2026-12-17",
-  "sprache": "de",
-  "feed": "Roboter-Suche",
-  "robotId": "neura-4ne1",
-  "lat": 48.54,
-  "lon": 9.28,
-  "ort": "Metzingen, Deutschland"
- },
- {
-  "titel": "Ein Fitnessstudio für Roboter – was lässt Neura seine Maschinen hier trainieren?",
-  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVmwyVGREclZ6cWtTY0w4bVFjaTd5NGVZYnJzVFRXUHpOZEtPbE52bzV2Y0RHMkViRW5MdG9vU3dNZllHUTBXM3lzSE1qSnRIVm5RQVRVV3VORVBFOWpwZDBteWZPYXlJQVFQZGo3ME5DSmdSN2x1cExNV1h5WkpOd3NKY2plMHFYRzhMSG9XLVN1M2dZSnJqMmg5R0cwbWpfanB3bmpxaG54TmF1dzdhVjE2WGU1ZExiRm1GTW9kMA?oc=5",
-  "quelle": "swp.de",
-  "datum": "2026-12-17",
-  "sprache": "de",
-  "feed": "Roboter-Suche",
-  "robotId": "neura-4ne1",
-  "lat": 48.54,
-  "lon": 9.28,
-  "ort": "Metzingen, Deutschland"
- },
- {
   "titel": "Neura Robotics baut Robogym: Training für Industrieroboter in Leinfelden-Echterdingen",
   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSW5EYW14MkFJRDdDMjhDNkhFZWotT1dBb3dBZnNWekFmSlB1VkFTTEFrbFF3NndsVnhnbUlGOHB3YWhGX1BUcmE1d1NvWnZBNjlIcDBjYWNNTFcyaDFCQk1aMU91YTJJYUhqYnJmS2pBbmZrMzY1c3BpUU1ObTRsYllKamt0bUhPcnVKSnotRDdOT3V4RTNzcEY4SkFxeUo0d1hucmxYN0NqZFBtTG5Qd2dzVWhFakJuMW01dnQ5WmgwYk5TWVFYVi1R?oc=5",
   "quelle": "Produktion Online",
@@ -1949,33 +2845,9 @@ window.ROBOT_NEWS = [
   "ort": "Metzingen, Deutschland"
  },
  {
-  "titel": "Industry Insights: Boston Dynamics Stretch Scales in Autonomous Truck Unloading",
-  "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSmU4dmJEekVKZVFNVldoQUFsZUhlOC1seWh0enFJa3AtdENlcy10aGFPNXpYS0N6UWRIYjdlQnNLN3BCOGE2THA0QksxbG0tQTdfTjRUU3JJOGxaVWtSZVhtU092WnRmTmNZTmEzdTZxVTgxb1FyTHhoMEMtaE1KdnBUemhZYkFkMXNMZTVtRWFaVFVDdTJsVVNzdEFqWTNGVU5pNF9DX1RKRjh3d3dOanZqeFBMUDB1RGc?oc=5",
-  "quelle": "A3 Association for Advancing Automation",
-  "datum": "2026-12-17",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "boston-dynamics-stretch",
-  "lat": 42.38,
-  "lon": -71.24,
-  "ort": "Waltham, USA"
- },
- {
   "titel": "Robotics giant Kuka eyes major expansion, 700 jobs in Sterling Heights",
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUnBzUVNGdDVmM09aeWQ3N215YzJFQkpia3JScXA2aXYtR0l4WnJSc2RyU2ZWRjdfdzY3Wlg0bkcxZFpOR2FRYlpfaWxLeXJkQ1dYNVRUVDNaYjg5aXhHdzAzVzZWU2V4MUFlUjBLWEVad1k4NXlXcmhHeEgxRzcxNmVmY1ZvUHJlZ084NUpn?oc=5",
   "quelle": "Crain's Detroit Business",
-  "datum": "2026-12-17",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "kuka-lbr-iisy",
-  "lat": 48.37,
-  "lon": 10.9,
-  "ort": "Augsburg, Deutschland"
- },
- {
-  "titel": "Robotics giant Kuka eyes major expansion, 700 jobs near Detroit",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KWjY1enAtODBHbXJva09VcEhneHZmVWtvMmhobjN6a0huV1czNFcyUUR2bzNRTEtIRWxfSVJXb09jYWR6SzRWdnZtTTVnZUdvOGJWdnE0OWNUc29jZ0wwNzl4VGkyR2ZFa2gzVDg0cnI1Qlhk?oc=5",
-  "quelle": "Automotive News",
   "datum": "2026-12-17",
   "sprache": "en",
   "feed": "Roboter-Suche",
@@ -2033,84 +2905,76 @@ window.ROBOT_NEWS = [
   "ort": "Sunnyvale, USA"
  },
  {
-  "titel": "Transforming robot courier to hit the streets for fee-free deliveries",
-  "link": "https://newatlas.com/robotics/transforming-robot-courier-hyprlabs-roobot/",
-  "quelle": "New Atlas",
-  "datum": "2026-12-17",
+  "titel": "Kepler Reaches Partnership with Leading North American Industrial Robotics Company",
+  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTVpZcGUzVzR5S3JpcUhIVkVBM3BoOFlWbXhjRXVEZVFPcjU0NUpNWG8xSmlQaS1wS2JNNmFJdWdxYzZjRm1GbUVsMl8tVTlTRUlYTnMzcm5NU3YtYjNWTklCc29fRWNXSDVsT01KbTQxd3pvbDJXTG1jSFNibHBUUGlJYTM0S2Z0d1NFZWx5Ry02aUlTSFNsd2FTT2JOUlR6VDAtaDRSTFhMeE1zbGY0a2RiQmZWN3dLNXVPTmpxckNXUFQ5aU8yOHVJQmhHYW1VZ1d0SU9FcDVteWxI?oc=5",
+  "quelle": "Gasgoo",
+  "datum": "2026-12-16",
   "sprache": "en",
-  "feed": "New Atlas"
+  "feed": "Roboter-Suche",
+  "robotId": "kepler-k2",
+  "lat": 31.2,
+  "lon": 121.6,
+  "ort": "Shanghai, China"
  },
  {
-  "titel": "Interview: Über die Herausforderungen autonomer Roboter im Krankenhausbetrieb",
-  "link": "https://www.heise.de/hintergrund/Interview-Ueber-die-Herausforderungen-autonomer-Roboter-im-Krankenhausbetrieb-11547995.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
+  "titel": "Boston Dynamics’ Spot robot to begin delivering packages in U.S. next year",
+  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcTRieVJiTEtnTHdoa01TbzZVT2RlSnBYZUoyTjF5b2lKWnl3Q2hLT0tSZFBCVUFScURjbzBjdVlEVnFyTjh4RXlOWHpQVXdJbHZqSGp3bW5QNF9acGEzMng5Qm5wTGpBMnI4UHZpeUV6bmZHRk02NkpZZF91MUJZTllmUWJlRWdRbDBvZ3VBbVpEdDhFak5ZcHV0S1BOazNjb2h3MTZweHJJTXYyMFY0TkR5R21ZNy1SRlgyNVdFUkJhQQ?oc=5",
+  "quelle": "Korea JoongAng Daily",
+  "datum": "2026-12-16",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-spot",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "Boston Dynamics to deploy Spot robots on Veho delivery routes in 2027",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIOVNveTgtWlBxQXZkVEdEMGUwbGp1M0xXNG5NU0NxR1QxaWIwWFhmaFhvb0FiSkdwNDJFVmExTXZHM0hUS3Z2enJYMGJadEppTGUyczgzOA?oc=5",
+  "quelle": "The Korea Herald",
+  "datum": "2026-12-16",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "boston-dynamics-spot",
+  "lat": 42.38,
+  "lon": -71.24,
+  "ort": "Waltham, USA"
+ },
+ {
+  "titel": "Intuitive Surgical (ISRG) Gets $80 Million Da Vinci 5 Backing From Major Customer",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYW5qdTB5dWcxNkF0VjJFWjFqcm1qN043TFIyQmxkWlNVeTJfRC1WNVFVNmphWlhRR2dFbHc5aDh2MDlhNUdlTEZ3aWY5U2kydVB3eDJwV3BvTUp1Zm1PSVVRSnlFVWc4dHBXZ1F0a21ZdExDMVRmUkNlZ3ozcDlTTWNpZFBWQmtSakJHWVRnUjY3M2pOWXFj?oc=5",
+  "quelle": "Yahoo Finance",
+  "datum": "2026-12-16",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "intuitive-da-vinci-5",
+  "lat": 37.39,
+  "lon": -122.03,
+  "ort": "Sunnyvale, USA"
+ },
+ {
+  "titel": "Lifeward Lands Its Biggest ReWalk Deal Yet With North America’s Largest Mobility Provider (NASDAQ: LFWD)",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQUVZZVDg3SWZUU2JFVl9XV093a1dIOXR2ekhsalRORVdZUWwxMkl6bDA1M2Qtamp4aGJhcHJCOFh0a19HSXE0QzhfWTJENVpmeWFWRDNPejlMSVVYc3VWSllDSFdnLTlBZGJKS3dRNi1oVnYxcW9MUHVLdW13M3BKSl85VnZDSlphNVpoeFpwRi1YOUc0WjNIQUdsQkQyRHFCejZvbkJIN1ZaTVZITVFoak1Vb01BZnc0dWJ3eXJoMFhZTHVudGRSUklVRkpnanNxZlZZYms4RG11UTFfMDRQZWF6dHlGbkxEbGhtX1BPb1gydzVsR3c?oc=5",
+  "quelle": "TradingView",
+  "datum": "2026-12-16",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "lifeward-rewalk-7",
+  "lat": 32.66,
+  "lon": 35.11,
+  "ort": "Jokneam Illit, Israel"
+ },
+ {
+  "titel": "UBTech will humanoiden Walker-S3-Roboter in der Rettung einsetzen",
+  "link": "https://www.heise.de/news/UBTech-will-humanoiden-Walker-S3-Roboter-in-der-Rettung-einsetzen-11562512.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
   "quelle": "heise Thema Roboter",
-  "datum": "2026-12-17",
+  "datum": "2026-12-16",
   "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "CreateMe wants to use robots to change how we make clothes, starting with T-shirts",
-  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWUtXSlhVZnI4cFpSOXJTc20zUWYtOHFlSTgyLXpxSHpRSnR6VE1oSVJuUXIzZXFkN1pZRDdhcHBDNUhlbm50eE9wXzB3emtHQTVGWTlmVzZfTmxDa183RU5WbkJ2ZGpMaE5TZVFHS2VxZzBCdkdCRnNzM0ZRZDhfZ2l5YVE4YjVPUVNNLTRzdzZfYVRUM2xqQUJUODVrSFN2WFJZUGtrYkczRkVYbU5tMVMwVQ?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-12-17",
-  "sprache": "en",
-  "feed": "The Robot Report"
- },
- {
-  "titel": "Baden-Württemberg: Humanoide Roboter made in Germany: \"Die Robotik funktioniert, was fehlt ist der Verstand\"",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPX3Z2cU43LUVpY1AxRVVPNi1HN1E2TDNhRDhYbVZ2dVdmMm9YUElwaWpzMUI3OWtvM3V2NW1HeVVaVkRMdkR2RzctbjBWaEJTVENlQnNfaHVxMWJOS1lCRzFfNWJqS1VfcnAtaFUwUjVwN295SGFPRmsycTN5N2ZvRzlDc0htV3RiUHprWV92UXNENHBtZnlGY2pkMU03VEVOdVJEb1I2MG5rRnBxbVRzbXpsYjdSc3NTV2hZenVCWTJadw?oc=5",
-  "quelle": "tagesschau.de",
-  "datum": "2026-12-17",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Revolution in der Werkstatt: KI-Roboter wechselt Räder",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMUNUb25LX0JuOHVnM2hFUGtzNWh3MnVVV3Z0QUdFa3dXRlFxNi1FbERHbGQxaVpmLUZnUjdzWTRjWWs3d0NXTUZWVmZ6ZUJKZXgxYXpKTklpMVhCZjY5Z1JaY0ZiV1VTeER5dm1tZ2NsVkNGUWFWekhnWmJyQWtXVFk4QjFoNXFMdzQzX0VHUDdDMWdzR2plMmlMVzhZZXlHbkluZDlxbkdZVlZ1OFJSTA?oc=5",
-  "quelle": "Automobilwoche",
-  "datum": "2026-12-17",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Was eine Erfolgsquote von 96 % über humanoide Roboter nicht aussagt",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE4wRzQ0dmd2cWZ4UXhINHNkMndFeTA0RUtmWDhWOW5BVXctTmczSVlyenRla1FCZUV6MDU2R0ljTWtwYXJuVEhUMXp4WGpqeGp1YnpQcTE3dC1VYkNrZ01ZVmx4NVhsdXdtWU5PdWFSYS1WZUpmbTlEeQ?oc=5",
-  "quelle": "Unite.AI",
-  "datum": "2026-12-17",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Agility Stock Soars on a $9 Billion Case for Humanoid Robots",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ0QwbUFobUNnNWJqeEQtYWdVYjBieU1KY01XRUQ0V2w0STlPWjBDTjA4TmlQeFFlMURTUEhxMTBROG0wLWlkcDMwSm5TUlh5WnJ3SUJET0U4eTRUdUh1Q0pBYVZnVksxM3lFbTJDMk1mamZ4Y3NzS2NSc3pGZkJDTDlUZVQwX0FyaDY5NWdYZzhhRmM2OEtCQg?oc=5",
-  "quelle": "Barron's",
-  "datum": "2026-12-17",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "'This thing is not going to Mars': Inside the chaos at a billion-dollar robotics startup",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSHhiQU1DVndwYWtsQllzSHpVbGhzbFdSSVlHYnNvMFdqSGtVS0VPUUVVWkFRbnR2RkMtN1Y4ekZJeDhRWEpBdVFMbmxxNGtoUkdfdW5WdTN6dXptQWNxSDYyRExfTGFaWEtrYTRlM3NsblBmY24tYWR3cmxUYUFzSkpXSlZEdlVQTkhKLQ?oc=5",
-  "quelle": "Business Insider",
-  "datum": "2026-12-17",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "HD Hyundai Robotics Invests ₩13 Billion in Robot Sensor Startup Aidin Robotics",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE81Q0NGbkxKYmlfUjJrYnRIUXUwVW4zZlVhSXlYaVppYTAzY0V6WGEyM3hsV0VoNEswTXlaenpOMWF0QXAtemx6Q2ZPYm04Wkw3YTRkTHBOa0VMeURsWlBvT1c5ZmtaUXozNF9PTTNkcUVnWUh3X0E?oc=5",
-  "quelle": "finance.biggo.com",
-  "datum": "2026-12-17",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "The $20.6B startup giving robots a brain",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9JWmFGckpyaVFxaFFkOUgzbmdSd3VjN1c3SVA3bl9zTUl6ZlRWaUVxWk1aNkp5SFJmUWVIOHY4SGpKSjBmM0o4TGtXdmFSS0h4YWJiOUlxTTlVTmg2OGR6UUVTM1psSm05WC1EXw?oc=5",
-  "quelle": "The Rundown AI",
-  "datum": "2026-12-17",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "heise Thema Roboter",
+  "robotId": "ubtech-walker-s",
+  "lat": 22.53,
+  "lon": 113.93,
+  "ort": "Shenzhen, China"
  },
  {
   "titel": "XPENG establishes Hong Kong R&D center focused on robotics, general-purpose AI",
@@ -2137,42 +3001,6 @@ window.ROBOT_NEWS = [
   "ort": "Falmouth, Großbritannien"
  },
  {
-  "titel": "Kepler Reaches Partnership with Leading North American Industrial Robotics Company",
-  "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOTVpZcGUzVzR5S3JpcUhIVkVBM3BoOFlWbXhjRXVEZVFPcjU0NUpNWG8xSmlQaS1wS2JNNmFJdWdxYzZjRm1GbUVsMl8tVTlTRUlYTnMzcm5NU3YtYjNWTklCc29fRWNXSDVsT01KbTQxd3pvbDJXTG1jSFNibHBUUGlJYTM0S2Z0d1NFZWx5Ry02aUlTSFNsd2FTT2JOUlR6VDAtaDRSTFhMeE1zbGY0a2RiQmZWN3dLNXVPTmpxckNXUFQ5aU8yOHVJQmhHYW1VZ1d0SU9FcDVteWxI?oc=5",
-  "quelle": "Gasgoo",
-  "datum": "2026-12-16",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "kepler-k2",
-  "lat": 31.2,
-  "lon": 121.6,
-  "ort": "Shanghai, China"
- },
- {
-  "titel": "Boston Dynamics to deploy Spot robots on Veho delivery routes in 2027",
-  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBIOVNveTgtWlBxQXZkVEdEMGUwbGp1M0xXNG5NU0NxR1QxaWIwWFhmaFhvb0FiSkdwNDJFVmExTXZHM0hUS3Z2enJYMGJadEppTGUyczgzOA?oc=5",
-  "quelle": "The Korea Herald",
-  "datum": "2026-12-16",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "boston-dynamics-spot",
-  "lat": 42.38,
-  "lon": -71.24,
-  "ort": "Waltham, USA"
- },
- {
-  "titel": "Boston Dynamics’ Spot robot to begin delivering packages in U.S. next year",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQcTRieVJiTEtnTHdoa01TbzZVT2RlSnBYZUoyTjF5b2lKWnl3Q2hLT0tSZFBCVUFScURjbzBjdVlEVnFyTjh4RXlOWHpQVXdJbHZqSGp3bW5QNF9acGEzMng5Qm5wTGpBMnI4UHZpeUV6bmZHRk02NkpZZF91MUJZTllmUWJlRWdRbDBvZ3VBbVpEdDhFak5ZcHV0S1BOazNjb2h3MTZweHJJTXYyMFY0TkR5R21ZNy1SRlgyNVdFUkJhQQ?oc=5",
-  "quelle": "Korea JoongAng Daily",
-  "datum": "2026-12-16",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "boston-dynamics-spot",
-  "lat": 42.38,
-  "lon": -71.24,
-  "ort": "Waltham, USA"
- },
- {
   "titel": "Boston Dynamics' Spot Joins U.S. Parcel Deliveries",
   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0xMDBOcWk1Um1JUS1fbEREUmF3ZGJEalpMYV9CaTF4c1hpMmt0WkQyc0Z2ckZGNW1xOV9ZMTZidnhtdmJjYXUzZ3hYSDRDMEFYaUV2bzRyTFRXOWc3YkxiLWZITVA3QzBRYnZsNTFJand2d3NK?oc=5",
   "quelle": "Businesskorea",
@@ -2197,30 +3025,6 @@ window.ROBOT_NEWS = [
   "ort": "Waltham, USA"
  },
  {
-  "titel": "Intuitive Surgical (ISRG) Gets $80 Million Da Vinci 5 Backing From Major Customer",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQYW5qdTB5dWcxNkF0VjJFWjFqcm1qN043TFIyQmxkWlNVeTJfRC1WNVFVNmphWlhRR2dFbHc5aDh2MDlhNUdlTEZ3aWY5U2kydVB3eDJwV3BvTUp1Zm1PSVVRSnlFVWc4dHBXZ1F0a21ZdExDMVRmUkNlZ3ozcDlTTWNpZFBWQmtSakJHWVRnUjY3M2pOWXFj?oc=5",
-  "quelle": "Yahoo Finance",
-  "datum": "2026-12-16",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "intuitive-da-vinci-5",
-  "lat": 37.39,
-  "lon": -122.03,
-  "ort": "Sunnyvale, USA"
- },
- {
-  "titel": "UBTech will humanoiden Walker-S3-Roboter in der Rettung einsetzen",
-  "link": "https://www.heise.de/news/UBTech-will-humanoiden-Walker-S3-Roboter-in-der-Rettung-einsetzen-11562512.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-12-16",
-  "sprache": "de",
-  "feed": "heise Thema Roboter",
-  "robotId": "ubtech-walker-s",
-  "lat": 22.53,
-  "lon": 113.93,
-  "ort": "Shenzhen, China"
- },
- {
   "titel": "Agility Robotics expects $183M in expenses in 2026, with \"negligible\" revenue",
   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV3dEZmpXZHZhN2h1NmFzbG9WTzZKNmRrVGcwSTVENTJtcE5YQkxWQ0dTckYzWVlUd084OHRkdEdPbU1HZVhZRUlfUnNibjlOYlhqSTF2YjZaYWQ1dlh3dTNnX2lmcGdwV2RJdTZqRGdJelYtRVNla3U4R0xpbjZPRmdud1ZDY0s0RElEVzcwU2gtSE1HLTE1SnM5UWozVGJZdFlaVmFfVDc?oc=5",
   "quelle": "The Robot Report",
@@ -2231,94 +3035,6 @@ window.ROBOT_NEWS = [
   "lat": 44.94,
   "lon": -123.04,
   "ort": "Salem, USA"
- },
- {
-  "titel": "Ping-Pong Robot Is a Breakthrough for Humanoids",
-  "link": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
-  "quelle": "IEEE Spectrum",
-  "datum": "2026-12-16",
-  "sprache": "en",
-  "feed": "IEEE Spectrum"
- },
- {
-  "titel": "Robots in society, business and culture: November 2026",
-  "link": "https://robohub.org/robots-in-society-business-and-culture-november-2026/",
-  "quelle": "Robohub",
-  "datum": "2026-12-16",
-  "sprache": "en",
-  "feed": "Robohub"
- },
- {
-  "titel": "Warum Roboterpionier Ishiguro niemals ein Baby neben einen Humanoiden setzen würde",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOQ2tsVWdYUGN5cFJBaGhEME90MWw5VGZTRzBVTC01UXhJWFdUaXR2dGRxWmRFT21BekRjenl0dkdGLXM2WVhKa3Y0UHl6ZkNNYWRpMjNUSWI1ZktjaF9wT3Y1b0VDcEpidExRaUVKbkNyYkFsQlY2TFM4ZFNOWDZvemN4OUI0c0k0R1E2OTU5NllERE1JM202V2hXTG96QWhsTXo4WFhGeGIyaDRFVHNfVmZVM1FlcWtvbVhldWhDVGhSX0pySmtBTDVIQ05sZUhYdzlfOQ?oc=5",
-  "quelle": "Handelsblatt",
-  "datum": "2026-12-16",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Würden die Hannoveraner einen Roboter für den Haushalt mieten?",
-  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdVZ2SmhqczVjMzFvTUY2WVV0Wl96cUt1YXJ0MkFkZTNqS29yNjhXc2tQakR0dTBza0xOc1pQS2hWSE1Wd2t6SU5WMUZZOGQ2SFp0dHR6eEdnSG9jLTREalJnN1ZHdDF2UHhLZEZ5QlV4TGFINWs1eVNrNy0tZ1ZWSUFlc1JuRkRQZjdobThjWWNwalZENTE3OFRUU1FCcmQzZVhJWmgzVUFiUFNsUWs1Q3hETzlhWmR3bUU4RDBQbjBHQU1mYW0xTUgtQQ?oc=5",
-  "quelle": "RND.de",
-  "datum": "2026-12-16",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoide Roboter: Wie weit ist die Technologie wirklich?",
-  "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbWQtOXZoYVhTclNhd3doZzNaeUpSdUxFOXNKVTdLd1V2RTN5Wm82QVFKQjBvdXMxYkdDSU5pT2ZXb2JmMFpOZ3VMeGo0VzZqMjM0Q0pyemk2RnFLakJrbDBTdkpwYVJsZ2hraVJfX3htRTJnemxOb0FDNGxvZ0h3Q2lLYjB2czdwM2loS3dWdzhkdHVHY3hKR0JvWVprTlA3LXhKdDhLRkdXRmpIRXhxMVN3WHRTOHBKWWtOX3U4U2c?oc=5",
-  "quelle": "RND.de",
-  "datum": "2026-12-16",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Chinese humanoid robot braves -4°F cold and heavy rain to manage crowds and direct traffic",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRUZzcnhPUXNSMXBJTnU2N0xPd0xmZ0wtV1c4V1lCSGxBanJhX1dHU0VONU9iZjhFdEVheG42c1pWUWptbmVzc0FCRWdvNUFCVlM2UXZPTk5DMUY3TFUxRE0zc3RTV0l1VFJFMExYaWRtNmZnOVd2WVZWSENuMG9fRWlMbHQ0U0VabVBqdE9OSWgwT3Vudm9n?oc=5",
-  "quelle": "Interesting Engineering",
-  "datum": "2026-12-16",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoid Robots Could Go Mainstream in 2027: 2 Robotics ETFs to Watch as Factory Automation Takes Off",
-  "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXFoczFMVEJlM1NkSWplQm9fVk9VX1RtcUx2M01XbVlvZkJYWFJqUi1kZlVfS0EtX1oxWkJjVWo0T3dJd3lLMnNCOUMwY0N4QUt6NVY2MEFsaXNWdWd6cmJCa21fcWVKb1JYSmE3SXYwOHUtT0NfYms0dUFjOS1nZVFmRUtWMXlTN1lEWHBQSV83S0xLUGFJd3VPM0xrc2M4NWlF?oc=5",
-  "quelle": "Yahoo Finance",
-  "datum": "2026-12-16",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Robot Startup Physical Intelligence Raises $1.5 Billion At $20.6 Billion Valuation",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUU9CNnJqMXhya3haM1FqMnNhRGNBUERnWmFGbXc3Nm4yaXVpRWZ4cEwyeUI1WEFjVjdwT3pYaElBckViSUpUTTdZRWszUmM2U1VaVFhnN0dfLTFnVXljX0haODBGMkZQLWUwalRTcDN4ZEs1RC11QUtmMTBudDJWRkc3V1lzTERBNnNRSTZuWjNNM243YmwtOFR1OWc5RnNCUzlEOXVESmE0emt4cWthUk8tWEtENmhqSHBjOW5RblYtRHFJcTJr?oc=5",
-  "quelle": "Forbes",
-  "datum": "2026-12-16",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Holosoma-Tracker gives Unitree G1 two ways to follow your lead, developers say",
-  "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE82Mk9uVTMzY2VzeHFpWlBYeV9RU1RmbS1HbEgtY3djUG51NUpoNDV6X01DZWVUUVVNYy14YnQ0N1ZiQQ?oc=5",
-  "quelle": "Digg",
-  "datum": "2026-12-15",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "unitree-g1",
-  "lat": 30.21,
-  "lon": 120.21,
-  "ort": "Hangzhou, China"
- },
- {
-  "titel": "AI humanoid robot from XPeng could reach Australia within three years",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORUxlSEZ6SjZ5LTlXYUozR1gwc1hMcFZrZ0Y2cWFTY0tOZDk4dUdvdFJXZU93dDBhal9TdnVVOF9icUQ4ZThaYldyUXJtM3g2WFhmRGZwZ2d1NzFyazFjV2ZqYi1STDhJVnZ4ZF9EQnVCLTFudHVpT2g4TW16ZFdCX0N4bl8tQQ?oc=5",
-  "quelle": "Drive",
-  "datum": "2026-12-15",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "xpeng-iron",
-  "lat": 23.13,
-  "lon": 113.26,
-  "ort": "Guangzhou, China"
  },
  {
   "titel": "Booster T2 demonstriert präzises Greifen mit verschiedenen Roboterhänden",
@@ -2345,89 +3061,45 @@ window.ROBOT_NEWS = [
   "ort": "Zürich, Schweiz"
  },
  {
-  "titel": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
-  "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
-  "quelle": "IEEE Spectrum",
+  "titel": "Medtronic to Merge Hugo, Sentire Robotics Platforms",
+  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa2RCNnROSjc5ZnE4WUVQREdxR054Mmg5eVhiS1kzajJLNldBdXhETktIOUktOTJMa0FTb0JDekFEUFZZc2hXdEJfMzBWcXZRUVd5MjBYSDRSVEJ0WHVpaVkxdHZFMlh5UFJQeTNFUGg4ZG1JTmRYVGhSM2pIcUcydUNrc3dhSm5NWVZiSUFNdWQ4d2NIXzlRYlZOOV82eEtsc0FjZTJIMGVFeDFjQTk3eg?oc=5",
+  "quelle": "Medical Device and Diagnostic industry",
   "datum": "2026-12-15",
   "sprache": "en",
-  "feed": "IEEE Spectrum"
+  "feed": "Roboter-Suche",
+  "robotId": "medtronic-hugo",
+  "lat": 41.39,
+  "lon": -72.86,
+  "ort": "North Haven, USA"
  },
  {
-  "titel": "AI could help prevent rheumatoid arthritis before the pain begins",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
-  "quelle": "ScienceDaily",
+  "titel": "Holosoma-Tracker gives Unitree G1 two ways to follow your lead, developers say",
+  "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE82Mk9uVTMzY2VzeHFpWlBYeV9RU1RmbS1HbEgtY3djUG51NUpoNDV6X01DZWVUUVVNYy14YnQ0N1ZiQQ?oc=5",
+  "quelle": "Digg",
   "datum": "2026-12-15",
   "sprache": "en",
-  "feed": "ScienceDaily"
+  "feed": "Roboter-Suche",
+  "robotId": "unitree-g1",
+  "lat": 30.21,
+  "lon": 120.21,
+  "ort": "Hangzhou, China"
  },
  {
-  "titel": "Scientists give robots glowing skin that lights up with every move",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261211205618.htm",
-  "quelle": "ScienceDaily",
+  "titel": "AI humanoid robot from XPeng could reach Australia within three years",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxORUxlSEZ6SjZ5LTlXYUozR1gwc1hMcFZrZ0Y2cWFTY0tOZDk4dUdvdFJXZU93dDBhal9TdnVVOF9icUQ4ZThaYldyUXJtM3g2WFhmRGZwZ2d1NzFyazFjV2ZqYi1STDhJVnZ4ZF9EQnVCLTFudHVpT2g4TW16ZFdCX0N4bl8tQQ?oc=5",
+  "quelle": "Drive",
   "datum": "2026-12-15",
   "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "From trailer to pallet, Pixmo robots pull double duty at Saddle Creek",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOeGZyNTBiUzhnZUV4eDh4SWdOZVQ3MUpFZEdWUzlvWkg3QWRDaE5ieGx5dV90V3Noc0hYaE9HdVhkTTVyTjVVOS1IemdUVUpoUXNSWC1JMkx2QkdHdTNNU1QyZndZeUpNaWl5TVA2QU5MeXMwUVp3Zllva0hPV0xIU2JJVUt2SUZJUFU1R3JYd0FwZ2w4enRycW1IcnBHcHRrOXc?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-12-15",
-  "sprache": "en",
-  "feed": "The Robot Report"
- },
- {
-  "titel": "Humanoider Roboter im Test",
-  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQnE4OGhmd2x3ZkhXWXF0ZGF3QVVzbFdGdl9rTGFvY1ZjREhkVmJnRVlDQ2k4QnJPeVJRTElmY1Bmdm5fb2ZUcWdZZXdKZjFUNXNDS0p0TXJKemJ1X0pnZ3dPbURDd1M5SFB0Ry1PRjB2Sm8zY2FGTkRsZndGUXNfMDBQb2pyck5lUG1Kd1FEMnBIdXVSazR5V05raWl0d9IBnAFBVV95cUxNVDJYTVRseVc4QUxlaGo0Qll2T1JlSVh3eWd5cDhuZEVTY2E4WlM1eG1va1RVMTktd0dETHFXSFdQT3hjM3BnbEdlWGd6Ni1qc1NxZzVpZjNhbVFaazFDZWo3REFhWDVnQ0NibncyZTBwaHRlVE5YT2tkczhSNTRXa3BjN09LSE1Tb3lHd3JtMFFFYU42VklhUDVKTnA?oc=5",
-  "quelle": "WDR",
-  "datum": "2026-12-15",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Siemens und PIA erproben humanoiden Roboter in Amberg",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNbGpYOVJhUzF3V0l4enZOOWdyRml3b3c1ZFlpV3c1VE5zOW96cndYdG5FeTVtcXpEdDN3SmNnT3RDZFpPWV9fZzFoN0xXYXQtRHBtbVNqVjZkeXZKMUFrR3NkQ2pWNHNfQ2pnTnkxWS1XQ3VTMmNIeWpOQ1B3RlEzbmxJQkp6UnBiLUE?oc=5",
-  "quelle": "Oberpfalzecho",
-  "datum": "2026-12-15",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "ALLEX-02: Mobile humanoid robot that can lift 66 pounds to debut at CES 2027",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdGFBRGxLRG80bjBndFZpYXpsdjlWMEVOY251S2N5cTduUzh6VXdMSW1KV29NRXJHWng1WnBMUHpiN0xtQ3laZjNyVGw3eUd0ckFBYTFDb294UEdxaWRwWXNfZ0VtS0JQaWJJRkcwN3QtQ0pud0RTMm5wbjFpZ1dWQ3IxM3ZvSXhqTVVhV0E3WHdFQQ?oc=5",
-  "quelle": "Interesting Engineering",
-  "datum": "2026-12-15",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Eric Trump’s Robotics Company Is in Deep Financial Trouble",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPUzBmck5ZV1dqTGFlSDAzV3ZlNHZmTTZWZ2ZmWE9tS1pTSTJQbjV3bGxpemFvaXdKN21UNTRhOUNfeFV5VVNSNWJ3dWNmZjBTWFlHd0xrX2xNZ3dwZ1gyVXVrSkZMNHZleVN0VXdhamVHNmRYbnZ6d0FQVHZJRU10Q0ltOVhlZlJQVnNkQkZVLWUwR1FoZmc?oc=5",
-  "quelle": "Futurism",
-  "datum": "2026-12-15",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Robots Fail All The Time. This Startup Just Raised $6 Million To Monetize That",
-  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORjdDOHRTR1k5WTg3Q0RxOVBXbElQOTVfQUhEOGMtdGFtVGMzaGZ0azhOUm5xWnc4b3BWSi15Nkx5OFJucmdEZEFyUjVmWV9wYlRoQTFxVWM2ZjFDc05HRnd5eG5TTGl6NE92UzU4c3M1U19OMUVMNG8zU1R5NEVZaTB0Q0IwQnUtVGZEU05wUVVrMXJTOHR3cFUtQWE1S3hHZmY3UEExMjI4VkVObFhNakZVdDdQTXVGOEoweENOTExFdnpzZjd0Mkh3?oc=5",
-  "quelle": "Forbes",
-  "datum": "2026-12-15",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Baufirma testet humanoiden Roboter",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnVCLUtLckxISHRnQ05RZHdOWFZhRzlhSklIVTdzYkJheWNuWVBlQTFKRWRVdXE5THpjN0tScmptdlhDLTh5YVk1NEdyaEltMHdVTEd6NW9vUzAta1hJb3BVNGpqOUtkVTh2NFFKc3h2anZ5MWstODM5NTBHVmROSWZYY2RMY0ticUZjck5PRXhSUXFoemI1VjVtMUNYR1NwdzZvVzZja0U5OVJhUm9qRTh30gGwAUFVX3lxTE5Sck8xd0gyTktWSGJSTS1EaWdqYV9tR1I0X1pYRG1jdVlPdE9EME5oTEl0S3RCQkRyZGdWVzdIOWJfRndwdlhaam5faFloLXl6UTVPdUthU21za0xaMlV3elV5eVZ3bTFid0RNek9LVm01WlRTbmhCZGk0LUZhNV9IOHh6VzI4UlVIQmk2VUY3M2Y5R0dGMHpXQ0VMSXdhcDh6U0lGQUtQcnltZWV0NGhO?oc=5",
-  "quelle": "WDR",
-  "datum": "2026-12-15",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "xpeng-iron",
+  "lat": 23.13,
+  "lon": 113.26,
+  "ort": "Guangzhou, China"
  },
  {
   "titel": "Toborlife AI brings full body teleoperation to the Unitree H2 and H2 Plus, allowing researchers to train robots in days",
-  "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPR2QzSHI2akpIWWRlcTZhdGV2Y29RNDF3SENUWlBkNzFENmU0OEI0WEV4YWUyRFRVcXQxMzJQWkhsbFNjSWhCZlkzeUJVN0E4UlpqVWJab1BXMzhVU0pBbFRVVWREOWF6MFNQMmZvbGgtRV9hRm15ZmllVVVZZnBva0tlZ1lXRmtkWWFSQnJnVWRuMFViSElvMzVyc05OR1lYZWYwN2dEejdjaEo5YUUzU2drdVZGSjJhTkdHc2NRc2VIaXJ6MmRleWJkSWIzSHB1bzZJOXR3V1VYaUJDNWpZMXNCYTJUdlRrLU1mMEczV1FneVQ4aS0zOEx3TVQxS1lN?oc=5",
-  "quelle": "Milwaukee Journal Sentinel",
+  "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPY01XeXl1SFk5dlZPWUVvMEZaMlZieUlsUE9sVnowT2NkeFR1ZWE1NUlQdFptRXhZMUNBNWZDb01IaGJUcXhRSVdGMUNldWgtMzRfeUdHR1BVbzBESE9BQ25oVXhMWGtqS0MwWjE3RDJheGRHU215elpMOVdTYVAwSmVleXZTT1ZmZm9wQXhLVzZoMUZXNzFpa2NneVJkM2FqS1RkZjlYMy1Damc1QTdFaGMwQ3Vic1FZOG5UeEJaLXpBYVFSNnBrd2MyblJKWDduQXpvbEF5MnFIZjhnOHR1MGM4N01fVDFXR1RBcVNCdWJ3OGNHR3FiY0pYdThtTzVBcW1NQ3FiT2VXT05xMXc?oc=5",
+  "quelle": "Daytona Beach News-Journal",
   "datum": "2026-12-14",
   "sprache": "en",
   "feed": "Roboter-Suche",
@@ -2435,18 +3107,6 @@ window.ROBOT_NEWS = [
   "lat": 30.21,
   "lon": 120.21,
   "ort": "Hangzhou, China"
- },
- {
-  "titel": "Weekly Recap: XPeng revenue rose 19.1% and plans IRON robot production in 2027",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbDJ3WDdoellaelN0a1I1RGluT3NQNzFDT2RZeC1DeFhnbUtxOW1mTHNYWlkwQ0JleThVX1d2d1hqcnp2MW9yQVc2ekpfVE9xRzdHQndobzFUSWVnZWFpX1kxOTJOaUtOalFYdVRDQm9hUkx5QWpERVZySkVHektiUl9oaVVsbERtcFVnemd6ODJFeC1abVFlMU92NVBTVjZVQmVmZnV1eHJjelNEQnVOa0pSOGctWVIwMlhscHRITWR3S0x6a1piMVI4aGlvNzYzVmNZdA?oc=5",
-  "quelle": "TradingView",
-  "datum": "2026-12-14",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "xpeng-iron",
-  "lat": 23.13,
-  "lon": 113.26,
-  "ort": "Guangzhou, China"
  },
  {
   "titel": "Galbot Unveils Full-Sized Bipedal Humanoid Robot",
@@ -2461,88 +3121,28 @@ window.ROBOT_NEWS = [
   "ort": "Peking, China"
  },
  {
-  "titel": "Call for robot holiday videos 2026",
-  "link": "https://robohub.org/call-for-robot-holiday-videos-2026/",
-  "quelle": "Robohub",
+  "titel": "CyberHero Brings EngineAI's New Robotic Sports Technology to Life",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZGRPZC1weGhlR2FIelJBemZMNC13eHNVRGViZHNsYkpUWWlYLTIyakE2REdjV2Fqem4xM3hYa2FVeXRCWElvNUl5Ui1URWRGSTVJNDRuYWU1RkpCOGhNTTNjVDEwYng4M0NQdVFjZWRhSVBxZm5wbTA1alZhVDZ4Q2xEazN3TnpNSkc0YmptYkRlTDBMbUtkWmZoamE3V09FNlYtOTRpYVY?oc=5",
+  "quelle": "Yahoo Finance",
   "datum": "2026-12-14",
-  "sprache": "en",
-  "feed": "Robohub"
- },
- {
-  "titel": "Tiny wires that outperform copper could revolutionize computer chips",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-12-14",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "MIT: Roboter navigiert ohne GPS mittels geografischer Kartierung",
-  "link": "https://www.heise.de/news/MIT-Roboter-navigiert-ohne-GPS-mittels-geografischer-Kartierung-11559702.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-12-14",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Humanoide Roboter: So arbeitet der I-Bot 2.0 bei PIA Automation in Amberg",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbEhVQmdLbU5GTWFfQ0U2YWZ3RjM0VVFqQ3RwMlV4UDBHMXFkTUZjM2otU1NoYTZ5emZDbHhpU0NTU1pEbm9MZHJvRUtpaEUzMlpPekZLajNpZW9LeDQ4X2lMSkcyMDBzc0xWYkllWHJaSjNJZDJnRVJEWUJwOEo3Qk9WTFpLaXJELUhYTW9rakVfT25yTy1zM3VIZ2tSNUVX?oc=5",
-  "quelle": "Oberpfalz TV",
-  "datum": "2026-12-14",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoide Robotik in der Industrieautomatisierung",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQldRd0h2Yk1tUVIzdTNUQ0dEZ05YTEx4STRLRWJjRmtJU2d1Vmw0RGdFUUFxaTRKeXYxRG9iRDVYMkRxMV9ZYlFjVUdPa3RBU2E2aDNidEFMSWZqTGpuUjUxU1ZtV1FGaWJGYWZ3NmpObllVQWhwSE9kME5POWNDblV1NmZ4Z1Q3R3BzSDNMZ0lCMFByam92U1NtVUpfdUdYU05kUXFsSU9xdDB5UHRHS0JsYmJocVp0eUhlazJ3?oc=5",
-  "quelle": "MM MaschinenMarkt",
-  "datum": "2026-12-14",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "DNP und ATOM unterzeichnen Absichtserklärung zur Entwicklung japanischer humanoider Roboter",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQlp6OG5wTF9HZ2tnRUVwVUZSX0w2U3E4Ulp2SUpCQXNTdng3MnBlSEN0REFfTzhHblBjRE5RMTh0amRhV0dQcHZkZ2lBU3Ewdy1rVkt5NTFhYkxZREVUNmYxXzROV2g4bzFwckxNRWJNb3o2dk9tYXNZX3QwYUFUcG5QZFQ3Q3JOdzlkT2RhUQ?oc=5",
-  "quelle": "Unite.AI",
-  "datum": "2026-12-14",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Ich war VW-Manager in China – bei Robotern droht uns das nächste E-Auto-Debakel",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOaWlfU2UyVTJaUDlLaUdtMUhEeFVtVWRqMm1tYmNISFY1SnVhWEttdk1DVXRmMXdLV2ZQd2JGQzV6WWVfZ3A1dUlLMldtN0xrbmRFbFA3VzQ5OVI1VXd3cm1oOEJSMjBaTEd2ZGRlXy1NcXNDOFZBQ3htMm83S2gtS2g2T0FKcHBxU2lCQzlZVFFMT0dTMjE5MWttTFByTXR5bXVqUjJWT1BUX19ISkt3MWFFdnBIUnZFUUNENW9tVDRsR3hpWEFkaQ?oc=5",
-  "quelle": "Business Insider Deutschland",
-  "datum": "2026-12-14",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Could Humanoid Robots Help Care for People With Dementia?",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNHYwTWdnMzlNRkRHRFE0QnVOcGRKLVVrUGZQLXZRZHpuSW5aaTFCcEFiZ3hRWW84R1dxeFJKQmtDSUZkM05mY3hwU0dhUlNCY3R4NTUydDJQOGZvWGxTeTBlRTBtVTVPbGEyR2V0UU1VdTM2WkZVdjg2NkpiT3RmVHdQaTdTaXI1cUNz?oc=5",
-  "quelle": "UC Davis",
-  "datum": "2026-12-14",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoid robot fails at house cleaning, Leaves home even messier | The Hill",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTUo4RWkwclB2ZnR5X1dIMG8xRkllNkJuMFhKbWtKYUxxUnpQRmJsdHhjbl9pTFJOSHZGd0pIUWdfdV95NVpVYlFKY0lOcHNyMGNZX1lLdVdaTnFabFJmV21yMXZUOTFGcEVrVVVXU0lhRGF0a0RUVC1ESExWMzR3WFNZanVRQUI3SjN2dzRhRlpWWHdMQzd2U2ZZMTlnZW00MTM1NG1yNXNoc1dKYnh1Z0FWR2VuVExxLUl0dmpPNERRNC1VNGlR0gHMAUFVX3lxTE80a2xlY3dRMHZBTTJLNHdYY3FrNUFPcThfekZrUG13YmhJNTUwTGRPVUVLYXBGcnpQTzRaZzFacGxUYVJVb1VaakVnQXY0ZXFJbVdWNFhYTDMxUEpwaGRHTHZGUGZWRXk5UGpmNGYyYXQycEhyZUI2dW55bXB5TDN3WlBqVFJPbTNDQS1YY1E4ekxxN2txX1Z3dVNZNnZrV3lkRnN3dWZJRjd6ZjJ3WlplcFluS3pYM1Q5cHRVcmZkT0NTZGwzQjJKYWo0OQ?oc=5",
-  "quelle": "NewsNation",
-  "datum": "2026-12-12",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Figure 03 Humanoid Robots Walk the Las Vegas Grand Prix Track and Pit Lane",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMVpabkFIVjlTbDZ4WTFlWmh4aDVnZHFsQWFMNzh3SHI2ZnR0RXVsLWlCT1ZVNzdjZDdZZzZNMzFuNkt2WU9Xd2ZmbnVTdllUdTV0U0RFMTJaVmctdUNIVE5MeHIyQmUxTWY3WTBWWWEzY1JqRWdrS2FObXM?oc=5",
-  "quelle": "TechEBlog -",
-  "datum": "2026-12-11",
   "sprache": "en",
   "feed": "Roboter-Suche",
-  "robotId": "figure-03",
-  "lat": 37.34,
-  "lon": -121.89,
-  "ort": "San Jose, USA"
+  "robotId": "engineai-t800",
+  "lat": 22.55,
+  "lon": 114.05,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Weekly Recap: XPeng revenue rose 19.1% and plans IRON robot production in 2027",
+  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbDJ3WDdoellaelN0a1I1RGluT3NQNzFDT2RZeC1DeFhnbUtxOW1mTHNYWlkwQ0JleThVX1d2d1hqcnp2MW9yQVc2ekpfVE9xRzdHQndobzFUSWVnZWFpX1kxOTJOaUtOalFYdVRDQm9hUkx5QWpERVZySkVHektiUl9oaVVsbERtcFVnemd6ODJFeC1abVFlMU92NVBTVjZVQmVmZnV1eHJjelNEQnVOa0pSOGctWVIwMlhscHRITWR3S0x6a1piMVI4aGlvNzYzVmNZdA?oc=5",
+  "quelle": "TradingView",
+  "datum": "2026-12-14",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "xpeng-iron",
+  "lat": 23.13,
+  "lon": 113.26,
+  "ort": "Guangzhou, China"
  },
  {
   "titel": "Agibot Robots Start \"Working\" at Lingyi Factory",
@@ -2555,18 +3155,6 @@ window.ROBOT_NEWS = [
   "lat": 31.22,
   "lon": 121.54,
   "ort": "Shanghai, China"
- },
- {
-  "titel": "XPeng opens a Hong Kong R&D center it aims to make its largest outside the mainland, dedicated to humanoid robots and world models",
-  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSTlSSkZNRUNPYXQwUWt0cHBMcFVqUHV1UmVsQ3JjNlI1OUJSNUhFWW1fUFAzaDU1TVZhRGdPT0JYUGJHRVJNRE5FVlZocXNVNGR3amJLQTQ4Q1oxaDFwRVFqRHBBOWV3Tk41UWtlWGdHLVFNQ3lHT0Fic3UwZ29sQ3hBNU52enNhQ19fb3ZsUElxRGpTS0lBbXhPUExaX1duQkpGXzZxSVA1RktpUHV0b3BUZlhtSzBicnlSRUEtUy15Q2k3VFQtUFJYQ0JaeGd5R0NZVURNempCcVFZeExsN3JvQjRUOXlCLTdydkFnbmkyckJPVFE?oc=5",
-  "quelle": "GlobalChinaEV",
-  "datum": "2026-12-11",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "xpeng-iron",
-  "lat": 23.13,
-  "lon": 113.26,
-  "ort": "Guangzhou, China"
  },
  {
   "titel": "Galbot's Wang He: To Be the \"Chain Leader\" in the Robotics Industry",
@@ -2593,7 +3181,19 @@ window.ROBOT_NEWS = [
   "ort": "Oshino (Yamanashi), Japan"
  },
  {
-  "titel": "US Air Force Taps Digit Humanoid Robot in $2M Deal to Cut Aircraft Inspection Time",
+  "titel": "Medtronic to fold Hugo, Sentire robots into one surgical platform",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNREJSTGJMWTdUV2g5TWdYTU94YmVGbU0yQjJTRGhRaUxiblpfYjl2Qm5VYlZBODBEREZsNVpYWUIyUlBUd01kd2JROGdHaF9FN2U0V1FyTHdNQzlmRTFvM2lVTmIxZUx3UEpHNUFkRWNKakJCS081NWtkUnRDUU1oNkdQNzhCYWFNN2dVZU5Vd0E4MHhKLTgw?oc=5",
+  "quelle": "MassDevice",
+  "datum": "2026-12-11",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "medtronic-hugo",
+  "lat": 41.39,
+  "lon": -72.86,
+  "ort": "North Haven, USA"
+ },
+ {
+  "titel": "US Air Force Awards $2 Million Deal for Agility's Digit Humanoid Robot to Cut Aircraft Inspection Times by Up to 50%",
   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMmYyVExmdlFOdU9GZ1NxV01rTUVYRm1Fc1dVNGdudEg1bTRfSHV2aXVoeVdQXzZpNmxjMmMtVUN0dkZPbmJaczlndmZzM1ZVN3pDZGxzMmloN3AzZmRCTy01ZGt3UWpUbnpzRTBsRmptcUZ6T0s2UUUtbXg4ZWNMTEFITEg3U3FqMmoweU5td01VRE5ZckZsNGJoM2ctWFozQ2c?oc=5",
   "quelle": "Military.com",
   "datum": "2026-12-11",
@@ -2605,107 +3205,11 @@ window.ROBOT_NEWS = [
   "ort": "Salem, USA"
  },
  {
-  "titel": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
-  "link": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
-  "quelle": "IEEE Spectrum",
+  "titel": "Figure 03 Humanoid Robots Walk the Las Vegas Grand Prix Track and Pit Lane",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JMVpabkFIVjlTbDZ4WTFlWmh4aDVnZHFsQWFMNzh3SHI2ZnR0RXVsLWlCT1ZVNzdjZDdZZzZNMzFuNkt2WU9Xd2ZmbnVTdllUdTV0U0RFMTJaVmctdUNIVE5MeHIyQmUxTWY3WTBWWWEzY1JqRWdrS2FObXM?oc=5",
+  "quelle": "TechEBlog -",
   "datum": "2026-12-11",
   "sprache": "en",
-  "feed": "IEEE Spectrum"
- },
- {
-  "titel": "Robot Talk Episode 174 – Resilient aquatic robots, with Nina Mahmoudian",
-  "link": "https://robohub.org/robot-talk-episode-174-resilient-aquatic-robots-with-nina-mahmoudian/",
-  "quelle": "Robohub",
-  "datum": "2026-12-11",
-  "sprache": "en",
-  "feed": "Robohub"
- },
- {
-  "titel": "AI beats humans at creative writing but has one surprising weakness",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-12-11",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "This metal normally needs 1,800°F to restructure. Researchers did it at room temperature",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261209060230.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-12-11",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "Our Favorite Robot Vacuum Maker Just Teased a Humanoid Robot Helper That Looks Like Eve From WALL-E",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQLXp2aUNNUHpvVXNiSmwtRE1lWlNyLVRyU3VaRmRIVXZhTUxlREtHTDFST2Y4cEU2V2YxYlNLMGdpMm5LYzFBREdsQTFMY2pwXzdmeWVkeVh2MktmZkZGN2FncWppV2pTVWYzZkRCekpKa1ZOVDlRaDk0a1k3X1RXbVJSYw?oc=5",
-  "quelle": "CNET",
-  "datum": "2026-12-11",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "China shows armed humanoid robots: Are these the soldiers of tomorrow?",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZUFkc0ZlQUl4bTA2bkVmb3g2UGN0X1dDRzJYSEI3Y0E0d3FEbnlNLU5NazlJUGd6OFg1RHQ1RV9QeG1kVlFmbDYwc3V2NURwekJINzNwTFlxM2dHRllMQkFlalFsemxlZ3pVZVNNOUdfdURaTlpXOWpYendxNlZ1Z1NPemd6TzZtbkR4TjNEVnE4Q3ZUeHRZR1dLX3BGclQ0Z3B5ZF93VHVra0FyM3g40gG0AUFVX3lxTE5BWm9Ldkl3NVdYcmdqM09weW5pVnBHRk9Dc1J2c3d6WGd1ZThXX1ZrdFBLS29NaGQwNnk0NGJSVmVzQ29xQm1OMDNpaVJ3ZmVocUtTckY3SV9nWGNkTXhJZHZGLUd6SEZ3bjEzRGFSNWNYb2dWOVdRa19ESTN5LUR0Z0NPNjJXTWIyR1puTVNyVnlfMExKalc3aFh1am1QcWtFLVZFS3dYZ1IxODJ3SVdtRW5vaw?oc=5",
-  "quelle": "Al Jazeera",
-  "datum": "2026-12-11",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Potential deployment of humanoid robots to Gaza prompts concerns",
-  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE91ckYtT0dGMy1ocVBMVGlfMDZXWUYwVXR0TklEUWdhcld4M2FmY0Zpb3pJR3FhZU5GZVEwLVlJZndwVTFDY2dtQ2dwNGZjVDlfckNlZ3E0WWVNeE54WnAxNk5mTEJEcXUzSC0zaUtLUXhDSmhYd0NRV29iOXVhR1nSAYQBQVVfeXFMUEl1QzBnQ3BmODl5OS1kcHZ1UmVEWkZwQzJEWE5LcTZ4VVdnUndEOVlPRDNxWW10QVpJdWYzeUx3RFA4OF9nRDBod1lDbGozV2FzdWthclJZTksxZE81RURzYVpnMnJuVGN3clZENGI3OHJqTk56X1R4dWJDc3ZYb0xPWVVt?oc=5",
-  "quelle": "NewsNation",
-  "datum": "2026-12-11",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoid robot soldier wows China air show, but combat use may be years away",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUTJPRGRGaF95cC1IRnJZT2lkNUVqeUdMUEJVODhJVHR4aXFEOTJfLXpsUVptVWNIWWUyUmxvcUQ3R2J3X3ltelFJVzVVenF4MnJ6LTRvQ3U2WlZKOHp6TkNwM3dBVnFjQXVjWWM0Z2lTbFByRnVIck1mb2FlSU03RlFTTExPa3k2VDNzZUVGcU9iWDhFcWZLY0FVY0d6dTlzM1k5bkxzZkp3VFpNR25RS3VR?oc=5",
-  "quelle": "CSET | Center for Security and Emerging Technology",
-  "datum": "2026-12-11",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Beijing Moves to Bar Humanoid Robots From Stealing Hearts",
-  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNNThLekZVN19DSW5yT2JSM1BnVl85Y3dQTHA3LXpXYUVrTGNCaDd5OU1RdmpyWXhFRWRteUN0Uzd6NWRZUDl4Rmd3VlFVQ2lPTTRGeUxMY3RwT3VkYTl5b0RzdzZ0c0piUlNzSXZVcTFUZUtyTlZPRXVUZWpkLWo1OGEzdlZoTVJyMDQwU2RKZWNxNDhobWhuVVR3SW1MMEEzSnh3SHYzckJSU1Q4akhXQlFMNXRJdjEzU2s4VEttQXJKckFFQ1Jr?oc=5",
-  "quelle": "Bloomberg.com",
-  "datum": "2026-12-11",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Robot hired to clean business reporter’s house makes it ‘messier’",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44NXdGeVdEWk4tUGw2VDNabExLbjZzZExwVGtrS2JYa0VSLWxTQVpEeVJJS2VrTURxd1MyLWtnb0o1Zy1ucnFSX2dwbHAtN3ZsUVNXeTBxdEZFQUtha0l2THBRTnRHcWVQUGNWdjc5YlF5a29nYTRoNtIBfkFVX3lxTE50LURreUM0b1lxSm9pLUJGTl9Ubkg3QkpWZm5icHZFRE5kX1lXTVRXSHNJblVFYkhWeXkwRlY3al9wcFZaVExHRlRmc1psUmtfVjdTMXhCRXVtOWFuYTh0VncwajdCdEllcnhNRjhmejkyRTRGZUJUVENyMjhCUQ?oc=5",
-  "quelle": "NewsNation",
-  "datum": "2026-12-11",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Eric Trump-backed startup explores sending humanoid robots to Gaza",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOeWxwV0tUYnJob1ExdjNoaWJ3bTM1UkowaXFxdDRZNzBMb3cxUFNNcTd1b3Q1NDY5VC13TmRjQTZYZDNvbFBiS1gtMHhlT3g1OGtLZWs4VWtSdnlob2ttSTVqTkFTUUhiY0F6V1hVcHVTT0xWVFNMcDZJOTR2cTlQU2N4S09oVmw4Q3FhQ2RGNHhaNzZ3ZjlfZEd6MVpEWF9QYW9CNWNGbHU?oc=5",
-  "quelle": "Audacy",
-  "datum": "2026-12-11",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "What Is Mecka? How a Startup Is Teaching Robots to Learn from Humans",
-  "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQM0FKZ2JfQWFqV2JUSFZLcUwtbmw3dTBSWVAwQmZxTXl5MmhEbGJBbkMzVlVfNGZoTlFYZVJMSUhaNVBiX2VZU2wxRmEwMThHTUxFajRKcmYzLUFPQ3JSMkJNUGx0Z194M0lrN3p6eFl1czhhMl8tdUFuUk42RDZ6QlNSX2VhWkc5ekZBbldjNkJCVFRlbnVOdTFKbG1raEJoRV9WOHlzVktoQTZ3cEhVaW5rWVdzTVl3U3NBRGJlamNxdw?oc=5",
-  "quelle": "Convergence Now",
-  "datum": "2026-12-11",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Figure 03 beim Las Vegas Grand Prix: Roboter treffen Formel 1",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVV82al9VZEFyc0hiNFh3S1UzRDRRTTk2eGFXOUMweVktRmJWV2RBdWpzUEd5RGF1X29GeVBKRjllWXhGR0t5QXVuaXpQel9rUzl2MFlvWVFyWUFZQUpTSDhFMmFOc2VQNmlhOUNCZ1ZLMllTOU9Ob2xZbjdWbml1Snk4aDhNV1YydmdJaHFhRQ?oc=5",
-  "quelle": "Tuningblog",
-  "datum": "2026-12-10",
-  "sprache": "de",
   "feed": "Roboter-Suche",
   "robotId": "figure-03",
   "lat": 37.34,
@@ -2713,10 +3217,10 @@ window.ROBOT_NEWS = [
   "ort": "San Jose, USA"
  },
  {
-  "titel": "Xpeng establishes Hong Kong R&D center to expand global robotics and physical AI push",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLTBkbTlIV3Z5RjVIZGJIUm1vc3hwQ3BULXA0RlVvaGlFMGZnMjhNaWZ0Z2s0SUtPUkdZdHpJem1UeUhtXzNYSmRKdnN6dEE5OFR6TW1FQy1vOC1HRE9hQ2VZWUNXZWh3M1Z1RlVmc1Y3b2dyYTJSLUNsbTd4dzZOV0VUZFg4NW1wVHNBUA?oc=5",
-  "quelle": "CnEVPost",
-  "datum": "2026-12-10",
+  "titel": "XPeng opens a Hong Kong R&D center it aims to make its largest outside the mainland, dedicated to humanoid robots and world models",
+  "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPSTlSSkZNRUNPYXQwUWt0cHBMcFVqUHV1UmVsQ3JjNlI1OUJSNUhFWW1fUFAzaDU1TVZhRGdPT0JYUGJHRVJNRE5FVlZocXNVNGR3amJLQTQ4Q1oxaDFwRVFqRHBBOWV3Tk41UWtlWGdHLVFNQ3lHT0Fic3UwZ29sQ3hBNU52enNhQ19fb3ZsUElxRGpTS0lBbXhPUExaX1duQkpGXzZxSVA1RktpUHV0b3BUZlhtSzBicnlSRUEtUy15Q2k3VFQtUFJYQ0JaeGd5R0NZVURNempCcVFZeExsN3JvQjRUOXlCLTdydkFnbmkyckJPVFE?oc=5",
+  "quelle": "GlobalChinaEV",
+  "datum": "2026-12-11",
   "sprache": "en",
   "feed": "Roboter-Suche",
   "robotId": "xpeng-iron",
@@ -2749,20 +3253,8 @@ window.ROBOT_NEWS = [
   "ort": "Peking, China"
  },
  {
-  "titel": "China's Galbot unveils full-stack AstraBrain upgrade; founder Wang He says embodied AI's \"ChatGPT moment\" will arrive in 2028",
-  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DSm83S2pyTUNRLU00TDNKZWw5RDVNdTNWc3JKZ1ZEcDg4OVB0NUVfNXJUdUY5ODRPNnNOMWFKQ3BWcHRvWWxjN2dnZklJNHlkdDJKTGZXbTAwVENseGxId1pEVEVCWElsanJXUmtBNkV3SWVjU1E?oc=5",
-  "quelle": "BigGo Finance",
-  "datum": "2026-12-10",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "galbot-g1",
-  "lat": 39.98,
-  "lon": 116.31,
-  "ort": "Peking, China"
- },
- {
-  "titel": "Chinese robotics company Galbot showcases six ET1 humanoid robots performing synchronised dance",
-  "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBib1pPUVFtMkxSU3p6Q01KMnR0bzNxaE9pTE8tN2YzekJCVzdxQTVLd2tMaUdwRFlmSFhudjVETURlUWRXd3lVcVhJWHdadm14YkkxUlFHVGpaYS1kMy1fNnZGLWNDR0g3MGFaYWRnOA?oc=5",
+  "titel": "Chinese robotics company Galbot showcases six ET1 humanoid robots performing a synchronized dance.",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9kODcxam5xdndaalhPYk5OWVFtQ0I4YTJNU0hJUWdFVUJCUDB4OGtwQ0xxZFZ4MDExNE5KSGphYUh1cUVLU0NWRTllZk9EM043QW5xM3REeFYzNXhobTNqczVmVnpwNk55WFE?oc=5",
   "quelle": "TechRitual",
   "datum": "2026-12-10",
   "sprache": "en",
@@ -2797,76 +3289,40 @@ window.ROBOT_NEWS = [
   "ort": "Odense, Dänemark"
  },
  {
-  "titel": "The next big weight-loss drug is already raising unexpected safety questions",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-12-10",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261209015451.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-12-10",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "Ferngesteuerte wasserhydraulische Roboterhand kommt ohne Elektronik aus",
-  "link": "https://www.heise.de/news/Ohne-Elektronik-Forscher-fernsteuern-Roboterhand-ueber-Wasserschlaeuche-11555670.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
+  "titel": "Figure 03 beim Las Vegas Grand Prix: Roboter treffen Formel 1",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVV82al9VZEFyc0hiNFh3S1UzRDRRTTk2eGFXOUMweVktRmJWV2RBdWpzUEd5RGF1X29GeVBKRjllWXhGR0t5QXVuaXpQel9rUzl2MFlvWVFyWUFZQUpTSDhFMmFOc2VQNmlhOUNCZ1ZLMllTOU9Ob2xZbjdWbml1Snk4aDhNV1YydmdJaHFhRQ?oc=5",
+  "quelle": "Tuningblog",
   "datum": "2026-12-10",
   "sprache": "de",
-  "feed": "heise Thema Roboter"
+  "feed": "Roboter-Suche",
+  "robotId": "figure-03",
+  "lat": 37.34,
+  "lon": -121.89,
+  "ort": "San Jose, USA"
  },
  {
-  "titel": "Teradyne Robotics sues China’s Dobot over cobot patents",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMkVoSjZydHpTazhzTkM0aWFuTmgyQkF4dXpGd2FHeU5SelRtc0RQLWR5MGtvNWlpOTBSWEpnbzEtT1BlZFFIdHBvN0JfbmNMRHF1WHpVVnU4NkRJZmFxRVgzeWN5Ymc4Q3ZibDcwWjBjMWxDZEZoSVZrUkJDZEhZMU04N2s3R2FSUWs2ZU5HOA?oc=5",
-  "quelle": "The Robot Report",
+  "titel": "Xpeng establishes Hong Kong R&D center to expand global robotics and physical AI push",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLTBkbTlIV3Z5RjVIZGJIUm1vc3hwQ3BULXA0RlVvaGlFMGZnMjhNaWZ0Z2s0SUtPUkdZdHpJem1UeUhtXzNYSmRKdnN6dEE5OFR6TW1FQy1vOC1HRE9hQ2VZWUNXZWh3M1Z1RlVmc1Y3b2dyYTJSLUNsbTd4dzZOV0VUZFg4NW1wVHNBUA?oc=5",
+  "quelle": "CnEVPost",
   "datum": "2026-12-10",
   "sprache": "en",
-  "feed": "The Robot Report"
+  "feed": "Roboter-Suche",
+  "robotId": "xpeng-iron",
+  "lat": 23.13,
+  "lon": 113.26,
+  "ort": "Guangzhou, China"
  },
  {
-  "titel": "Menschenähnliche Roboter: Mehr Hype als tatsächliche Erfolgsgeschichte?",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUERWai1TVWN2U2J3M3BiaUpTVVVDQ2Y2SElPZVBORVVpRUhvYmE0YnJCd0JiUDB5eWhpUVh2a2tlMG9KZ0loVzBobjVmOWhhZUp2WVc5bzVKb25iaUFOUzZYNF9mV3VObUZLMy1mRlRWbEtRaXJVdEtMTXlFbkd2Q1hxOEtyY2hKeUJIOHljbXlJejZOYXVKdXE3LWVVdmRfVnJIdTNoRVpiWi05M0s4cXA3VGg0cWM5VDd6bw?oc=5",
-  "quelle": "SWR",
-  "datum": "2026-12-10",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Kontraktlogistiker treiben humanoide Robotik voran",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdDN1THc1aGo4VjdsTnUzYzhyUW9KUzhXZnMxc0d1YVRVemxPWDRtMlJXU2tqd2s5UlFqNWJYaGpoLUV3emJaYkY4T1JsM21BS250Tk95b0FiMk1NVjlBczV1ZUxIbkFlTWhTMHZyaHZYeXVKdmo3eGxva3ozdndmS3k4dWxsMkJCcmRydWt4T2pjRW1YdnVKdWl4MFd0Sk0?oc=5",
-  "quelle": "Automationspraxis",
-  "datum": "2026-12-10",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Black Forest Labs buys Zurich's mimic in Europe's largest robotics-startup deal, taking its image AI onto the factory floor",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOYjlhR1NCdGhUM1psR1dQTWpuckJEcVFoOXQ2OVl6VmZsNjhOTG51Rl83cTl2TWM2SmNZZlBIS0piZndwQ1lLM29uZ1Q0SUJBTlZmVmlpYnhGeHFEYXZ1TzhfOG5mUHpFU2hoSHVvYzZBNThab2dTM2NSWHlKLVVRUFRfb21xS3hfMXU0eV9iSmt4bzViYnd1YTRMTmsxX2VaV2RJUWctNA?oc=5",
-  "quelle": "Dealroom",
+  "titel": "China's Galbot unveils full-stack AstraBrain upgrade; founder Wang He says embodied AI's \"ChatGPT moment\" will arrive in 2028",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1DSm83S2pyTUNRLU00TDNKZWw5RDVNdTNWc3JKZ1ZEcDg4OVB0NUVfNXJUdUY5ODRPNnNOMWFKQ3BWcHRvWWxjN2dnZklJNHlkdDJKTGZXbTAwVENseGxId1pEVEVCWElsanJXUmtBNkV3SWVjU1E?oc=5",
+  "quelle": "BigGo Finance",
   "datum": "2026-12-10",
   "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Black Forest Labs Buys Robotics Startup Mimic in Nine-Figure Deal",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5xTDYxUEM0SDUxQWVhZGVVeUpTODhiVkpBUlhLaFZxTGszdldZZjI4Nm5iQm1pWHZlWWJTUjR2OUswRGdScmJOTXdZZE1pUFhOdVZnSVVtZklvczdvX2MwcUJFUDZIZTJNY1E5SUZrM2ZhWHM5?oc=5",
-  "quelle": "www.trendingtopics.eu",
-  "datum": "2026-12-10",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Black Forest Labs buys Zurich robot-learning startup mimic robotics",
-  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS2ZXU2gyRmpGZnJ0WFFaNVR6TnM1TFhYaEs3clJhbDRTOTBiWm9PZTR3dHY3cmp5dGxGWHJGWWYxRG5kTFg3bHNLd0RSVnhmdjU1LVRYWGltZ1BnSDV2N05yVXlxN3VXUjN4ejNqUjFxR3ZHUlFIQ2wwTzZPNmtoR1RZYVFTMzJ2X1g4TjNPVDFGZw?oc=5",
-  "quelle": "MLQ.ai",
-  "datum": "2026-12-10",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "galbot-g1",
+  "lat": 39.98,
+  "lon": 116.31,
+  "ort": "Peking, China"
  },
  {
   "titel": "AgiBot Robots Enter Chip Packaging and Testing Factory as \"Full-Time Workers\"",
@@ -2893,68 +3349,28 @@ window.ROBOT_NEWS = [
   "ort": "Shanghai, China"
  },
  {
-  "titel": "Can you lend me a hand? Researchers are developing wearable robotic limbs",
-  "link": "https://robohub.org/can-you-lend-me-a-hand-researchers-are-developing-wearable-robotic-limbs/",
-  "quelle": "Robohub",
+  "titel": "Galbot Unveils AstraBrain Embodied Stack and a Next-Generation Full-Size Humanoid",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TOFYyR1pOdGxlV19URDNjWmVHTnhXQ0M3QW55dzRDWUMyR2VNUWdMUTR2X2NZUGFYajlKd0w2MzlQV1lkMWo2NVJhLUl2S1NuZUdIRHFHZ01vajNHajhnMVlrSGN0NWxWbnN6VWVVWnpzUlBMVHduRlBDTQ?oc=5",
+  "quelle": "Pandaily",
   "datum": "2026-12-09",
   "sprache": "en",
-  "feed": "Robohub"
+  "feed": "Roboter-Suche",
+  "robotId": "galbot-g1",
+  "lat": 39.98,
+  "lon": 116.31,
+  "ort": "Peking, China"
  },
  {
-  "titel": "Paket per Roboter: Amazon testet Zustellung bis an die Haustür",
-  "link": "https://www.heise.de/news/Amazon-testet-treppensteigende-Lieferroboter-11554391.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-12-09",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Inside Neuralink’s brain-controlled robot arm",
-  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONjFwa2V6SjJ4c1E3enMyNnZ6amtpZnByTGpmZFZQSmhPZkVyYmNhQjRwWEttVk9WNGFGM2FJN25SVkxnTF9qM3B2dTZTQTFqeFk0UXhRWldyZktfMV9TcGlNYjFCSnNuVTdRTGxXa3FjSXItOGF2eTRzMDRkQ0lQQ0RB?oc=5",
-  "quelle": "The Robot Report",
+  "titel": "Lifeward Secures Expedited UnitedHealthcare Medicare Advantage Approval for ReWalk 7 Robotic Exoskeleton, Advancing Reimbursement Momentum",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcVpEZnRkN1hJLVN5ZVZad2hPT05KbkJ6WkxkZTJLMzItOG1CeDZndUZLaUZxYlpiUXpoSWJQeExoSUZ0MkFDS0hkNV8wLU91NTZKUk4wZXNGV0tsQ2wyVG9WWkFyejROdjE3SjFhQ1d5X2dIWGFIVkxxSkxybUxVdWU5bGVQME1iT2Z2dzRCcU42dUJ3VHRqdjRGWlE4UEttbE8wdHlsRVdhdkRlYmpNN0cycw?oc=5",
+  "quelle": "Yahoo Finance",
   "datum": "2026-12-09",
   "sprache": "en",
-  "feed": "The Robot Report"
- },
- {
-  "titel": "Chancen und Grenzen humanoider Roboter in der Intralogistik",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOHpxdFVsdFlYRG9LOTdoOHpHLVNXSzJrWVBzZjFHVG1xSDl2NzRONjFSV1BGb0xzWUZmRnFGWUU0eDF2RG1JWk1DM1V1cTMzX2dCSGdQNWVoRnZjMTJXb0d6Y3ozc2NQMHA5WGlZOHpaaDhETlpRbkNldldpdXZvMFNUZGY?oc=5",
-  "quelle": "Kloepfel Consulting",
-  "datum": "2026-12-09",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Loxxess: Humanoide Roboter für Kontraktlogistik",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNWtOUURsWkZxU0taNDNtYnNxNUhWZjdUdkFXY09TaHBLNUNKWjVma2p3bWN4LWJKdWsyTWx4ZHM5VnBhZmYzeEdFOVJsUnppb2UtSEdpYy1jWTVGRURpUGpKS2YyckV1bkY0MktMVWtYR3h5dTZOc18zQlQxcV9wSTFsRGxadXRNa3lrODN5WXg1OFdzWXRB?oc=5",
-  "quelle": "TRANSPORT - die Zeitung für den Güterverkehr",
-  "datum": "2026-12-09",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoide Roboter und klassische Lagerautomation: Zwei Ansätze im Vergleich, Cosys Ident GmbH, Story",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZW1QZDFOM2tmWklST054OFRyWjRpVkdsX3lrLU1NbnBNWTd3UElYNEtkczk4bjB5WGJHQlBOQ0xxLXhxOTZzWmZLSmNnTWxGR0ExaWhGcDRXbFlISzdNQ3V4bUxrd1VXOFd5WURkWk9HaTFIdC1xMDZKRWVqU1VvX2tPOEVDRS1vVU5wYk52eTBVWVJWdTVUQWozVjRDMlRucGdxeGxnQ1ZTTEgxU3lWZWl3OEwtUVhwWDJjUVJzVC1ENUVDY2ZhUm5wRTJTTHVQd1JDNklBRV9iT3JDZDI4?oc=5",
-  "quelle": "PresseBox",
-  "datum": "2026-12-09",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoid robots have achieved a surgical first — what comes next?",
-  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8yOVlIQjFITjYzVDN4Z3FfaG9kYjlXMXBpT1FrdW9OTE5sVTVzZ290eGdSczdxemZadUZ2RGNIV3hHVVJTRnN1ZS1rS2tYUEpialBGYTliQWFkazdMQTJF?oc=5",
-  "quelle": "Nature",
-  "datum": "2026-12-09",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Anthropic robots — AI Startup Hints at In-House Hardware Development",
-  "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9YaDhEMGlWTmtvOWZJMXVVcTFIWjJSaGpJTTVqODFDejZ3SEZESWg1ZjgtSW41aFJBZXlmc2pHekFRX3kyUTVhZWoxc1hTQzRwOWExTEJrTU1FQUpwdUdpeFM4RUdRdW9iTGVlMHFod1lMZw?oc=5",
-  "quelle": "The Korea Daily",
-  "datum": "2026-12-09",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "lifeward-rewalk-7",
+  "lat": 32.66,
+  "lon": 35.11,
+  "ort": "Jokneam Illit, Israel"
  },
  {
   "titel": "Stretch-Roboter von Boston Dynamics konnten 50 Millionen Kartons autonom entladen",
@@ -2969,92 +3385,16 @@ window.ROBOT_NEWS = [
   "ort": "Waltham, USA"
  },
  {
-  "titel": "Russia Wants to Protect Its Data Centers From Drone Attacks",
-  "link": "https://spectrum.ieee.org/russian-data-centers-drone-attacks",
-  "quelle": "IEEE Spectrum",
-  "datum": "2026-12-08",
+  "titel": "With Hugo on a roll, Medtronic’s robotics GM offers lessons from the launch",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaVpvLUtTcUxXd2l3QUtnZTJGNHdHSEFTa0VWaU1FLVdPYnItOUw3b2lqSE8yV0NDRzh6Q2t4eHJsRHY0a2JuN0RIT3BjdnJoTUhZZV83VFpOT2lBWnV4d1BUcTZhZWZmR3VXUFBpWkNLV1pmRTJaWkZUYWZVOUlZQkZfZTQ5T2dTNDBTc1ZGZw?oc=5",
+  "quelle": "Medical Design & Outsourcing",
+  "datum": "2026-12-07",
   "sprache": "en",
-  "feed": "IEEE Spectrum"
- },
- {
-  "titel": "AI reveals a hidden weakness in the deadliest form of brain cancer",
-  "link": "https://www.sciencedaily.com/releases/2026/12/261202080923.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-12-08",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "Basketball: Humanoide Roboter treffen den Korb 50-mal in Folge",
-  "link": "https://www.heise.de/news/Basketball-Humanoide-Roboter-treffen-den-Korb-50-mal-in-Folge-11553077.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-12-08",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Roboterschiff Armada 86-05 sucht nach Wrack von Flug MH370",
-  "link": "https://www.heise.de/news/Flug-MH370-Suche-nach-ueber-zwoelf-Jahre-verschollenem-Flugzeug-geht-weiter-11552472.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-12-08",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Burro’s mobile robots finding new fields of work",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQclZnWUMzcEtwRnI1VGZlQ2hwb1NZb19xZWczVWlxcTV0RHFBOU1LQTl4bEctRV9RZW1XU0xELUhJbHRaSXgzb3JQd05tSDlmM2VpOVRjN0pPN1hJR0ZwOHZuRzdDTGJNZWpFRGRjcUthXzU0ejZ5UUFwYWdkWHAxQkVfVnI?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-12-08",
-  "sprache": "en",
-  "feed": "The Robot Report"
- },
- {
-  "titel": "Palettierung: Loxxess erprobt Zusammenspiel von AMR und humanoiden Robotern",
-  "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzlQV3l5TURZOGgzekJVX09rSVJDS1FiOXRBbGxmTENZeUJPNjR4NGVFNElGbzZ2cTZRdmdFTnNEVE5nT0J4X28tMlZ3SE5nRWNpUVNhRExhTTBsS2FSNjVTYXpDWXh1UEVZUkFRS0I3VUNrQ0Rwek0yT2N1ZzFDa19BX1FSM1loemhVOXJtLVNvZkEtUTdRdk51WmtnQ0RFZV9kM3BZVWpvLUUtR3liVmphRVRsbmE3?oc=5",
-  "quelle": "Logistik Heute",
-  "datum": "2026-12-08",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Loxxess erprobt humanoide Roboter für die Palettierung",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcV9iSzJOR1dERUVTeXdyeUJlOTJ0UnpaLUdaLWEtSjYycG9IOGR4YUlaeEtybzVXOW1kQ1RVS0FZUW8xVlpzclNnOEhLZ1ROTHpyQmVCY0M2eGhvdzlObTNwSlJxa3c3dm9BckF3RXhpRzR4MHhyOE9nVWNqbmZ3WHVYSVBWa0JnTGhDQUpZV2VScGhPSXh3?oc=5",
-  "quelle": "Logistra.de",
-  "datum": "2026-12-08",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "GENISOM NE01: Humanoider Roboter steigt 2.100 Stufen ohne Pause",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9BWWtIQVRyRHQzd0pUblliR0ZrYXBXaC1wR3g1WGIyaDlodmRCeUhmb3ZZTTIzanhzRzZoRUx5ZzA5TFo1UUxkN3JMS0JFTDhVSFc1LUk4dUFNOWRkQlJrbzVvX040MTRjb3VwSWJKYXdBVF8yQVVYdnE0cHA5QQ?oc=5",
-  "quelle": "Tuningblog",
-  "datum": "2026-12-08",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoid robot shipments top 38K, with service industry driving growth",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPY3dIVmFkOUt1bUZ5V0pnM0hGUjlNVVF6MTF3c0JvOFUwQ3gwWDZ4Ukt6ZS1BTXhiMEZBd2RnOXlQbURySnc4VzhoT3FDT2tzS3FIVFplNTZOQUgzdjd4NFlfb2FERmxyVUZPcVN5T1JndWhpc3RiTmtGMjJQN2lUVzNsMHcwTE1RajdfcGlkQ21jS0xyQVNGdHJyaVZLMzhqMG9MMA?oc=5",
-  "quelle": "TechTarget",
-  "datum": "2026-12-08",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "This AI Startup Uses Tactile Gloves To Collect Data For Robots",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYkZWeVJCZmNJSXlINnZheEpnUGZ0cEFHeXAtLVdGRllTUXlMMVNyV012VnJQNC1ESjVBSHhjbklBZzBvWE42NXRqUGZXLXhYdXY1NVdMRzk5ckl3eW1BT0tzamV6QXlwTTZjWnhOYWZpWllQR0k4TFJDaEhReEZabEZybmwzaUlXNkNxT2hET1Zva3N5emR5eVFaTEFVaE9XcnR2LTJ2d1BSOGxoaHVNWDhYVExJUFk?oc=5",
-  "quelle": "Forbes",
-  "datum": "2026-12-08",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "270X Faster, 100X Cheaper Than OpenAI’s Astra? Robot Training Data Startup Releases New Vision Models",
-  "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMzJIUHFIbm1TSWxKZ3FjcmExNWlfT1FrRnowUldaQjRDakZJMHMzZko2M0JGMV92QjVoRFhyZXlVeEl1U18zWTRPbFhPNW9Cc1EwRmcwNk1iWEVzbzVtclJyWkpQRHNHclBGZFEwRTVlRW41WU1xUFl0N3E2VmZ5eDh0cVItb01VUWhxX1FkR3o3QzdDMl9VV2Y0M1V6MmtBRGtIVTVFLTh6eEplZHZqM2lSLUJ2aEFyX1g3RkVVTHQ2YXJYSFN3U3BBRzFvbEhLVE1zYkV4ci1aVnVtNG1nU0FTNGpjVGc?oc=5",
-  "quelle": "Forbes",
-  "datum": "2026-12-08",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "medtronic-hugo",
+  "lat": 41.39,
+  "lon": -72.86,
+  "ort": "North Haven, USA"
  },
  {
   "titel": "Replacing Hazardous Work in Chemical Plants with a Humanoid Robot — A Unitree G1 Proof-of-Concept with Asahi Kasei Corporation for Labor-Saving Carrier Transport —",
@@ -3081,94 +3421,6 @@ window.ROBOT_NEWS = [
   "ort": "Guangzhou, China"
  },
  {
-  "titel": "IROS 2026 – Robots, read the room",
-  "link": "https://robohub.org/iros-2026-robots-read-the-room/",
-  "quelle": "Robohub",
-  "datum": "2026-12-07",
-  "sprache": "en",
-  "feed": "Robohub"
- },
- {
-  "titel": "$20,000 robot butler helps you with your household chores",
-  "link": "https://newatlas.com/robotics/tuesday-labs-voxel-series-1-robot-butler/",
-  "quelle": "New Atlas",
-  "datum": "2026-12-07",
-  "sprache": "en",
-  "feed": "New Atlas"
- },
- {
-  "titel": "AMD acquires robotics simulation developer Robotec.ai",
-  "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNZ2Z6a0VhYkZxX2xKcFNuc1pPU284eVVUQjMzVHdZSFY2cFJ6VXhNQlpJcktpcnBPbF9oWGhuamtndUc4SHlHR29vSFhiSFYzR2k3c1QxOXBMckppeFpVUnZVLXUtTl95d2NJVDA4bmotb0ppQUlBZjNUMnRsUG9TdTNrb3RrRXY4bnludTFn?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-12-07",
-  "sprache": "en",
-  "feed": "The Robot Report"
- },
- {
-  "titel": "Humanoide Roboter könnten zur Goldgrube für GaN werden",
-  "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNX2Q4RzRNUXhzcjh2MTNvQkFNbzVXcU1vcTE5amFsSHNQTkI0Z1pHcEpkZGdsOU5hWDJjY3lSZTRCVFFraUpOR29vUkI2SThqWGFtWEN2VC1vdHZVZDN1WTB2Mlo2dlJXdFlTVUxVOVdPZjUyMzF0UTdGUE9Kc0RBMFVNNVVHWDZtTW5GUW5UblEwNWI4a2R6aVk1bnl5X2FoNGd6Vkt3TC04d1FZSFctQUVYWDVUekhUaERpUl94QWJMUWtjQkdEOWYtOENnbm9Oc1JWSw?oc=5",
-  "quelle": "elektroniknet",
-  "datum": "2026-12-07",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoide Roboter in der Logistik: Einsatzmöglichkeiten und digitale Integration, Cosys Ident GmbH, Story",
-  "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQcVk4a3ZMQmVhNzdMZDA4OXFOeExPalRDNmVlalRDRDFHb3BRc1NpVXlMdEMwbzhNVk9sWWRnTXpLeGdBOTRlVW4wUXRfYW1IYjRJbFQ5Q21fVHowWjBMakt3eG1YMDZFc0RULWJDV0RZT01UYXp3THpmWGdNVFVqY2VsU3VzZTNZMk5OZ2FZNXJxRjA2MnRWZE93ZTg1cUg4VlExWjl5VTFtbFNrc1h6aHBaYkJwSVRuel85cFQwLUVBbE40Z2t2MU5GTjdHMWw4WmpyTVp2ZzNGX0lUV3BDdVEtN0ZwUQ?oc=5",
-  "quelle": "PresseBox",
-  "datum": "2026-12-07",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Die Auslieferungen humanoider Roboter übersteigen 16.000, während Serviceeinsätze das Wachstum antreiben",
-  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZldqenI4RW00eEhNZjd1bmhkMmNKYUpvWC13VHVVMmNPQTRWV1dWNV9lWjdUV1llTHJSSVBNeFJVQjRBTHcxdlljUkV5Tm9EMmlMcnlvMk41UVpwX0syb2xySGN4QWUyRjFiQmx1U2QwMlp6NUFGN2F1czJzLV94N25uZw?oc=5",
-  "quelle": "Unite.AI",
-  "datum": "2026-12-07",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoide Robotik vorantreiben",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcE9hejl3dmJTVkM5eUFUdllOM1pGVjRLLVNGRkVXaE9LemQyVHMzc3U0SzV2SDkta0YtaWR4NzVDcnZtTTJpVU5jWXB2QTBqeG10VG10bXNEMFVVeFZkVEI2V0hyRDR0TGNLYVF3c3RtTXJfVE1aTHh4aVM3enp4aU56bjdjUC1UVFdaYkRUU2F3bjk5SUdlc0lSTDhETVFEdzlSTjJUYWFITEVkTTM2NA?oc=5",
-  "quelle": "Logistik Heute",
-  "datum": "2026-12-07",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "AMD buys robot testing startup Robotec.ai to push further into physical AI",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcmRPSzdvbzZuaTE4bl9reVFwbUVDNnNxOFMySmJLQ0x1QUtvZzliV0Vxalp3WTgyaHRiZkRla3FSZjBlUFJfZTJSWjNaZzkyRFRHaFFQYS01Zk5JM085OUM1Y2ZWN0xET3NlRlVBdHRyLWMxYldVNkhwZ0VzeGpHZVNLN3NMejRuX0tlMzZjQ1RHOGdESXpPSkE0cEdSNjh6MmktR1ZLUExVQ0xGYWt0bg?oc=5",
-  "quelle": "SiliconANGLE",
-  "datum": "2026-12-07",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "An American Startup Wants to Send Humanoid Robots to Gaza. Experts Are Alarmed.",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPbXRzdG1DbW9ydkJyM2xDOG9ZWWJ3cHE3bTdDUUNSY240ckFzTlVHOVl5ZndSX1E2ZXhtbHpDQU41VnhzY2UzRm8xOE02dkt5RFFTc0x5Wnl0OFNYTDZpV1E2Y1BFWkxfV0NwaE9FY2swdXFjLXFSOEZNQXpRTGxXbjhLUmFmV1gxdjh1N1BzUFJlU0ZYYmEycl9yZ3R5Q1FmbkJ2b2pOZw?oc=5",
-  "quelle": "WIRED Middle East",
-  "datum": "2026-12-07",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Eric Trump-Backed Robot Startup Says Fired Cofounder Expensed Book Tour While Staff Went Unpaid",
-  "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeFZSWktwYXdWcHIyc2FYOE1YMmRobHVaVkUxTFZsYzkzZVJQNjZXRmcxMzUwdXBpTjZIZGxrRlNBdVN2Mm5oX3MycDJkeHA0SmdUSUpKUUZ3eUtuZUNTdXlMTXdwZ0M4RnQ0OXduaG9pVllZdHFqb0s4bUtrYk5KeHR3ek8zZm54bFNSU3NHLTRzc2ZscGFlWW1OUUFHZVFzMU4xU0d5aUV2YUFyUHJoWS0xcHdHbXpkMFNqX3psR1BILUxPX0ZMRmVPaHF1dHUxVW84R3dtS0R3V3U0bEE?oc=5",
-  "quelle": "Forbes",
-  "datum": "2026-12-07",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "GITEX: Investors, startups eye opportunities in robotics industry",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPb01jXzhfbWxNSkhnaXRHZEw0QkhBa3pva0h4eDV4U0M4a3NUZ3kyejAtcTQwakVfMVUyLXNrSWpmUFllNm40Mm84MHZMY3RPZXNXYjBXZXRqckI1UVJtbnBmcTdDeTc3TFVvVkhmeGpGQ0FQX2laR1FueHJTSWhWMXhFSHhfMjB0MVRJQw?oc=5",
-  "quelle": "Punch Newspapers",
-  "datum": "2026-12-07",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
   "titel": "Xpengs humanoider Roboter Iron soll mehr als 40.000 Euro kosten",
   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5BMV9hdW9uWTJhcTBTZTYyWWRCSlplVnJFZzNxYzVjQUN3OV9FcHNtbVBjUHJJajFXZmhEeTVBbmg4WXJpOFQtZ2k1TE1VLUl2R1JKY2c4WEZvYUdZZ2hybktva1dkQQ?oc=5",
   "quelle": "Trending Topics",
@@ -3179,38 +3431,6 @@ window.ROBOT_NEWS = [
   "lat": 23.13,
   "lon": 113.26,
   "ort": "Guangzhou, China"
- },
- {
-  "titel": "The Ups and Downs of Robot Sounds",
-  "link": "https://spectrum.ieee.org/robot-sounds",
-  "quelle": "IEEE Spectrum",
-  "datum": "2026-12-05",
-  "sprache": "en",
-  "feed": "IEEE Spectrum"
- },
- {
-  "titel": "MIT scientists reveal the hidden death toll of America’s data centers",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261130075012.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-12-05",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "China will soziale Interaktion mit Humanoiden regulieren",
-  "link": "https://www.heise.de/news/China-will-soziale-Interaktion-mit-Humanoiden-regulieren-11550756.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-12-05",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Ein Armzeichen reicht: Humanoider Roboter schickt \"Roboterwölfe\" in die Kampfzone",
-  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVE5Jb19pRU1uUWw2OEpTdk9IQkxMd0ZydVJEQi1VUlF6Z0R5UE5VdkxrSHpZT2JiTXRzcnhpQmsyM1dYUG03M25GZ05yUmRjd2JQdjJab0piY0ZQWG90ZVNFSEZXOXNBb09Oekk1VXdJOGs3VldRYlVvLXlXZkNsM0ZyNmRtUW55WTRGeWd4RS15TzVtZ05yUTdzMEdxY3JjQ1ZRcjlaSFItdkta?oc=5",
-  "quelle": "T-Online",
-  "datum": "2026-12-05",
-  "sprache": "de",
-  "feed": "Google News"
  },
  {
   "titel": "Watch: 1X’s NEO humanoid robot pulls off impressive backflip on camera",
@@ -3237,6 +3457,30 @@ window.ROBOT_NEWS = [
   "ort": "Palo Alto, USA"
  },
  {
+  "titel": "Medtronic Aktie: OP-Roboter Hugo erhält US-Zulassung für den Bauchraum – Angriff auf 3,5 Millionen Eingriffe",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWVVEbWZ6blYxOEhOUDRHNTgtU3RTa3ZxcVlBU2piN0lCWjdoUk81UXU1X2dta2dPdmEwMVUyN3dYc1lGUGlMU2tTUnU4UWU1eHF6Ulc1djFSVE5PSEs3T2ZFOFRWQkxHSjdvTG9LejR4UFNfQmI3Z28wVmVYdFpBLVZ3VUo0V3NhU3BPZFZJOUducUZoWkpkSEdEdVlHV1YzWFZvZjFkb1AyeF84ZVV3?oc=5",
+  "quelle": "AktienCheck.de",
+  "datum": "2026-12-04",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "medtronic-hugo",
+  "lat": 41.39,
+  "lon": -72.86,
+  "ort": "North Haven, USA"
+ },
+ {
+  "titel": "Stryker Aktie: Der Mako-Konzern greift nach dem zweiten OP-Roboter – 400-Millionen-Dollar-Wette auf Versius",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORkNnR0hPdFhnckFvVzgyN0tLSDFGNFZIdGk0eUZQQzg5Q2FGUEloVTBGVWV4WW5uOGZqd01qZzZ2eWlrZjk3aUk0YnpVZTlKZXdsemVEengwQVZYZll0X1Y0OUhudW1MeVAtcE5jR09LNmRrbWM2azZfRFNSZE1LbVU4QWVZM1ZiWE12d0VhWEZlbGlOcV9IS1Vaa3ZyVWEzRDZnZXFNSlRDaklJSF9z?oc=5",
+  "quelle": "AktienCheck.de",
+  "datum": "2026-12-04",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "stryker-mako-4",
+  "lat": 42.2,
+  "lon": -85.58,
+  "ort": "Portage, USA"
+ },
+ {
   "titel": "Humanoider Roboter Digit soll Flugzeugwartungen bei U.S. Air Force durchführen",
   "link": "https://www.heise.de/news/Humanoider-Roboter-Digit-soll-Flugzeugwartungen-bei-U-S-Air-Force-durchfuehren-11549328.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
   "quelle": "heise Thema Roboter",
@@ -3247,126 +3491,6 @@ window.ROBOT_NEWS = [
   "lat": 44.94,
   "lon": -123.04,
   "ort": "Salem, USA"
- },
- {
-  "titel": "Video Friday: The Robot You’ll Want to Hug",
-  "link": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
-  "quelle": "IEEE Spectrum",
-  "datum": "2026-12-04",
-  "sprache": "en",
-  "feed": "IEEE Spectrum"
- },
- {
-  "titel": "Robot Talk Episode 173 – Self-organising robot teams, with David Garzón Ramos",
-  "link": "https://robohub.org/robot-talk-episode-173-self-organising-robot-teams-with-david-garzon-ramos/",
-  "quelle": "Robohub",
-  "datum": "2026-12-04",
-  "sprache": "en",
-  "feed": "Robohub"
- },
- {
-  "titel": "heise+ | c’t-Story: Kauzige Intelligenz",
-  "link": "https://www.heise.de/hintergrund/c-t-Story-Kauzige-Intelligenz-11483719.html?wt_mc=rss.red.ho.themen.roboter.beitrag_plus.beitrag_plus",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-12-04",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Roboterhund von Pudu Robotics unterstützt Forscher bei Gletscher-Expedition",
-  "link": "https://www.heise.de/news/Roboterhund-von-Pudu-Robotics-unterstuetzt-Forscher-bei-Gletscher-Expedition-11548914.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-12-04",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Video. New York: Humanoider Roboter Futurist tanzt und macht Selfies mit Passanten",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1VNdUh0dm9DdHYwMFhxY3ZiUVJGN2laWnZtV3lqTGc0OXFFR0lNV1BmSTluQUdtcTkzWGZacFNSTTFtMnZMTXgwalh2b29VNWVlcC12T0lJSThRSFFTTFVBc2RRNmlQNGR0aVhqMVBhRTZTLUNqRE9IRXJzVHA3dTlycUhIb05ZS1hqOU5ncEpEc19tN0pJeGZTTUFzX1paQlUtZkJyZnAwak54VzRkYUFiclBLUQ?oc=5",
-  "quelle": "Euronews.com",
-  "datum": "2026-12-04",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoide Roboter: China treibt Regulierung seiner Roboterindustrie voran",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPM3lwUTRIeGd4RGFwa21tVXE0TG5FRjRVeXh4aE5NZV9pLVBzQUk0ZDhtX01pa1JFWm41blh2MVNraTR3MnFQRVMxb0dKYUdITFFTU1hWZWpnYW9uamFYWnFBQlNDQm94Ukx5WkpIV0FmckxGTmNrUGJpYWVzRUpIZjluazZydkUyVE14VGVyVFRhRExlZXVZa2IxWVBqZ19ZNVYtRVZNU24yQkdZd1pjRXlXYk8zZw?oc=5",
-  "quelle": "Logistik Heute",
-  "datum": "2026-12-04",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "China zieht Grenzen: Neue Regeln für humanoide Roboter geplant",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTW8zQ3RPaHVza29ISmFPMkcxYkN4cFpBSXpLSjY1RmRRMzFRaFM5OEpjcmttSTRxN0tpWVRLRkNYdlRmS0dPd2Izc1JPOEFQSmw1SE9wc0ZXQTk0a2NkUHU0Qlk1RGxrVVMzYnNMOXZIZ01CS29qald4NEd0Tk5FNWlBMnVES2I2VWJ0UHoyRzFoaldwMDVqVW9WalRWQmZa?oc=5",
-  "quelle": "MarktSpiegel",
-  "datum": "2026-12-04",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "China schickt die Militärroboter los",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdm90eGpPZ1d1QWppcFdRN3JqR1JOaWJjbHF5ZG1ya2RVaXFqSDV3Q1VIa3dLMUlmdEtwUWhSdTJ4WTZsczRzTkZkMlJ3N0xRdGdhZllwMExfQ2ktcWQzMmt2Y1MtU21jSHpxNnBaMVVJWXk3OWRzb2ZfWVpGdUNody1iYjVfRjFkd2swQ2xqd1BqbXdlcWFzdHFONmNZOE50MklOWFp3?oc=5",
-  "quelle": "FAZ",
-  "datum": "2026-12-04",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "New York: Humanoider Roboter Futurist tanzt und macht Selfies mit Passanten",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWGhJMGl3NGZrd0YwQklhNEJnZGJyMXAzXzdEV3ZZendkMjdDaG5VWHRrZThoTHllRUZzMFVYUTVIRXNOc3hpMnZVZW93ZEgyM2tlQTV4TGVGcmZXUGJfd2hlYmVmeHNhemNfdFRINlplNEFUaGdrMUE4RU1rdUpLcUJVNzhYVmFFcVNjbg?oc=5",
-  "quelle": "Yahoo Nachrichten",
-  "datum": "2026-12-04",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoide Roboter: China verschärft Regulierung",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQSEU4Y3kyTExGRmx6VS1yZC0wRmhwR2U0emtmcXVrSU9IZGUyRGYxUjJiU1gyMkVpbEtEVEk5ZVlpOWZpOHNFcEFhWUY3M2FIX0pJQkVUcm5IdE1XOG1RRXFFYnZTWHhzLVpBTEhJWjMyUy1Za3pxT3JOTTFsTUZnZnlHeGlKUTRXNVJ4SW9nd1ZmczJLYURz?oc=5",
-  "quelle": "Produktion Online",
-  "datum": "2026-12-04",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "US$89,000 humanoid AI robot hits the streets of New York",
-  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE93U0VvekJhdVZCbTFlQVVUNkxmaGJibHdEU3BvdXYxYXF0SU85RF84NUtvS2VwbGtKSGswV1dVQk5rcUNjUE80Wng1akt6S3pWNW9ScTExOTFxWFUxWWw4bVlaaHNYcTUzS3RrN2lZQ2RvTjhPM25pZU1OZ3A?oc=5",
-  "quelle": "CNA",
-  "datum": "2026-12-04",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "China releases video of new humanoid robot soldier as rivalry with U.S. tech expands",
-  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRGU0ZDRWY1JBM1ZzUEllbFNmWnh0ZUt4dWJmQzQtaWVYa0VVTEIwUlg5SkhxdzBfT1F3ZTczdHFxdXZ0ZHBqQkpMellScHRQc0pWXzdLNzVtSmJTczgzdzRlNGxoWGoxbERaNTFqb0dTeDJZS1hiREZ6Vlk0a3V0alZUdE9wdFhybk81RnlRMDllcmdjWDIxQng0YlR4TnVlZE41UjFCM1BDVV8zeWNFM2k3RWlRZw?oc=5",
-  "quelle": "NBC News",
-  "datum": "2026-12-04",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVENkYk5ybU5SdXg2bWFkX0lZaFlwWkJjUkU4VVI3Wno4ak1OZHl3OTlncWVmUTFLdi0wRVpVczdLRFdKT0hhQ3UtNWdyZVNNbGctakpibHhqWENhQllVS2dzcVU1ZjBhZTZLY2t3Zlk2eVJsbzFURXpWVTJYRVZSdkdyNkdueWhxcUdrMGlHX3gxNkN2ZUx1SURycE82ZjlFdDBUV0lsTzFqUQ?oc=5",
-  "quelle": "Ars Technica",
-  "datum": "2026-12-04",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Another Robotics Startup Collapsed: Raised 500 Million Yuan in Financing But Only Sold 50 Units",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5aaWtKVnlCY1dTM042bzZlQ1o5VDJRUUFaWXB5enlJRzl1VHBHa1RWN25pNkpwZG1XY0ZEMlNRTF9nOVh2RHNNbXV6dmxPUzhWRENJ?oc=5",
-  "quelle": "36Kr",
-  "datum": "2026-12-04",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "ASIA WATCH: S. Korean startup aims to give robots human-like dexterity",
-  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBNRjZfc0M5UTQ0VjZnUEFiNGRxMjBOTlNmR1hsQUdJblV1bS1tN21pY2xBX0F5UDN4d0VDYXFzQkhqVnp6YXdtRkFZMlQxOGxkUjd6VTB5QV9lUQ?oc=5",
-  "quelle": "Japan Wire by Kyodo News",
-  "datum": "2026-12-04",
-  "sprache": "en",
-  "feed": "Google News"
  },
  {
   "titel": "Xiaomi: Der nächste Schritt bei humanoiden Robotern",
@@ -3393,102 +3517,6 @@ window.ROBOT_NEWS = [
   "ort": "Waltham, USA"
  },
  {
-  "titel": "Fahrradroboter des RAI meistert Trail-Abschnitte autonom",
-  "link": "https://www.heise.de/news/RAI-Autonomer-Fahrradroboter-bewaeltigt-Mountainbike-Trail-fast-11547238.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-12-03",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "China imposes export controls on robotics",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Rb1QtZG9TYU8wQmtWVnpFY3RRVFZXbzlYRmtrS1l1anFRRGRSOHJkLUZFUE52YlZQUEhrSWVmQVNLelZ2U21qSEJkazNSc0txQms2YUFFb29FZV9GdWU0LVNXTFYwQUZ3MXo5cnM3NDdGNmd1QWVEcEdURHVOUQ?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-12-03",
-  "sprache": "en",
-  "feed": "The Robot Report"
- },
- {
-  "titel": "Wie Indiens Näherinnen humanoide Roboter trainieren, die ihre Jobs ersetzen sollen",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQU0JpV3RvbWhxVG4tSHQtcmREQWpINm9Ta0VmR0hpajA5T0JjY3dHa29INm41QWZpYXhFZG5KSHNjeG9YaGk2a1gzVnJ4OW80OUhkNXFjSVZQNjRrUVJPZHNhczEwclJtdl9adGRFeHRTYkFEc1VjSEstUGhaMU02Z21NYzFCbWdsa2dwY1NNVHNvbVo4Tno0dmxnRlFFN3BocGVqelRmVjJraWszckswZ3lhN2VaT1Q0SmljZ1A5ZXdCazAxVWdfbGxvQ0p4NFdFTFE?oc=5",
-  "quelle": "FAZ",
-  "datum": "2026-12-03",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Volvo schickt humanoide Roboter ab 2027 ans Fließband",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ITlplXzREalZGaU9vZzhIamMxSE9xRVNnWUdHdUVJZW1paDBOV050NnpXdjE4LThNY2pianViNlV0Y3ZDYjlkMDZsM2ZIOHduMzFpbFNCZERYdXJWR3AwQnMyZVY5dVdWTy1HYTBKMElBeThLOFRYNA?oc=5",
-  "quelle": "it-daily.net",
-  "datum": "2026-12-03",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "China unveils life-size humanoid combat support robot",
-  "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQmhUSWo4cGNaVWhqVHlIVXVlaTU3UGpYaS1kdUZBTTdVUHFXRExkYjdPdkJVWk9Xbk9ud05KajNQMVUxZ29pWVg4Z1J3cE9qY0liTHZrQWtfemxMTVZwdWktU1dhbURqVFFNcFpzTmRhbjVkUzZONF96SXhNZ2pDU2lhTGkzZVE1WF9OVzViRk52ZE1xMGhOaHpiM0pQcTN4U2daQ3VKd1JsaVBVZmsxZHI1ZDNlY0xUaFBNT2dR0gG-AUFVX3lxTE56RlZfNlhsM3VIbnNfMk5HZVFEQnBna2FoblVnWm5tb1g3ZFVNNVVGaDRkb0J1cVUwY1llWktFdDk2dm56bGV0NTBmYldZMnFkQ2dER21XQ2VwZlZNNkRIRUQxc1FyRjlxQVo2b3d5aW5UVUNrVGNhQk9iRzRnLThZVklwclNLQXVYdnBObS1oNnJFcG1ZbFJ0NjlHVWR1N3VvUlR5SXhqLTZ0ZXYxZkdieGVvdWhoLVF4cWFTcFE?oc=5",
-  "quelle": "South China Morning Post",
-  "datum": "2026-12-03",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoid AI Robot Seeks To Win Over Skeptical New Yorkers",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxORmI0M3dGbXQ5TTg1b240T0FmRDZyeDdvZmZxX3RndXpaS0Y4ZmVYZ21lODJpazlUTlN6ZVBsNDVpVFhKUzhldk1hZ05yT0R4dDI3cEgxMzg2SThsZk8yNTRRTndHR0QybVBFM2J1TF9fVDV3QkMydVZiWkQ1d2FVaGtXTHYyNFhhLVdRVXA3UEEyb2QyWUJ2V3NzOA?oc=5",
-  "quelle": "Barron's",
-  "datum": "2026-12-03",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "China seeks to regulate relationships between humans and robots",
-  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE92Yk1tdlJXTF84Wmw4MGw3bjZobEdFYnZXZUVINDJPajNGYnVTenlyUTFoVnZyZ3gzY1hGeS1RMFV3dktkOGVOaGdqZHNwQVBJc3I4VldMQXktUVU?oc=5",
-  "quelle": "BBC",
-  "datum": "2026-12-03",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "China Proposes Rules to Limit Human-Robot Romance",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNamhrLXNWM3ZWVTdPdUI5R1BPcEk3cUNDazVuM2NsZXhHS2xfbnJDOXZwZElYT1ZaVUxCREc4dkZKbW1pX24xV1UzdUQyS2FFUHN6eWF2X3pHS1p0Yno4bVJKcVNGeThqVFpfS195RmdIS2lpaEItLU56RnZDRXUtUGREczB3NzQtVUhTMEZDaXRJaDByV3VZSllYNUtHWTJo?oc=5",
-  "quelle": "Gizmodo",
-  "datum": "2026-12-03",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoid robots: Sensing and Dexterity as Key Enablers of Commercial Scale",
-  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTRBNHR2QXNSdzNZU085LWxjQWw3aERYcloycUlyNVpZTk5mYThneWVJeXg5NUpqNGxFSnJGRTJ6UlowczVqMXk1Umt6cmI5OC1DNTBHNlhUUGlDdElfbmlDV1AyZHZUajZ4TW1FaEs4S0JwY2NSb2hxNjVSb2plYmltWEg0YldKR2M1Yy10UGx5bTI5bnJIREhnVkNRZ3dhQmh4THZ1b3RkU2h3a0d2MnI1azUyQVZ1WmI1bg?oc=5",
-  "quelle": "Omdia",
-  "datum": "2026-12-03",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Billionaire family offices bet on robotics startups outside the U.S.",
-  "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN0VoU3pfRU9GVUpTS2I3VmlHVGJxN1V6bWdUUnhabG5PbEJ1dGhYV0QwWUVMMkRwaGo0WWpEbFBZMjd5c1oyOHAxdzdyZVBBZFpqV18zRnU0Zi1VOUlkZktYa1NNdVlxMDhkQ015ZExfeTFtWFRmQWlEVGpIaDJpQnlHM1BubDhfN2ZPbU9BWnZVeFdXSmk4OVZPc1BpSlVjSjI3TzFR0gGrAUFVX3lxTE50eHlZakQ2RVdfalpidDBRbm90SUVDcXR4d3ZRaVhWQjAzQ0pQZHlhSHhxeDJ3R25xT2FxX1hlUVV2NnBHbWw2Q3JWUm11SkhpSmtBX0N4RElZV0lEejhyNHlUOFB0THEteXZCeHpqQnlfNjNmYU1MUFQ1b3YzVDNnN0k0b2J5Rk1pTUZlUjZia2FfRE5xb1lPSU1vNkRqR2xKbDRiS09sd0U5RQ?oc=5",
-  "quelle": "CNBC",
-  "datum": "2026-12-03",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE51ZTJWRnVJUXpPRE5EekdNUjlxbHJGVGFoTDNFOU14ZmZaU2Q5bEptNTc3S2ozcTN4TUJ5Rl9NQXM5WkNtZ2ZuZTNpWklkQ3R5R0pmVUZ6dmxWQlFFYlJGVjhVWUE0UE9DamF1UW9JNnBHd0Jkc3l2NWt4U1pRQdIBgwFBVV95cUxONkVacUxYajFaX2JDU0xOZFZfZ3BocjlZMVc1Y21CWVB0Z0tvZEo1emxsM29WbFNibzY3cXltZlpiOGZ5LXdLb2g1N3U4Y3g5ZndvVExQWFdqa19FLVY1a1dVaDlZSFk1RUpfZmpmOUgtaXMtQ0pLOVpHYllQNUx1eEoxSQ?oc=5",
-  "quelle": "CNBC",
-  "datum": "2026-12-03",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Kookmin University startup secures $1.9 mil. investment for humanoid robot development",
-  "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSm5qUTBmT2xYWGpaOHo3QVlsRE1kaFpmUDNMV1dMZjVlLUNTalJxR0JNb25UeFE0V3NDLUFYYmRzcXN4akRmTk1qaFVTYlljM2xNd2xDVDRTUTVMVXV6bk1WUTJ2RC1oVi1JVzFvcEF6ZnI2T2Eyb3JTaGtGcXMwWWhfeWdGWGxmWDA5R3dYbHhvSWkzdFppRlVadDVSY2tTbGtQalhTN3EyclhCWEl6V193cUdGcEM3dkRNenViQ0djZ1RWMFh1M09kaGZOcUVyRmRtaXBYc1NyUdIB3wFBVV95cUxPQWk2eEtPTDJfY1pOcDFnUGJKVUQzRkJVVEFBYjl4cmxLUjFJZ2ZSaTUySS13QXBKOFMxdnI3TEVNZUJiWXdGbWRkWm1FSlBGanJuNkExenVaMGtLdEc1ZGMzdzFPMFFLa3ZFVzZhaFcwR3cwdXkxY3YxY3dEVnN2MWtrZC0yeVVYVTZkZnhBMzRJUXJVUmd2MnF0N1RUUnlTUmYwZkRtTXlxYWZvNU5QZ1AxRzVZRkI0dC1fdFpLNFlVNXRkbzJsa0RaV1U0NVZ5ZzBLbWpSbzladXM1YS0w?oc=5",
-  "quelle": "The Korea Times",
-  "datum": "2026-12-03",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
   "titel": "Boston Dynamics Stretch Robots Have Autonomously Unloaded 50 Million Boxes",
   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLW4tNVlVamctYnppV2k1ajRzdUNQUlRHaktEdjdjM3NkbU9OazJVdm1GbVJxdkVlRVQ4ZV9kS2JpakxVR2xhQ3BISWpaVDZjRWQxVUJMSVpTT0htMTh3b3BLNWY5T2tLVTVsNVRhN0xkTlp3NEFRTDh3c2lpdlYybkxnazlsSi16VHJXdl9oS0w3YnJ3Sk03MzItWjd3bTNpUzN1ZWRSbGZrcFE?oc=5",
   "quelle": "Boston Dynamics",
@@ -3513,74 +3541,6 @@ window.ROBOT_NEWS = [
   "ort": "Waltham, USA"
  },
  {
-  "titel": "AI reveals why deadly brain cancer may be so difficult to stop",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-12-02",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "Mittwoch: Börsenlegende Warren Buffett ist tot, Nvidia-Chef vor US-Ausschüssen",
-  "link": "https://www.heise.de/news/Mittwoch-Boersenlegende-Warren-Buffett-ist-tot-Nvidia-Chef-vor-US-Ausschuessen-11545245.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-12-02",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "China bremst Export humanoider Roboter sowie einiger Komponenten und Software",
-  "link": "https://www.heise.de/news/China-beschraenkt-Export-humanoider-Roboter-sowie-einiger-Bauteile-und-Software-11545227.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-12-02",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Enchanted Tools enters liquidation, seeks buyer",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMU03RXFIeU0ybTRidDJYWEpoSTl1ekFqbWdSZVo1MkhYOGJmQXlldmZpbWJDWldmRl95c1pXT1NoamJwSmhpdVZGZk4xTEhXdFJzMUktU0gtcXNJakpmTDBzUG82aHhlMEVCUUZia0d1YUI5SVpCS19OMm80NUhKNXAwaFo?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-12-02",
-  "sprache": "en",
-  "feed": "The Robot Report"
- },
- {
-  "titel": "Agile Robots startet Serienproduktion humanoider Roboter auf 13.000 Quadratmetern in Fürstenfeldbruck",
-  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQYjd0NkdlTVZIdDdKaFQ2X2NCTjI0QXJVWVFhLTFHUHpRYTY4OEt1Uk42eTliblpoMDE3NG96Z2NLLWdza2pKV2pTQ1MwalBDWHE1eWE3aFRNd3NZR1lJdVcxYmU0d0tnZzk4QXA4T09iMFJNemhKS1l5QzJCZVdhNFY3b2FMN1R3RTUzb05NMmxMNFpMWVd2SDJtUlk2TmIyTGdKbjRlZy11ZmpQUHVnQm04TjFOMHZfNVRxblJUQ3JpR08yVkhnM18xRjlraFdFemd1MnRBUFA5QUhDQ0hn?oc=5",
-  "quelle": "Produktion Online",
-  "datum": "2026-12-02",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Dyna Robotics, the startup behind Din Tai Fung's napkin-folding robots, eyes $3 billion valuation",
-  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnRUZjVOVXd6WUx0cTdzTmhPM18tU3FrV1NmampPemFnRE00X1NTVkpjeEJhdTMwdkZTMDVibWVfSy12RkR5VzExemczcGpaQk9FSkdMRWpzSXdHT3lYT3c4MmlpNUtwaGkzZ1ZCVkF6cFVLZTJwQTlON2NGTnk1ckZWc2FHWC1EUkN2cm9Ydw?oc=5",
-  "quelle": "Business Insider",
-  "datum": "2026-12-02",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoid Robot Startup Swan Robotics, Founded by a Kookmin University Professor, Raises USD 1.9M",
-  "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1keDhqajY4SDFxNU1OOU9jOWZTbVN5eTFBUy00N2FMY2NubExfajA3WUY3NW5zdXdaRzVxUlU1cVNvb1VKOTVtZDhpX0IzQnJTT0Iw?oc=5",
-  "quelle": "Wowtale",
-  "datum": "2026-12-02",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Vans Claims Figure AI’s Logo Is ‘Nearly Identical’ to Its Checkerboard Design",
-  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wSFJxQkdGWmlCUW5nT2t1M3A4VnF0R0R2SXlPQmlDQUVtaVZPUTE4cDNacUpDWDdtWnhDYzNYWXNTOE1BNmhUaW1ydFZacDg5d2pidFgzclJSbDFLOHZKNExURENLb0IwVVE?oc=5",
-  "quelle": "https://mikekalil.com/",
-  "datum": "2026-12-01",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "figure-03",
-  "lat": 37.34,
-  "lon": -121.89,
-  "ort": "San Jose, USA"
- },
- {
   "titel": "Roboterhund ANYmal D wandert weitgehend autonom vom Gornergrat ins Tal",
   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNcWdpMHBpS2UyRUNvLXF4YzQ1VWx4U0swc3cwZjRjQ2hmNml5SEVpTVpBc3RrOWxGTW16M09McWZpWUx1YjZFWkNBSXpINzB1ZFdhU0tycmFaRkpzUFVySTJJWVpRLUUxU3RVZnVPOW9jbG1CdVU4dURSZ2JjSEZTdVRIejJHLTZ5SExfbm9NWWc?oc=5",
   "quelle": "Tuningblog",
@@ -3591,18 +3551,6 @@ window.ROBOT_NEWS = [
   "lat": 47.38,
   "lon": 8.54,
   "ort": "Zürich, Schweiz"
- },
- {
-  "titel": "Fanuc Aktie: Roboterbauer unter den Nikkei 225 Verlierern",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUW5laDk0dDdlanVrZzV5WGRTRXNwTEc4eEY3NzgzTHpweENNZm5WTVBxdnNhWGVuV2RucW81LXVaWUJkUzdnN0pHMXVkUjE0QXJBSXhGSF9wdVVmc091VW1JU0xsRkQzYmJDajJuSnhfV0prNEh3QmpfLTQzRmxaZ2JmZ2JIaU5VNHFPUkJSZFE?oc=5",
-  "quelle": "AktienCheck.de",
-  "datum": "2026-12-01",
-  "sprache": "de",
-  "feed": "Roboter-Suche",
-  "robotId": "fanuc-crx",
-  "lat": 35.46,
-  "lon": 138.84,
-  "ort": "Oshino (Yamanashi), Japan"
  },
  {
   "titel": "China’s robotics startup AgiBot completes new round of funding, valuation topping 60 billion yuan: source",
@@ -3617,88 +3565,28 @@ window.ROBOT_NEWS = [
   "ort": "Shanghai, China"
  },
  {
-  "titel": "Don’t fear, the machine ethicists are here: Formal Ethical Agents and Robots tutorial",
-  "link": "https://robohub.org/dont-fear-the-machine-ethicists-are-here-formal-ethical-agents-and-robots-tutorial/",
-  "quelle": "Robohub",
+  "titel": "Vans Claims Figure AI’s Logo Is ‘Nearly Identical’ to Its Checkerboard Design",
+  "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5wSFJxQkdGWmlCUW5nT2t1M3A4VnF0R0R2SXlPQmlDQUVtaVZPUTE4cDNacUpDWDdtWnhDYzNYWXNTOE1BNmhUaW1ydFZacDg5d2pidFgzclJSbDFLOHZKNExURENLb0IwVVE?oc=5",
+  "quelle": "https://mikekalil.com/",
   "datum": "2026-12-01",
-  "sprache": "en",
-  "feed": "Robohub"
- },
- {
-  "titel": "A tiny electronic device that learns like the brain could transform AI",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-12-01",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "Princeton scientists build a computer with living brain cells that could transform AI",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-12-01",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "There’s a lot of open-source robotics data all of a sudden",
-  "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
-  "quelle": "TechCrunch",
-  "datum": "2026-12-01",
-  "sprache": "en",
-  "feed": "TechCrunch"
- },
- {
-  "titel": "Bei Volvo Cars sollen humanoide Roboter beim Autobau helfen",
-  "link": "https://www.heise.de/news/Bei-Volvo-Cars-sollen-humanoide-Roboter-beim-Autobau-helfen-11544598.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-12-01",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Der Wolf im Roboter: Wie natürliche Bewegungsmuster Energie einsparen können",
-  "link": "https://www.heise.de/news/Der-Wolf-im-Roboter-Wie-natuerliche-Bewegungsmuster-Energie-einsparen-koennen-11544155.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-12-01",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "How Generative Bionics built a humanoid robot in six months",
-  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRW9HR0FJS1owVWxuZU5DWjhWM3ktdUZ4Z0dlVzVXRkU0eGlTT3RHb29jNEJRcEFMZ2JGT191YmpvSFoxeHJ1N2x4bnkya09lZW5DZGowOXZJNFNIalhaUE03bDJnckl6ZV9UMzJHMEhjRkR4akdVdlptclZjM1Vvd1ptU0VWNkEwZGdPVGNITDBwcUdXY0E?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-12-01",
-  "sprache": "en",
-  "feed": "The Robot Report"
- },
- {
-  "titel": "Mit 39 Prozent: Wer den Markt für humanoide Roboter dominiert",
-  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZDhIQ0Z4WTF6c1hjNkwtTHFiV1dESHgzaDlRR013U2UwLUtpWnhqX0w0NEhHaGZhUnl3NlQ3b05YTmVXRVo0SlVPS2IwdHIyS0FfZERhdFNHMnY2TjJmcEJYZG5JZmlXc3IyR1FNdGRnRWlTWGE2bk4yamdfTUt5N1hmRmFKYnJ3Wm5sT0Mxam5WWjR5OEJGaUZIeFhLQmFfTENSaU4zWGVFZUE?oc=5",
-  "quelle": "BASIC thinking",
-  "datum": "2026-12-01",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Umfrage des Fraunhofer IPA zu humanoider Robotik",
-  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZkcyRXlZQV96ZG1pUFlpS2R0dGVmMkNJUkx5NUFzcjVGa1Mydi1OSi00WV9HYlJ4QWw0OXh2U3JYeE1sSHB3RWpuQnYyNW1tbFhXcFVGYWFFelRtekM5eGRNSXR4T3c4Mko0U0FwSi1oUUJMOFpCVmk5ckdlZFhMS1VnMTBSclJZbUNB?oc=5",
-  "quelle": "inVISION | Bildverarbeitung",
-  "datum": "2026-12-01",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Unitree Embodied Avatar V3.0 Guardian Turns Human Motion Into Robot Action in Real-Time",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGktWmZJME5nTmh6UENjYk5uQVRXTm1nM1IteUw2cFd0MVR4THk5cmliZGk3Nmp0a2JmUTBIME83bV9pMDE1X0gycWNCeFJpMG5LOFN6LXRiR05HVzQ1RTVTekRfcEFCSENUWXBZQ3dBVTZMUGlaTi1QcWZIUm5qVFpNOXdBeXNJUHhNNExnbEwtVXJUcVhr?oc=5",
-  "quelle": "TechEBlog -",
-  "datum": "2026-11-30",
   "sprache": "en",
   "feed": "Roboter-Suche",
-  "robotId": "unitree-g1",
-  "lat": 30.21,
-  "lon": 120.21,
-  "ort": "Hangzhou, China"
+  "robotId": "figure-03",
+  "lat": 37.34,
+  "lon": -121.89,
+  "ort": "San Jose, USA"
+ },
+ {
+  "titel": "Fanuc Aktie: Roboterbauer unter den Nikkei 225 Verlierern",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUW5laDk0dDdlanVrZzV5WGRTRXNwTEc4eEY3NzgzTHpweENNZm5WTVBxdnNhWGVuV2RucW81LXVaWUJkUzdnN0pHMXVkUjE0QXJBSXhGSF9wdVVmc091VW1JU0xsRkQzYmJDajJuSnhfV0prNEh3QmpfLTQzRmxaZ2JmZ2JIaU5VNHFPUkJSZFE?oc=5",
+  "quelle": "AktienCheck.de",
+  "datum": "2026-12-01",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "fanuc-crx",
+  "lat": 35.46,
+  "lon": 138.84,
+  "ort": "Oshino (Yamanashi), Japan"
  },
  {
   "titel": "KUKA Group Partners With TD SYNNEX to Advance Physical AI in Automation",
@@ -3713,60 +3601,28 @@ window.ROBOT_NEWS = [
   "ort": "Augsburg, Deutschland"
  },
  {
-  "titel": "Why do some robots feel creepy? We deliberately built one to find out",
-  "link": "https://robohub.org/why-do-some-robots-feel-creepy-we-deliberately-built-one-to-find-out/",
-  "quelle": "Robohub",
+  "titel": "Jussi Wacklin Joins KUKA as CMO and SVP of Communications",
+  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGJtOUJqbFVCVVY2QlpINWdBNkI5ZFUxckNfTUpuNUREa3ZKcGZKYXRpcXU1SU9aSTRNVERlWlY4dWV4czkyZFp3ck15bVMxRzVyb2xQeXQ3N1E4NVBkWk1CS2xvX1V2aUlBUDVodG1ySkxXNWFnRFM4eU1tWERIaU5XenBTMk13enNTOU1OSFI5X0o5WFBzSTZpZ0ZCeWVCczhaaVNEYVU?oc=5",
+  "quelle": "KARV Tech Insider",
   "datum": "2026-11-30",
   "sprache": "en",
-  "feed": "Robohub"
+  "feed": "Roboter-Suche",
+  "robotId": "kuka-lbr-iisy",
+  "lat": 48.37,
+  "lon": 10.9,
+  "ort": "Augsburg, Deutschland"
  },
  {
-  "titel": "ETH Zürich: Roboterhund wandert nahezu autonom durch Schweizer Alpen",
-  "link": "https://www.heise.de/news/ETH-Zuerich-Roboterhund-wandert-nahezu-autonom-durch-Schweizer-Alpen-11542461.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-11-30",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Montag: Humanoider Roboter von Samsung, VW-Elektroautos bald als Stromspeicher",
-  "link": "https://www.heise.de/news/Montag-Humanoider-Roboter-von-Samsung-VW-Elektroautos-bald-als-Stromspeicher-11541956.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-11-30",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Humanoide Roboter in der Intralogistik, Cosys Ident GmbH, Story",
-  "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPd3g1MGxXYjJ1TVQxX1p5dW50eS1BR3dVY1RPa0pncjlaTjQtVlBUX3pqVHVmMERkTlpXcTdUYXFjWlIwMng2UjFkdUVjVEZ4bWJuczA0RWxkT0xhb252cnphWm9UTGhPWk1CUVA2S3FHTlZsMGJuNDYzck83dld4WTNtbXFEZldsWnNjX3hLMEt4d2lHa1pBMEJ6N2tSamVnNHFSVGlncnNZSWJEUUQ0SQ?oc=5",
-  "quelle": "PresseBox",
-  "datum": "2026-11-30",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Humanoide Roboter für den Alltag: Tamim Asfour erhält Greve-Preis der Leopoldina",
-  "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQWHphWHN4VVNRMG81d3Zfd1lIekpReXI4c0dueVZVVnFOanpoS1Y5UVpxekFxNGt2ZWZUYXdDZTRrVWl2RkV1bjFYWWw1SjZKNWF3QWtnWGIzOWNsLXZVZFZ2VXpDdzlCc3BrVjhzSTB4MzlKSTdEbTNINVdMaVNsQTlHckR2cGVTX2Zxc2pxZ2dPSkNSeEoxaGE1VDVWUmVnMFphdzRIWENMWFY0aGdFMU5YdjhxUGtwTVh3TWFKRzZGMVBOOTVRaEZudmtoNFEzMkE?oc=5",
-  "quelle": "Nationale Akademie der Wissenschaften Leopoldina",
-  "datum": "2026-11-30",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "China restricts exports of humanoid robots — and underlying tech",
-  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE93b05sRm4tSjM1TFpkZUVJTThESnNya1NDSEF1VFZjTmhoVmdFS0NydllSSWVkWG9Nc2lfSmNMR2tTRjVPQzVrUXI1LTBreTBRaUx1YXU0MzRhSkljSUVLRktmZjZVN2tET2M1eTV5b3R5SlBjWEJyN3U2MGNPZ9IBgwFBVV95cUxOVUxpdmN4MGxvVmJXUWVMMlBBNlgtVmZaR21VUUNLTHZERE9wWnUwbktqdE5VOF9nNzRkdTdxZ3JxVC1jTXFYaTlzTzNqdUdrNWNMTE1ZcDY5SVRZRGpDM3hwX2ZrOUlfVENKSHJMekZ3WVlkU1lGMHlpVF9IN3dTS08xWQ?oc=5",
-  "quelle": "CNBC",
+  "titel": "Unitree Embodied Avatar V3.0 Guardian Turns Human Motion Into Robot Action in Real-Time",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcGktWmZJME5nTmh6UENjYk5uQVRXTm1nM1IteUw2cFd0MVR4THk5cmliZGk3Nmp0a2JmUTBIME83bV9pMDE1X0gycWNCeFJpMG5LOFN6LXRiR05HVzQ1RTVTekRfcEFCSENUWXBZQ3dBVTZMUGlaTi1QcWZIUm5qVFpNOXdBeXNJUHhNNExnbEwtVXJUcVhr?oc=5",
+  "quelle": "TechEBlog -",
   "datum": "2026-11-30",
   "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOLV8tek1QeDhNWkxwY3VaZGd6NEE4bC01WENsQVlKdGpoNTBLVVYxVXVjZ21pbWNyb19Oekh3aXdtY3cxLWx4U3dZeGdORG02VnQxY0U1cldOY2tlNmZ3bTJKN05rS0psT2szOU96V0o1bjJJa2xIX1lHeWYzZ1NxeUNyeGpaaGx3MFZWOQ?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-11-30",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "unitree-g1",
+  "lat": 30.21,
+  "lon": 120.21,
+  "ort": "Hangzhou, China"
  },
  {
   "titel": "GXO sets a 2027 U.S. robot rollout and eyes up to 1,000 Apptronik humanoids",
@@ -3793,28 +3649,16 @@ window.ROBOT_NEWS = [
   "ort": "Oshino (Yamanashi), Japan"
  },
  {
-  "titel": "Samsungs erster humanoider Roboter laut Bericht kurz vor Vorstellung",
-  "link": "https://www.heise.de/news/Bericht-Samsung-will-humanoiden-Roboter-auf-der-CES-zeigen-11541880.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-11-29",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Samsung Electronics gears up for debut of its first humanoid robot",
-  "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLUJwYm81by1zNHIzak9HcVdjQ2cxLUloZXRPd1NmZFZvTXcySHhhbmpzaUYtdFlmelo2Q2JMWDNUajNudTNmcC0tZnM3d1FzemJacU9EdjRhTzRVVnEzVUlXeXZTZDhfdTZkUkx0Yk14a1ROcXpneFpfY3VOZW13em9YU3JKejYxallOTDVqeFhfVFIxWWNDM08tYUVnbzdyMUZHaTJ0UVhlNGFGLXowcnZZTVY?oc=5",
-  "quelle": "Reuters",
+  "titel": "From living rooms to hospital wards: Sony’s Aibo dogs find new purpose in care",
+  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMmtxQzI1MTdFRHpTd2d2QWtpMU02R3RLcll6X2lyalJsT0l0amdmcXlUWUw4ZmRyTkEwbFJFZzhDdlloakRfMkIxNG9QM1NJZWl5bjRja3NUdkRYTV9rVlZiNWJnNVc3V3NEbE1pbkt3aU1KMFB6Vk1iWXVyQS10X19vODJPNV9rMHdUTDJOcFk?oc=5",
+  "quelle": "Yahoo Tech",
   "datum": "2026-11-28",
   "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
-  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNU2lqQlhlRHFGbHdncGpUY1dpaGZtMmNWQlhiT2hrWFF6WXEyd252NVVaOVJaejc2WHJ4c3RIVVJDWHFrT1ZsaWpKX3R0S1liRkZoWjcyQkdjQUcyck9CcDZxSzV5MmNBc2VIX2I5cnFzY2pCckZQZ1UwRTRYN0luNGtDb0lqeXdwaWxWMXhJYlRhaXM3RU8xTnVFUWJIRmJXSmhERkp2d1RPNzZxQV9BM25CSG9LZGc?oc=5",
-  "quelle": "The Decoder",
-  "datum": "2026-11-28",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "sony-aibo",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
  },
  {
   "titel": "1X Technologies Unveils NEO: The 20,000 USD Humanoid Robot Revolutionizing AI in 2026",
@@ -3829,6 +3673,30 @@ window.ROBOT_NEWS = [
   "ort": "Palo Alto, USA"
  },
  {
+  "titel": "Xiaomi läutet eine neue Ära ein: Humanoide Roboter übernehmen die Arbeit in den Autofabriken!",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbkl3M2dmRHhKNmVycWVxRFo5S1c5NXRPRDFwRUdPNlhFZXFBbENtdW93REYyN0dZckl1NC02UFRBMncyX01YN0xTb3JBbzVpLTRiRHFQQV9DNGV5V2g5eEJLWkhWNTJHZFNEcXE1cFJlSnRRazdVQktrZDlaSTgwXw?oc=5",
+  "quelle": "xiaomi-miui.gr",
+  "datum": "2026-11-27",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "xiaomi-cyberone",
+  "lat": 40.03,
+  "lon": 116.3,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "Aibo, Sony’s robot dog, now has a second life in hospitals",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbDRtU1lmLWtGSXRyeVcxTExKNDlVMnp3OFRqMVFLYk0zUGJfVUlIbDUwT1NvVXFBN3dveXZQdVl6dzFUZFlKazdzb1ZWdnNkQkNMMm5HUHI5V083dGtuSWlTY2dhdVRDZWZiRXJSU3JIYm9EUm5TNjBGTFBQQU8zSkg4UGZKNjk1ZE5UcGFYY21Ed2c?oc=5",
+  "quelle": "Fast Company",
+  "datum": "2026-11-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-aibo",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
+ },
+ {
   "titel": "Xpeng humanoid robot makes 'ominous' public debut — as co-president says it will hit homes in 'one to two years'",
   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMTFsY1lkMmRSbnJsRUVNRmhNQWV4VHpLXzFsMGswM3ltVlB1Y25yYk14dDFCM09aY3ZIOXZTb2xsQ1REcmpHWTNCenpLcUs5M3NkSWxUVlJDejFtZ2tlUElmQnlSb3ZOUGJHdXZvUl9ZcUpMSHA5SmkzQmF6OHNlMXRUYjYyYjFIbWJaUHRRMjlDUTAxSmpaYW5rU2NBREpocXBCVzVQa245TldjRThBamJlV2llM3FjTVMwc1RISVlPWjZDS3pMVXk0dEYwWUREUDR3M0lsR3ZtMTJXcVVnUGhwNHFMXzhDRHo0dzg3V29OWGphQUpzR0lCYVJaUQ?oc=5",
   "quelle": "TechRadar",
@@ -3841,36 +3709,16 @@ window.ROBOT_NEWS = [
   "ort": "Guangzhou, China"
  },
  {
-  "titel": "Robot Talk Episode 172 – Robots that learn like children, with Leticia Mara Berto",
-  "link": "https://robohub.org/robot-talk-episode-172-robots-that-learn-like-children-with-leticia-mara-berto/",
-  "quelle": "Robohub",
-  "datum": "2026-11-27",
+  "titel": "Anybotics launches world's first explosion-proof robot for oil and gas",
+  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU1EzcV80WE5ub21zYXM2ODk4c3dqczhGelloNnV1ak9NZWlsTEhwXzlHUU1LTmM4VV9MTmFHRU1DZ1lBVjNvSkUta2tDcmJ2S1dQU0JEbGZ5Rkd3UzcyRDh5Y216M283TTlDN0NMYVpQVWtpRXJuWUdFVkpIZ1lTcnN0UjllMWM2anBJd1JXZkg4MTBvRW5UTmJnMkE1cV9TZU1Kcl84MmxTaS16cnRtOFdR?oc=5",
+  "quelle": "CNBC",
+  "datum": "2026-11-26",
   "sprache": "en",
-  "feed": "Robohub"
- },
- {
-  "titel": "Tamim Asfour: Deutschlands führender Forscher für humanoide Roboter",
-  "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPemUwQkZvaHk2OWozcEpULUdSVGsxSk54c0JPQU9UMk5SMkx0SzlWUjBvMUFtbUxBSXY4bmo4SEMyMnE2THdvVXJFdGRVUFN0Y3Jhc3E4TldTcU1TNWtMXzBuWlY3bEI5NGtRclp1bWtTc0c5UVAwelctYzRYTEpWOERYNWs3bHBPZTNHNmNjWTBDampUWm5TYVlSRThOMWZTV0FPcjVMSnJla3l4YWZhMkh3TGNXTGJ0R3AxelV4d241VjhTeFZ5VXhlRlZncnc?oc=5",
-  "quelle": "FAZ",
-  "datum": "2026-11-27",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Auch Volvo setzt auf humanoide Roboter von Hexagon",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYWFsM3I4TTdZdk5JcGpqcXZWM2JoZEQyam8tcGxSRlZZT05CalJfVXd6SUMwajNWZDhRbDZmbGFqOGZaNEllS3lneGViTmRuRkNRcGRCejNTbmtmaEhNQmkxSWNzVDBFWUhsVE14QW5YZEZSMl9MUE1SYzJwMTlOR0M5N05fOG9heFN2U1owZmNBZy1qaE1qckZCS1lOSEpGOVBsbkd0Ymo?oc=5",
-  "quelle": "Automobil Produktion",
-  "datum": "2026-11-27",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Lute’s CEO calls touch ‘the missing signal’ as it raises $20M",
-  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9EZ0VkdzdvSzFiU2xsZm9sWGRGRlFJR1dScHptakItRGF6cjltcEp4MlBnWFFjUmRxbVlOZnZKS282MVFMaWdsRkgxZk9oUlh2U0NneldZM2RNVTFBWU1BWnV0VU5RR29DM2I2dE9XcGw4NW00?oc=5",
-  "quelle": "The Next Web",
-  "datum": "2026-11-27",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "anybotics-anymal",
+  "lat": 47.38,
+  "lon": 8.54,
+  "ort": "Zürich, Schweiz"
  },
  {
   "titel": "Figure AI Fires Back at Musk With 41-Second Apple Demo",
@@ -3897,32 +3745,28 @@ window.ROBOT_NEWS = [
   "ort": "San Jose, USA"
  },
  {
-  "titel": "Anybotics launches world's first explosion-proof robot for oil and gas",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU1EzcV80WE5ub21zYXM2ODk4c3dqczhGelloNnV1ak9NZWlsTEhwXzlHUU1LTmM4VV9MTmFHRU1DZ1lBVjNvSkUta2tDcmJ2S1dQU0JEbGZ5Rkd3UzcyRDh5Y216M283TTlDN0NMYVpQVWtpRXJuWUdFVkpIZ1lTcnN0UjllMWM2anBJd1JXZkg4MTBvRW5UTmJnMkE1cV9TZU1Kcl84MmxTaS16cnRtOFdR?oc=5",
-  "quelle": "CNBC",
-  "datum": "2026-11-26",
+  "titel": "Meta reportedly built humanoid prototype Max with China’s Fourier in roughly three months",
+  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xN0pqd2UxU0J5M3R6dVJaNzVMZ3dYdUJDOE9uQUlzLVh6UXB4X1p4TWQ5ZXd4T1lYVEFId2RhcUVuTi1JVHFleXdzYkpQeF9Hb2c?oc=5",
+  "quelle": "Digg",
+  "datum": "2026-11-25",
   "sprache": "en",
   "feed": "Roboter-Suche",
-  "robotId": "anybotics-anymal",
-  "lat": 47.38,
-  "lon": 8.54,
-  "ort": "Zürich, Schweiz"
+  "robotId": "fourier-gr3",
+  "lat": 31.23,
+  "lon": 121.47,
+  "ort": "Shanghai, China"
  },
  {
-  "titel": "Humanoid robots are coming—sooner than you think",
-  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTVcwd25vNlVhVThFSlJUVHRacFpnZzgtbElYaExPOGt4cHA3SEFCWE9XcmZMVUJCWDNhNi0ycDdOWTV5ajU4N0J3akZzTGVqR3NDZmQyQ1h5UGptRnItcGxWOXdNQ3o2eHEzRzVBc2QxREdPV3Yxclc3Qkt0MXVEc1MyUk9GSzY2U25GSU0xcmhuZy1XWEx2Znpn?oc=5",
-  "quelle": "The Economist",
-  "datum": "2026-11-26",
+  "titel": "Hugo ‘A Practical Robotic Solution’ For Hospitals, Says Medtronic’s Rajit Kamal",
+  "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQc1ZWWUZOUkhWdkJ4WlFGYUtyRXNyYzN1amdIdzlwSXlWdWFQQjU2TC1iWWdXd2pfMGNuTy1mSEJzT2tkSS1iZkhSZU5oRUJRVFk2NU1hSDhKcTBCNlBaZWwtZl9hTmxTdnJZaFB4RlFsUU9NeWg3TDJhbjVzcElXYmJMY2xZZGpyazZycUxmMTh5cGRiaEZsNEhTXzdBWVdKMDJuakJ1c0NxY3VudlBuOENHLUVuaktnM2dBRldYVUJBTW94MGZ1eU5KajBZeTBIMWc2amtJMFFLMlFFVUpWUThxOGNEbnYwZFZWZ0JyX09Tc3Z6R0ZGa1plWUktSExSWGFSbUpJUlhTVHd3V3RHMnE3NA?oc=5",
+  "quelle": "Medtech Insight",
+  "datum": "2026-11-25",
   "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Eric Trump-Backed Robot Startup’s Employees Lose Health Insurance After Weeks Without Pay as Company Scrambles for $150 Million Lifeline: Report",
-  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT01vZUc4LUtVcGZSNTd4d3VnZTRVdFRVVkZmSkwtdjh4TXJVVVNPZFhlbHNOYlBrQ1JxV01UeUQwdUpHaTg2RHhLZjVCeWZ1ZGlvMHVtRXdSV1Nhd3dZMzFuV3Z2RlhrTHlRWHV6azg1VV83cXd1bWQwZWlYbkVhTV8tWFVRSmlSYmoxYlZTMmt1a2xBaEpB?oc=5",
-  "quelle": "Yahoo Finance",
-  "datum": "2026-11-26",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "medtronic-hugo",
+  "lat": 41.39,
+  "lon": -72.86,
+  "ort": "North Haven, USA"
  },
  {
   "titel": "Figure AI-CEO veröffentlicht Video, das automatisierten Roboter beim Apfelpflücken zeigt, als Reaktion auf Elon Musks Kritik",
@@ -3949,72 +3793,28 @@ window.ROBOT_NEWS = [
   "ort": "San Jose, USA"
  },
  {
-  "titel": "Meta reportedly built humanoid prototype Max with China’s Fourier in roughly three months",
-  "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xN0pqd2UxU0J5M3R6dVJaNzVMZ3dYdUJDOE9uQUlzLVh6UXB4X1p4TWQ5ZXd4T1lYVEFId2RhcUVuTi1JVHFleXdzYkpQeF9Hb2c?oc=5",
-  "quelle": "Digg",
-  "datum": "2026-11-25",
+  "titel": "Universal Robots and Inbolt Make AI-Powered 3D Vision Guidance Easier to Deploy and Scale With Native Gen 7 Robot Integration",
+  "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSU1EVW95QzNsRXZKdW9FeVVacmc4djliQkV4STRudUg0aVhhQ2ZBckxLN1hLTlptSEF6YnpHbHljV3FVZ2NBUWVycUd4bVhTYTA3dXQyeG5iUlFLVkRlVV90SXJEc0pXTDZwSW81d2tHSXlyTERZTGFWdGg2b1ktOHg4N0x5MXpTLWRPRGRDUjdrbjB2Q3lOY1RJa0hKNDVjQjFVZmZVRjU5Y0s2UUFoYXVlYXdmOWhfV3FiVTJBcmtnN09qNHNnUnpmajFIdWpNcEpnUW1mOC01bU5CMS1CQVdQZ0JHa19QcnE1UW9fM3lNNVNmUXdjWTk4VFM2UmVseEU3bkZOR0Z4NXNNbGd3?oc=5",
+  "quelle": "Business Wire",
+  "datum": "2026-11-24",
   "sprache": "en",
   "feed": "Roboter-Suche",
-  "robotId": "fourier-gr3",
-  "lat": 31.23,
-  "lon": 121.47,
-  "ort": "Shanghai, China"
+  "robotId": "universal-robots-gen7",
+  "lat": 55.4,
+  "lon": 10.39,
+  "ort": "Odense, Dänemark"
  },
  {
-  "titel": "How DARPA Challenged Teams to Bring Robots Into Disaster Triage",
-  "link": "https://spectrum.ieee.org/darpa-triage-challenge-final-robots",
-  "quelle": "IEEE Spectrum",
-  "datum": "2026-11-25",
-  "sprache": "en",
-  "feed": "IEEE Spectrum"
- },
- {
-  "titel": "Space robotics: notes from an IROS 2026 plenary session",
-  "link": "https://robohub.org/space-robotics-notes-from-an-iros-2026-plenary-session/",
-  "quelle": "Robohub",
-  "datum": "2026-11-25",
-  "sprache": "en",
-  "feed": "Robohub"
- },
- {
-  "titel": "What is a thought made of? Why human consciousness may be beyond AI’s reach",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261124055712.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-11-25",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "How Vention is cutting factory programming from weeks to minutes",
-  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRi1XT3BfTE5zclNDWHVxQUdzV0M3X2h4a0VfeWFuS0NXY0VtSklTR0hlOWxEZHAyU01PZnYxb0l3Rk1Id1lEYkN3NVhRMlh1M1ZTTTNDZV95X1BTSnpCc1FEZmlDUW1zWmhiNHVscXpLOVpRUUt6Y3FfZEhWbmQtZlFYTm11TjJMSWlSbWRnNGdUV2w5Qkx0LXNncl8?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-11-25",
-  "sprache": "en",
-  "feed": "The Robot Report"
- },
- {
-  "titel": "Wenn Humanoide zur Gefahr für „Kollegen“ werden",
-  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPREJqRGJrQ1lSS3F0OWl1WEkxUlFiNTNJR2tWZk5fOFJFalVWQWo2MVBhYlNSQmhSVUFxcmJ1MFdUTXdyRmpYbDdJdDUyTDRhdXBWRWYwd3NHbm9XYWF3OU9LVWFoblFISmlRcEdWWFpKLXFCUWthaG5DUF9IeExSRVZycWI2VERJNGg5UmZ4WkpNb3BCNGJzcVBTYTlnNXAxaEZld0dkNXV4dENZZUJZc1htSkpSdFNJYUQ4ZDMzQXpZNV90MWlMVg?oc=5",
-  "quelle": "FAZ",
-  "datum": "2026-11-25",
+  "titel": "Industrieroboter Aktien: Fanuc meldet Rekordaufträge – und ABB verkauft seine Roboter an SoftBank",
+  "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPb1AwaUtUWWVLSUJ4YmItMEhzMUozMlBjUnE1WWY1VncweTJ3VzQxMmdEX0liTE52ZWlZVmJjWFBnbHd6UWJ2QXVJNGxTVHVaQ0VfbkFzSzRpN1VBLUs2dEgzWjlhaWJoSzM0R3JWaEVlY0ZsaWp3dERUcmo5RlkzdzU3NXJfeFczWC03aGFIVQ?oc=5",
+  "quelle": "AktienCheck.de",
+  "datum": "2026-11-24",
   "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "How a UC Berkeley Haas classmate’s introduction and 200 cold emails launched a robotics data startup",
-  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVU9BNnRUUjMtWXgzQ2JxVmlrVVQ3VlVMelJkLWZMd2RZR0pHbXhXTnVMUTVZUW5JZU00ZGo2UDVYQWRTMERCVm1mMFl4SmdmQ2NoT2pXQzVPcUJra2ZSSTdSZ0J0eUVtTTJBQlhyTTlVV1pWaVVPcDRPRWFLTDBQMzBxQ04zOGEydExFYl9zbDVqaENvQWhORFg4ZEpqbWhKTHVsMFYyVVBOdHU4dTNCX2t6WXBjMXN6YjZ6bWVRZUFMM1hJTkpoSkJremxqZXc5?oc=5",
-  "quelle": "UC Berkeley Haas News",
-  "datum": "2026-11-25",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Robotics startup hits $1.6 billion valuation amid China funding slowdown",
-  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeUtua1lWYnV5UVdKcHFTQWRvMThVZlhpVnJrS1BiSE9IVk9KY3NkR2VIUEdHS29tZEVVTURPbUpjTnp5WnUtMmpYY2RxWm1QaXZENmpTT2RldEJNM2tkNGF4NjdVM2E2WktEM1kxSUN1ZWY1SW9GTVZtTkJqeHNGUEpHTTFwUXVFVHZVMUlyVS16U0hSTXYzWm9xVFZjOE5JaDBGal9KWVNkYlNveS1F?oc=5",
-  "quelle": "TechTarget",
-  "datum": "2026-11-25",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "fanuc-crx",
+  "lat": 35.46,
+  "lon": 138.84,
+  "ort": "Oshino (Yamanashi), Japan"
  },
  {
   "titel": "Motion Mamba 2.0: Unitree G1 Demo + 6.1x Speed (Nov 2026)",
@@ -4029,34 +3829,6 @@ window.ROBOT_NEWS = [
   "ort": "Hangzhou, China"
  },
  {
-  "titel": "Universal Robots and Inbolt Make AI-Powered 3D Vision Guidance Easier to Deploy and Scale With Native Gen 7 Robot Integration",
-  "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOSU1EVW95QzNsRXZKdW9FeVVacmc4djliQkV4STRudUg0aVhhQ2ZBckxLN1hLTlptSEF6YnpHbHljV3FVZ2NBUWVycUd4bVhTYTA3dXQyeG5iUlFLVkRlVV90SXJEc0pXTDZwSW81d2tHSXlyTERZTGFWdGg2b1ktOHg4N0x5MXpTLWRPRGRDUjdrbjB2Q3lOY1RJa0hKNDVjQjFVZmZVRjU5Y0s2UUFoYXVlYXdmOWhfV3FiVTJBcmtnN09qNHNnUnpmajFIdWpNcEpnUW1mOC01bU5CMS1CQVdQZ0JHa19QcnE1UW9fM3lNNVNmUXdjWTk4VFM2UmVseEU3bkZOR0Z4NXNNbGd3?oc=5",
-  "quelle": "Business Wire",
-  "datum": "2026-11-24",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "universal-robots-gen7",
-  "lat": 55.4,
-  "lon": 10.39,
-  "ort": "Odense, Dänemark"
- },
- {
-  "titel": "Strange new materials can crawl, walk, and dig like living creatures",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261121221137.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-11-24",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "Humanoide Roboter: Die Zukunft der Kontraktlogistik?",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQc0t2LTF1Ql9OTWhFbkRQWGpYNG1LZ1Z2VGp3S1JLZWRCaW9hN1BERnhhTjdBRFotQUc5dkdBTmhUNmtwZmNyekdkLTlxWGp6OGxLTE9LRWEzUFFvT0ZBT2RxM1pINjAzMmU4b2p6cWRZZ0tpOVVjTFVOd05MbEVkSXFIeWFzTENBMzJwVjkwekREWExOcUsybA?oc=5",
-  "quelle": "verkehrsrundschau.de",
-  "datum": "2026-11-24",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
   "titel": "Figure AI patents wearable system for teaching humanoid robots through human movement",
   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObzNaWjAtc25MTHotS2xSekVYSDVURlRjeDYxbURiR0J2alNIdldRNUR6TzNrNW1VZ1ltbnZGX3VHRzVfdEhZc2d1cGg4MllaMVJNVFRoTFJPUGltZ2dBLXY0UFpheVlSeTRtUHJIWWowbFNZd3JxdWxyTGxiUDVIdWZSWUx2R21HbWIxeVFpeVNWbzBLQnN5TVVnamlJTXhoQ0YtTzJjeXVHX0VKZjBaeGdXOS1GaUhmNDFJeFBoUWQ4S3NnSG45U3ZzMk4zN08zeFdRdF9NZHNlQQ?oc=5",
   "quelle": "Robotics & Automation News",
@@ -4067,66 +3839,6 @@ window.ROBOT_NEWS = [
   "lat": 37.34,
   "lon": -121.89,
   "ort": "San Jose, USA"
- },
- {
-  "titel": "Ameca maker Engineered Arts raised $26.5M in debt, filings show",
-  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlJYS0JtM25vb1RYdTJhbHBYLXZHZC1fQkNtQ2xLYnZRN0tpeGM0anhjS1h2ZzI5eFJHODVsd1JLanJocjV0YUdoM21VcHRQSTVUc09IeFN6TE5FZlgzX2V0dFdZVVlCY05vT0QydTVGQVNRZFVwbkVzNm5ETkJxWUU4QjdVMHhJRzdZZDdSLWwzWldLR19jQlBaMA?oc=5",
-  "quelle": "Dealroom",
-  "datum": "2026-11-23",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "engineered-arts-ameca",
-  "lat": 50.15,
-  "lon": -5.07,
-  "ort": "Falmouth, Großbritannien"
- },
- {
-  "titel": "Human Stories Behind the Robot: from bold ideas to real-world impact",
-  "link": "https://robohub.org/human-stories-behind-the-robot-from-bold-ideas-to-real-world-impact/",
-  "quelle": "Robohub",
-  "datum": "2026-11-23",
-  "sprache": "en",
-  "feed": "Robohub"
- },
- {
-  "titel": "Mysterious new viruses reveal a missing link in evolution",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261122060334.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-11-23",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "Maker baut Roboterhand mit 18 Servos und Stahlsehnen für 300 US-Dollar",
-  "link": "https://www.heise.de/news/Roboterhand-aus-dem-3D-Drucker-kommt-auf-18-Freiheitsgrade-11534638.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-11-23",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Hörstel: Humanoider Roboter soll auf der Baustelle entlasten",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQbGtkOElYUXY0ZWlPVUlXeDdid2VDRW9aWXp4RjZXdHhsUXE2c05PWFMtSjlwaXhlNGJtSWFYdk5lM19RazFqUVRFT2pfTXcwd3pzRnMzZGpkRlZpUExvOUl2ZWtzdXZ6eFBhT1h3d1ZYeFljZk51SldPNUZhNVlOSk5neDM5MW4zeC1jcjFWcm9MNDZnTmZKcHY4aHZyQkQwSlE?oc=5",
-  "quelle": "radio rst",
-  "datum": "2026-11-23",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Theseus Robotics secures €455k to put robots to work in supermarkets across Europe and US",
-  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQLTZUaGpsSnF1d0lVZjZ4ankwc2lRSU5hU1NtM0RaSDVYVmNMdHJoVlJyM29Ubi00bldPNHk3UFljSGRfdER5NS02Y2xSdFYxNktmVWxkTG9pNEtrVk9QRkFiSG1YYzNhRFh4TkdFQWNueDJOWUxlV0x3LThxMEpLQl9wZ3NjSHV1YUd0NHBxMFNnOG45dDJNYmdXdW9xeDFuZTdGdnNNQ1hEN0FWZFhRNFhFbkQySU9jMXZObzJTTUgyUU5w?oc=5",
-  "quelle": "EU-Startups",
-  "datum": "2026-11-23",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Visions of Japan overrun by humanoid robot imports inspire startups",
-  "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSVI5NG1kS0VuZ3ZXaFBiM0hDZm9aRGt4bWY0aWFSc3Q5c0hob2tWUnBBcWZPbkpzcktXVVBid3UzMVZ6MnlUOExnaVhrcHRKR01GQlV5OTdaMmEyS3ZSQ1RtcXNzcHdFZWJfUy1kT0hYU21lczE4Y0RtRVJvMUlDMmJwV1k?oc=5",
-  "quelle": "The Japan Times",
-  "datum": "2026-11-23",
-  "sprache": "en",
-  "feed": "Google News"
  },
  {
   "titel": "X1 Neo, der humanoide Roboter, nähert sich (langsam) Häusern",
@@ -4141,20 +3853,16 @@ window.ROBOT_NEWS = [
   "ort": "Palo Alto, USA"
  },
  {
-  "titel": "AI uncovers hidden bladder cancer warning signs years before diagnosis",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261120075604.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-11-22",
+  "titel": "Tandem and MiniMed Advance Tubeless Pumps as Medtronic Expands Hugo and Olympus Faces FDA Restrictions",
+  "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPYjF6X21TTWF5dXlaQTdaT2VtR2FWN0dCaVBOb1NHSmExQzhpbVBtMGdqRGI4TlhaVGpYNE9lbGRweHVhUzN4SmgxMEdib0pLZktTYUR6V1lsZkgwZE1VMXJ6MkJOMG5kTW05OXFZb0VKRzV6X3Y0OFdsSEszSkRfelNkaw?oc=5",
+  "quelle": "MedReps",
+  "datum": "2026-11-21",
   "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "Employees at Eric Trump-backed robot startup lose health benefits as company's cash crunch deepens",
-  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPd0RDNndpWF9WMmU5VTlkSmJQRXVDTFpxbXJLQlYyTW9vR1FVYl9VYUJsZ2Y3eVJKdWJ4NWxMMV9kLXR3YndXMTJHTzBXRjRnVmYxclQxOE5xaUNjUVgwNnY1dk5fdURkX1liMElsS0lZRmFheUdoeGxsdzdTQTQtRW4teTZLN2tEQ0NTaTZwTDlRdkhySFV6eHBJdURrUi1IbXfSAacBQVVfeXFMTXNEMWRjMG9SMmJTbWpfV2Y0bGx3S2RyRTFERndfb2M4N0FCUEx1dXZLaC1FYmdQR2ZDbnFsa09kLWdKWlNlYnVhXzBiT3FfRG1VUmF5RWZrUjV6QnRKTTBEYjJpRGY3UW43cWdlR3BiTnNTbXQ2Z3ZOcHBJNDNWeEFBODJ0Qnp4UG0tRU1xelRuamgyUVA5STg3U3ZBV2FIckVYOW1ieVU?oc=5",
-  "quelle": "CNBC",
-  "datum": "2026-11-22",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "medtronic-hugo",
+  "lat": 41.39,
+  "lon": -72.86,
+  "ort": "North Haven, USA"
  },
  {
   "titel": "Fast schon historisch: Humanoider Roboter Unitree G1 zum Black Friday erstmalig reduziert",
@@ -4169,56 +3877,16 @@ window.ROBOT_NEWS = [
   "ort": "Hangzhou, China"
  },
  {
-  "titel": "AI may not work like the human brain after all, scientists discover",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261120075701.htm",
-  "quelle": "ScienceDaily",
-  "datum": "2026-11-21",
-  "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "Killer-Roboter: UN-Konferenz endet ohne Mandat für verbindliches Verbot",
-  "link": "https://www.heise.de/news/Killer-Roboter-UN-Konferenz-endet-ohne-Mandat-fuer-verbindliches-Verbot-11533596.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-11-21",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Humanoider Roboter lernt gerade in US-Geflügelbetrieben Eieraufsammeln",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNVWhhUzhkVVNxcGxuekhURUJvUDRGa082MEw3VERQOUNkdjFrVm9PSTA0NDZ2VGFpREhvTnphT3hnRVpwcUFMbUV1NXVKZEk5b0Y1a1RZNDFVSnhJNkMzdGNFVFRlVXFoQ1dXX3d2YmJDSVQ0bExpODdPNzZ1V3lNZ05janRYT1hvbUUtTVRqQVlQcHl1eVl0cV9BeXpzeEZuYXduZ09SYWFkQkt2Z3FJM1JjYnB0OWxuMFhZ?oc=5",
-  "quelle": "top agrar",
-  "datum": "2026-11-21",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Roboter: „Vielleicht zählen wir bald eine weitere Population, die sich die Erde mit uns teilt“",
-  "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOcFpfRmxDVkdjT3R1SHlobi14WTBpQUVWYW03SkxyOEt4LTB5WERSOE5LdzBmU001eDRoNzgzYThPd0FnMENSeEZGaVhfeW4yb0hDeWtKR2RXcWxEM1VxSllBN3J4eFZ3cDVqbkhiVkZGZF9vZjZnd0JHVEstbmQ2OEgzNkRPekVaeGxIeGdsbUdzb1pOU0xQYzQ4SUNCVUVJQXE5UHhlMFZ6ZnVXajUtbVNlaHFVUTFQakF2QkxiclZ6NzFfZEpqTkV4UUZ4d2VSZjhPYzJBWmh4OGkyMG5vSVRvVXRfS2dWWHVoWmV3NEkyLTA?oc=5",
-  "quelle": "WELT",
-  "datum": "2026-11-21",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Wann gibt es mehr humanoide Roboter als Menschen auf der Erde?",
-  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSndnSW52R1lCMW1PLW9KV2VRQ1NSdFlBZkZMSmVCQ25TSlR4ZVItNEdUbVR5YU9KQktnRHAxWnBPZThEY1lnalUyYl9vdmNEbTRKRlUya2Vzc1daV1VxVWVkbnZGTEFIR251cEVhVWRkT05yT2FrZDdsREpad1RCOG15c0ZrZmtXVmpBaS1qZC1WV1dEN1FSdTFIN2tTOGs?oc=5",
-  "quelle": "Scinexx",
-  "datum": "2026-11-21",
-  "sprache": "de",
-  "feed": "Google News"
- },
- {
-  "titel": "Booster Robotics sells the humanoid robot body, you write the brain",
-  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEtGQ09VVjdDdkpMWEMyakhqTl9hSHVLNlFlaFZwY0RYV0tGMjRZMHFYYkU2S0pQYUdwZ3hUWWdhQU1TMncyeUkxNVFqU1dDS2tIR0lwU3E0U0doZjRlZHc3Z0k0c3Q2c3V6dlU0WG10Zmhic25pYWxsRUxFVUJnc1c3X0F1NW1mNXc?oc=5",
-  "quelle": "Pasquale Pillitteri",
+  "titel": "Ameca maker Engineered Arts raised $26.5M in debt, filings show",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQlJYS0JtM25vb1RYdTJhbHBYLXZHZC1fQkNtQ2xLYnZRN0tpeGM0anhjS1h2ZzI5eFJHODVsd1JLanJocjV0YUdoM21VcHRQSTVUc09IeFN6TE5FZlgzX2V0dFdZVVlCY05vT0QydTVGQVNRZFVwbkVzNm5ETkJxWUU4QjdVMHhJRzdZZDdSLWwzWldLR19jQlBaMA?oc=5",
+  "quelle": "Dealroom",
   "datum": "2026-11-20",
   "sprache": "en",
   "feed": "Roboter-Suche",
-  "robotId": "booster-t2",
-  "lat": 39.9,
-  "lon": 116.41,
-  "ort": "Peking, China"
+  "robotId": "engineered-arts-ameca",
+  "lat": 50.15,
+  "lon": -5.07,
+  "ort": "Falmouth, Großbritannien"
  },
  {
   "titel": "Booster Robotics verkauft den Roboterkörper, das Gehirn programmierst du",
@@ -4233,28 +3901,40 @@ window.ROBOT_NEWS = [
   "ort": "Peking, China"
  },
  {
-  "titel": "Video Friday: Drone Squeezes Itself to Fit Through Tight Spaces",
-  "link": "https://spectrum.ieee.org/video-friday-morphing-robots-quadrotor",
-  "quelle": "IEEE Spectrum",
+  "titel": "Medtronic’s Hugo surgical robot ready for bigger operation",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSi1fR25IdHZyTkphWGJwQnJnQjktQzA3blJsLWlSYThaUnhXMXg0NjdEMUVfeDBYSFFTdTdVWVp2Qk9OZzhKQlBIZHpwdzJ2YUREOTU3NVFpWlpETUtNeG4tdEN3S0NWdF9pVEYtcDdoSjFmc2N5MlJIeG9ZMW50WmQ1R0dIQnEwaEh1T1ppajAxbDA?oc=5",
+  "quelle": "The Robot Report",
   "datum": "2026-11-20",
   "sprache": "en",
-  "feed": "IEEE Spectrum"
+  "feed": "Roboter-Suche",
+  "robotId": "medtronic-hugo",
+  "lat": 41.39,
+  "lon": -72.86,
+  "ort": "North Haven, USA"
  },
  {
-  "titel": "Robot Talk Episode 171 – Programming robot behaviour, with Sebastian Castro",
-  "link": "https://robohub.org/robot-talk-episode-171-programming-robot-behaviour-with-sebastian-castro/",
-  "quelle": "Robohub",
+  "titel": "Medtronic (MDT) Won FDA Clearance For Hugo In 3.5 Million US Surgeries",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNa0toR0NOZkJhUGliT29YNzMxRllraEExVXNqQ2thYXlVZ0YyNGhHeHRoWjdabmxSTGMyeGlvMVFEekhodFUwWkJUQUZpR3lvRkNyV0locW1GZlJzZjRMMllzUEphejMzbFpJTFFZcjVxZ3BzTU10VHhocVNRRGIydXB6YXpndFo5SmpmMElJeFhvY05HQUZj?oc=5",
+  "quelle": "Yahoo Finance",
   "datum": "2026-11-20",
   "sprache": "en",
-  "feed": "Robohub"
+  "feed": "Roboter-Suche",
+  "robotId": "medtronic-hugo",
+  "lat": 41.39,
+  "lon": -72.86,
+  "ort": "North Haven, USA"
  },
  {
-  "titel": "Weltrekord: 151 Roboter tanzen binnen einer Stunde synchron",
-  "link": "https://www.heise.de/news/Guinness-Rekord-151-humanoide-Roboter-tanzen-gleichzeitig-synchron-11532204.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
+  "titel": "Booster Robotics sells the humanoid robot body, you write the brain",
+  "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMEtGQ09VVjdDdkpMWEMyakhqTl9hSHVLNlFlaFZwY0RYV0tGMjRZMHFYYkU2S0pQYUdwZ3hUWWdhQU1TMncyeUkxNVFqU1dDS2tIR0lwU3E0U0doZjRlZHc3Z0k0c3Q2c3V6dlU0WG10Zmhic25pYWxsRUxFVUJnc1c3X0F1NW1mNXc?oc=5",
+  "quelle": "Pasquale Pillitteri",
   "datum": "2026-11-20",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "booster-t2",
+  "lat": 39.9,
+  "lon": 116.41,
+  "ort": "Peking, China"
  },
  {
   "titel": "Meet ANYmal X: The future of autonomous inspection",
@@ -4269,22 +3949,6 @@ window.ROBOT_NEWS = [
   "ort": "Zürich, Schweiz"
  },
  {
-  "titel": "Soft exosuit makes it easier to stand up",
-  "link": "https://robohub.org/soft-exosuit-makes-it-easier-to-stand-up/",
-  "quelle": "Robohub",
-  "datum": "2026-11-19",
-  "sprache": "en",
-  "feed": "Robohub"
- },
- {
-  "titel": "Krebs-OP in Aachen: Erster Einsatz eines neuen Symani-Mikroinstruments",
-  "link": "https://www.heise.de/news/Aachener-Uniklinik-setzt-neues-Mikroinstrument-fuer-OP-Roboter-Symani-ein-11531015.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-11-19",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
   "titel": "Humanoider Atlas-Roboter soll erstmals in Halbleiterfabrik arbeiten",
   "link": "https://www.heise.de/news/Humanoider-Atlas-Roboter-soll-erstmals-in-Halbleiterfabrik-arbeiten-11529147.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
   "quelle": "heise Thema Roboter",
@@ -4295,46 +3959,6 @@ window.ROBOT_NEWS = [
   "lat": 42.38,
   "lon": -71.24,
   "ort": "Waltham, USA"
- },
- {
-  "titel": "heise+ | Wie die Musikroboter von Ponytrap entstehen",
-  "link": "https://www.heise.de/ratgeber/Wie-die-Musikroboter-von-Ponytrap-entstehen-11490567.html?wt_mc=rss.red.ho.themen.roboter.beitrag_plus.beitrag_plus",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-11-18",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Humyn Labs raises $47M to collect real-world data for robotics",
-  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOaVZONjhZVFlhNHQ5a2hSdmVXYmJodWV5ZG1VbTN1Uk0wUi1kN2YtZmNVX0xOQUROWGJJeGJiRW9GWkJrM0NCcmVGd0pFNnBkS2c0YkRpX1dUeHpXSDFYeUx6SnNLMmRLT0Z4SE9jSDVCVkNiNU85Tk1Ud05TSUVCaFBfeXlFQl9KTldtcVJSWWZ6Z1BZVm5GeA?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-11-18",
-  "sprache": "en",
-  "feed": "The Robot Report"
- },
- {
-  "titel": "Rockwell Automation acquiring mobile robot maker AGILOX",
-  "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaGRlZkw0Y3VqWWd1UkU2N29fYmhIY0l1bXNKRnhTNEpzVkx6Q2ZTWVo1LUNmRktydDdRbGNVbEZQX2lFa0tvb1A3eFJfR2hPQld5VE5FMlJCMFEtV1hNUEtmd2dRQ3FnSHVocEZ6SEx6d2FSVVFzV2MxRkFmUmE5LXBBbHRyYmljUTU3UDhpcno?oc=5",
-  "quelle": "The Robot Report",
-  "datum": "2026-11-18",
-  "sprache": "en",
-  "feed": "The Robot Report"
- },
- {
-  "titel": "An Eric Trump-backed startup unveils a powerful new humanoid robot—and won't rule out arming it",
-  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOay05N1JJSXFwUk1VakFZM3ZXRVVsSkEyWVhiSlVoUmt2b2c5bzJCcEx5cGE3WU5qbktYemF5WVBPZFlsMTd0NmJCM3ZNSnhBYndUblI1SHBvNTdNR0d0ZWNzS0xJOVNTS0hFZ3NoY05ialAwUHdLdlozNU5XbDl4ek05VlV4UWJQRDdvTw?oc=5",
-  "quelle": "Fast Company",
-  "datum": "2026-11-18",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Remedy Robotics raises $62M; Capstan’s mitral replacement robot progresses",
-  "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPbkNWeFJxekVaXzlXSkxJUDIxYUVINHg1YTJldVowbEc3T0FFaEtkS0ZfNVB6cElOeXdBeVhYV0NidFJ6MWphdEtsVHllVlRHbHN0VlFHWTY5dzdqV2hjT1JqbXJVN19RM0t3UDFBdDZDMlFfNGtVLVdob2Y0ZnFNem5XdGZzelZmTXlCOFpyRnVTcUpfT3UzMkUtTDJPT054Y1ZpaTJFN0JYcGo3bzFDcGJR?oc=5",
-  "quelle": "MedTech Dive",
-  "datum": "2026-11-18",
-  "sprache": "en",
-  "feed": "Google News"
  },
  {
   "titel": "Lei Jun Addresses AI Deployment Challenges at APEC Summit, Says Xiaomi's Humanoid Robots Already Doing Factory \"Internships\"",
@@ -4373,54 +3997,6 @@ window.ROBOT_NEWS = [
   "ort": "Waltham, USA"
  },
  {
-  "titel": "Robot swarms trained by trial and error in simulation keep working on real robots",
-  "link": "https://robohub.org/robot-swarms-trained-by-trial-and-error-in-simulation-keep-working-on-real-robots/",
-  "quelle": "Robohub",
-  "datum": "2026-11-17",
-  "sprache": "en",
-  "feed": "Robohub"
- },
- {
-  "titel": "Mechanolumineszenz: Forscher machen Softroboterbewegungen ohne Strom sichtbar",
-  "link": "https://www.heise.de/news/Mechanolumineszenz-Forscher-machen-Softroboterbewegungen-ohne-Strom-sichtbar-11527225.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-11-17",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Exclusive | Genesis AI, a Robotics Startup, Raises $500 Million",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTWFFQXhWNzlaWHRMZ2E5dWdTY0pIa2dVci0wa0VETFVvZXRzS2Z3Vm9uenBueTdiNFVpQmxXTHBGUm1IS04tdEJuaTJKY0hoVHhsSWVhOGNFeUcyc09LSlV3aG05bzMycGZDa29JM3hvRFp1bm1UV1ZLblBFdzBMdVdMSzh4Zlk3M1drZm8tNUIyQ00?oc=5",
-  "quelle": "WSJ",
-  "datum": "2026-11-17",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Eric Trump’s Robot Soldier Startup Fails to Pay Employees After CEO Bought a $4.6 Mansion With Company Funds",
-  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYXh6aDc3eWVvMS1yTTItellVTldLOVhYRF9qLXZQelNzZlNxT3ZVQS0yZFlWQ2lOcEhQdjdpZ3FBLVhfa2pxdUt5cHBXemg5RzlBMmVoMVFqVWdDVTJnTFJsRWRaUWtZcl9lLWdQckJyQmFBLW5XRHp2SkFJbjVRS2hoeXNkYWc1SGcwRm9rb1MyZ3lDd0tVdDVHakF4M20ySzg4Yg?oc=5",
-  "quelle": "Futurism",
-  "datum": "2026-11-17",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "French robot maker Genesis raises $500 million at $3.5 billion valuation",
-  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQlJMSlpCWFVKaDFXTDB6M1FBSnBqLUs4U3AzNXVTdXpNOHA2Z2hVVHVFdlNzUlNSNEhaMDlQUmcyUlhCcEN6ci1WUjU1MC1OV1NfYXhTQmFRQmo4U0FZWUxPSFdqNG9ubmptX1hVeVUtMDhVVlJGWkRVaXZydnBrMkNZS3pJRjFER1hFN2c2N3ZHNi1VVFFNVDVqY1dOS3M4NXBEOTdlSW9xczVtcE95bEdWbDBhNUxZZWYw?oc=5",
-  "quelle": "Reuters",
-  "datum": "2026-11-17",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Genesis AI raises $500M to deploy glove-wearing robots",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxObHhyRC1XRF9xXzdGcUtGZWtOVDdnT01na21ranFlSE1LcnNCVU9PZWltd21oaVpmblZ2djduZzdDNlJIeG93U2ZaM0xmYWd1TkhPRXplek0zRHdOM3BhclhLdXlkVzJGclZ6UmdqYmJKU1Q5aU5ZOXA1c3ZwSktERGlIQW1BNGR0aXE4Nzh6SkdWcEswUVQzOUtPdi04Njg2VHY4ZmswNA?oc=5",
-  "quelle": "TechCrunch",
-  "datum": "2026-11-17",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
   "titel": "GXO plans up to 1,000 Apptronik Apollo humanoids if its 2027 warehouse trials pass",
   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPeldYUVdhYkhDZ1VmeV8xeDM2RDgxX2Y4U3h2eGI2SEt4LWRtUXFhNEhyQmVCcVYzZDR0N2Z5SWcyRk5rV3p2MWVDZXp6djQtczdrQ0lIemRSRkZubEpzUlo3Ym9GekhBTllvZVBwWDR6aEt2QnB5MlFHc3BmU3ZPdjB0NzhiNjhGYUFIYW93?oc=5",
   "quelle": "The Gadgeteer",
@@ -4445,60 +4021,16 @@ window.ROBOT_NEWS = [
   "ort": "Austin, USA"
  },
  {
-  "titel": "Can Robots Bring Stroke Surgery to Remote Hospitals?",
-  "link": "https://spectrum.ieee.org/telesurgery-stroke",
-  "quelle": "IEEE Spectrum",
+  "titel": "‘Old Dogs, New Tricks’ in AI. Washington, Nvidia & Aibo. ARD #207",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9RZFVob0xvVGhzNEJnb3ZtU3dOczJHdzBpTTkwQ09PR2cwZnFJQ1VBX19nckNLTElvWXJNNTZkcTJDVE12c0JXSFpyaGpuWHp2UFhZTlNwRFFKTWxiWTdHQTJGRXJsSjNrQkJoZ2VmNlBRVTlLYllRVF9oQmlkQQ?oc=5",
+  "quelle": "AI: Reset to Zero",
   "datum": "2026-11-16",
   "sprache": "en",
-  "feed": "IEEE Spectrum"
- },
- {
-  "titel": "28 Zero-Day Findings in Under Two Days. Is Robotics Security Keeping Pace?",
-  "link": "https://spectrum.ieee.org/zero-day-robotics-vulnerabilities-vicone-security",
-  "quelle": "IEEE Spectrum",
-  "datum": "2026-11-16",
-  "sprache": "en",
-  "feed": "IEEE Spectrum"
- },
- {
-  "titel": "Watch the IROS 2026 plenary and keynote talks",
-  "link": "https://robohub.org/watch-the-iros-2026-plenary-and-keynote-talks/",
-  "quelle": "Robohub",
-  "datum": "2026-11-16",
-  "sprache": "en",
-  "feed": "Robohub"
- },
- {
-  "titel": "Russland verzögert Verhandlungen über Killer-Roboter-Vertrag",
-  "link": "https://www.heise.de/news/Russland-verzoegert-Verhandlungen-ueber-Killer-Roboter-Vertrag-11526897.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-11-16",
-  "sprache": "de",
-  "feed": "heise Thema Roboter"
- },
- {
-  "titel": "Robo-soldier startup backed by Eric Trump misses payroll, may collapse",
-  "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSEF0S2EzRXozeVdvVHdyTkVCRDF2Z0ZhenNTb09xM3BKU0VVYWFvNXRpa3lEbTlxbTNqTFU2amtzdm9oSzZBRExBNFQxZEVPM0hNNHRrdXFsRGl6cnlkSktyZllqaUtxdkl2LVVQaUtXcWpyUEhKMHZuX2dfVTY0V256Wm80dTU0RkFTQkVIdWxBVGxJWHJHemdrYnRWa2M3bHhxVG9ORC0?oc=5",
-  "quelle": "Ars Technica",
-  "datum": "2026-11-16",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Silicon Valley startup showcases humanoid robot with human neurons",
-  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMmctanpzd1hWemx1a19pQzRkOG8xZ3FQclVyUG1rRy1UMmI1ODM5WUhaRGltQXMtZzAzZHI3VjZwTzZJQmRqekxIem41cWgtMkU5Zmh3SU1vNTFKY0dpSlBRejhFYzNqWGdsbFRIejRRbGR1ZC1BQ2VwWEpQdlNsY2s3QUwxazk1bUdNbkQ4cjZyOFkxbHR1amQ4d3o1cGdobExyR1ZyZFpWUQ?oc=5",
-  "quelle": "TechTarget",
-  "datum": "2026-11-16",
-  "sprache": "en",
-  "feed": "Google News"
- },
- {
-  "titel": "Exclusive: Italian robotics startup Mosaico raises €7.5m to tackle AI’s data problem",
-  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9xWDdmeC1RV2tQN3VDU0cxSXJQRG93aXAtQnJjNm9VUDFFbkNrUlhpNmlzR0YyS0xYdmJlc1JfenAwaTJfM2VZZnptZ3lOX2g2c1A4WXp5OXRMVkxFOVNqSkM0bXI2RmxoVjdYOFZITDhuZXZBV3dJZA?oc=5",
-  "quelle": "Sifted",
-  "datum": "2026-11-16",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "sony-aibo",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
  },
  {
   "titel": "GXO and Apptronik target deployment of up to 1,000 humanoid robots",
@@ -4513,28 +4045,28 @@ window.ROBOT_NEWS = [
   "ort": "Austin, USA"
  },
  {
-  "titel": "Why Skydio Built a Lopsided Drone",
-  "link": "https://spectrum.ieee.org/skydio-f10-lightrunner-asymmetrical-drone",
-  "quelle": "IEEE Spectrum",
+  "titel": "Transformers Rolls Out a $1,299 Upgrade for Its Self-Transforming G1 Optimus Prime",
+  "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1QMHFndEtrckY2SHZ6ZVJzMVhIU0dzMWY3UDFNUmhYXzdfSlZkenQ5R1l3Qm9XY29vM0JaNWFDai10cnc4WTNhZUtVeWNnd3RwT1RFaVUtcXM2VnFYeEV5RldXdlozdV9rSlE4ekl2OW9aQkNvOExj?oc=5",
+  "quelle": "Comic Book Resources",
   "datum": "2026-11-15",
   "sprache": "en",
-  "feed": "IEEE Spectrum"
+  "feed": "Roboter-Suche",
+  "robotId": "robosen-optimus-prime",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
  },
  {
-  "titel": "AI discovers a hidden heart signal that could predict sudden death",
-  "link": "https://www.sciencedaily.com/releases/2026/11/261112230456.htm",
-  "quelle": "ScienceDaily",
+  "titel": "The Sony Aibo was a robot revolution dressed like a dog",
+  "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWXp0dW9mS29oNUs1YWtFNENFUU12OERIQk9LOXZMR21ITFBNNEZtdXRoWm85dlRjYmJ1WExhNnVZeG8xQ3lBSTFsRE55aU1sZTVaVkVvd2NOZFFvWUZnZ0FicU1SWUVmNWUwOURubW9iLU1kT2FNRmFiOXNQUWllRlJR?oc=5",
+  "quelle": "The Verge",
   "datum": "2026-11-15",
   "sprache": "en",
-  "feed": "ScienceDaily"
- },
- {
-  "titel": "Robot startup Foundation fails to pay employees. Then workers realize their CEO borrowed $4.6 million for a luxury home: ‘corruption in plain sight’",
-  "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQX09BdmNyQ1kxRXVtM0JaRzRueEl3MFJ0WVZ0b2ZBWGJZaF9HZnRvWHVQc3lZb3ZFdmtHTFhVRmVqM3lPSG9OSUhPYW5EMDktc2x3MkxfTXZRYUNDOXFrMUJoY2xPN0dfS0YtdnBGZFNOSVQ4SDVCc2JGR1FRbzlKVU1oY2o0QjZXNU9hcmJGM3drelh1cXZCbkZrWFJyZldT?oc=5",
-  "quelle": "Yahoo Finance",
-  "datum": "2026-11-15",
-  "sprache": "en",
-  "feed": "Google News"
+  "feed": "Roboter-Suche",
+  "robotId": "sony-aibo",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
  },
  {
   "titel": "GXO Inks Apptronik Deal to Scale Apollo Robot Deployment",
@@ -4597,18 +4129,6 @@ window.ROBOT_NEWS = [
   "ort": "Waltham, USA"
  },
  {
-  "titel": "ANYbotics begins deliveries of explosive-zone robot",
-  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTNNM3pJSXdWc1praEtYVlBxMUpwS3Z6WUtJZjFVUk9YS2pDR0tfTGZzUnM0b2Vobm9NMmM5OFJnZWlvRWxMM2xfYWtTWGx4ZnFWaWVjdzlVTW1GYWFfTExXd1Y1NmU0VHA5bjBHa3JMSWVRdmtMYXVFdjFHWTB0ZG9QMmdfdw?oc=5",
-  "quelle": "IT Brief UK",
-  "datum": "2026-11-10",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "anybotics-anymal",
-  "lat": 47.38,
-  "lon": 8.54,
-  "ort": "Zürich, Schweiz"
- },
- {
   "titel": "Europäische Roboterwoche: KUKA lädt zum Mitmachen ein",
   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPX0o1azdmb1pJdndOMUtscnFmb010Vjk5QzJEdlczX28xZUc0WV9OZFlucmJDR1RKa3IzMHZMX2E0ZDAzV1dVbnpMMXIzbWp2bVZoeWV5TjQ1dmtteEpVTlZ5Y191R05INW00YnRSb0xUb0NyeXZRcUZmS1YyazdjU3FrTXVTTklPRl9WeWp4ZXhpWm1WR1BHLW1iQlNzZmpvQVpMUlFWZDFoSXFSV1ktZzA4Y1FtWDM3T1JhZEFtaHl4ZTg2UzFaX3lQOVV3UQ?oc=5",
   "quelle": "B4B Schwaben",
@@ -4621,6 +4141,18 @@ window.ROBOT_NEWS = [
   "ort": "Augsburg, Deutschland"
  },
  {
+  "titel": "Servo Sistek - [New] ABB IRB 6660 Robot Motor",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSy1pN0lMa0ktbkVaTEloQTdOa2JxanlDWGgyOEtDemVpOWFMeGJpQzhwMzdqOXFLdTY3Uzd5SzhfUnBLS0lPRURUTXBzMm5td1RRWHN1OFVtdmRoZnBYc3l0cUNMV0ZNdHdYcHdieHhjTENEcTVwRDlteDNPVlRHOWFReGFLV196NGZCb2tBcEpOamVRa3FiTnFERU1wckh2akE?oc=5",
+  "quelle": "다아라",
+  "datum": "2026-11-10",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "abb-irb-6700",
+  "lat": 47.38,
+  "lon": 8.54,
+  "ort": "Zürich, Schweiz"
+ },
+ {
   "titel": "Boston Dynamics: Humanoider Atlas-Roboter jetzt auch auf Rollen unterwegs",
   "link": "https://www.heise.de/news/Boston-Dynamics-Humanoider-Atlas-Roboter-jetzt-auch-auf-Rollen-unterwegs-11518574.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
   "quelle": "heise Thema Roboter",
@@ -4631,6 +4163,18 @@ window.ROBOT_NEWS = [
   "lat": 42.38,
   "lon": -71.24,
   "ort": "Waltham, USA"
+ },
+ {
+  "titel": "ANYbotics begins deliveries of explosive-zone robot",
+  "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZTNNM3pJSXdWc1praEtYVlBxMUpwS3Z6WUtJZjFVUk9YS2pDR0tfTGZzUnM0b2Vobm9NMmM5OFJnZWlvRWxMM2xfYWtTWGx4ZnFWaWVjdzlVTW1GYWFfTExXd1Y1NmU0VHA5bjBHa3JMSWVRdmtMYXVFdjFHWTB0ZG9QMmdfdw?oc=5",
+  "quelle": "IT Brief UK",
+  "datum": "2026-11-10",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "anybotics-anymal",
+  "lat": 47.38,
+  "lon": 8.54,
+  "ort": "Zürich, Schweiz"
  },
  {
   "titel": "ANYbotics begins deliveries of ANYmal X robot for hazardous industrial environments",
@@ -4657,15 +4201,15 @@ window.ROBOT_NEWS = [
   "ort": "Waltham, USA"
  },
  {
-  "titel": "Xiaomi: Humanoider Roboter absolviert Acht-Stunden-Schicht",
-  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ucDQ1TXVmc0VhdXc2UGE4UHgtWnZmUGtxZTFEeXlNdEpuaEJMLWZBTWxMVVVDVkFRQjJTSUF3eW1yVU0tRDhrVjlEamZ0WkNoVEdPVDhEUlZpQ1ZYckNURDE2RGZJRjdHQU4tUw?oc=5",
-  "quelle": "it-daily.net",
-  "datum": "2026-11-06",
-  "sprache": "de",
+  "titel": "X-Humanoid Releases Hi-WBC Whole-Body Control Model for Tiangong Humanoid Robots",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSTJmdUNMZkpSM2wybFVJdkgxbEtiTl9LVTdtNUR3YllUcVNBSTdKaGxDenZQNWhDdVNnU2F2R3Zhbmdicl82NldLV185ZHp0RWxlU1pYWmwwY0IwY0lieVJFSExPb2c1YU1YNEluTlhGNk9nZ0cwWDhIeFpOTkZrZUFzVmJJZkUw?oc=5",
+  "quelle": "Pandaily",
+  "datum": "2026-11-07",
+  "sprache": "en",
   "feed": "Roboter-Suche",
-  "robotId": "xiaomi-cyberone",
-  "lat": 40.03,
-  "lon": 116.3,
+  "robotId": "x-humanoid-tiangong-ultra",
+  "lat": 39.79,
+  "lon": 116.51,
   "ort": "Peking, China"
  },
  {
@@ -4705,16 +4249,28 @@ window.ROBOT_NEWS = [
   "ort": "Odense, Dänemark"
  },
  {
-  "titel": "1X Neo: Der sanfte humanoide Haushaltsroboter, der wirklich hilft.",
-  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb0huR2YtVTMxbjhMSG54b2xQMUhSMVNMNVZvbG5DWnd3MzhZMktTUUpfc2pQTUpwb1FIdzBDQXFjQURBT1pJTHI1ZXFEMGZfbFUxNXpTdVg5YzlscGQzUEk5UzlDekk4NVBlWkVmS2ZJSjJ5bG1TSm9FUmk5ZkdObEl0SU1ET0szaHVsN1FwaHB1cTQ?oc=5",
-  "quelle": "quasa.io",
-  "datum": "2026-11-05",
+  "titel": "Agility Robotics begins trading on Nasdaq",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE11SzVRNzAzSWJPeUtneGxRWlZsZ25ld05XRW0wMWwtTUs1ZmlSb3RrVUVfQXRvbUtiY3ZvZ19iSV9EeHVld3Q1S3dFY09yY21rT1REUWtCbzYtT3FjSldkTEVnRlY3eS00UGxYWkVwMmNiQVNSenBNMkVqTkQ0QQ?oc=5",
+  "quelle": "The Robot Report",
+  "datum": "2026-11-06",
+  "sprache": "en",
+  "feed": "The Robot Report",
+  "robotId": "agility-digit",
+  "lat": 44.94,
+  "lon": -123.04,
+  "ort": "Salem, USA"
+ },
+ {
+  "titel": "Xiaomi: Humanoider Roboter absolviert Acht-Stunden-Schicht",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ucDQ1TXVmc0VhdXc2UGE4UHgtWnZmUGtxZTFEeXlNdEpuaEJMLWZBTWxMVVVDVkFRQjJTSUF3eW1yVU0tRDhrVjlEamZ0WkNoVEdPVDhEUlZpQ1ZYckNURDE2RGZJRjdHQU4tUw?oc=5",
+  "quelle": "it-daily.net",
+  "datum": "2026-11-06",
   "sprache": "de",
   "feed": "Roboter-Suche",
-  "robotId": "1x-neo",
-  "lat": 37.44,
-  "lon": -122.14,
-  "ort": "Palo Alto, USA"
+  "robotId": "xiaomi-cyberone",
+  "lat": 40.03,
+  "lon": 116.3,
+  "ort": "Peking, China"
  },
  {
   "titel": "Xiaomi’s CyberOne Humanoid Robots Finish a Full 8-Hour Factory Shift Sorting Car Panels",
@@ -4727,6 +4283,54 @@ window.ROBOT_NEWS = [
   "lat": 40.03,
   "lon": 116.3,
   "ort": "Peking, China"
+ },
+ {
+  "titel": "Xiaomi’s humanoid robots sorted car parts for 8 hours and recharged twice",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZjRfUUtzSlJRX0ExTHJ3Q01HUlI2QmU2Zk5CeXE4d2FWcGJqelRiTHhBektCQllxZHdNWXhId25qak9OdVFGNnVMZnpRSUt1dWVaMHFlZDRJMWpvMUt5bEhXVGZUcndTZlRDMnBrZGFsckRqWUhYWHBwYld4ZktYbXBGeEZ4bnF6VHh6TTRUNnFXRnlXVlo3cFhFbW5QOTQ3emFXekFXZw?oc=5",
+  "quelle": "Martin Cid Magazine",
+  "datum": "2026-11-05",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "xiaomi-cyberone",
+  "lat": 40.03,
+  "lon": 116.3,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "Xiaomi humanoid robots complete 8-hour shift at EV factory",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPMmNXcmducEU4Q0pTN1ptdFhzNXo4alIwVDdpdk1tWHZ4RGpQczY1ZTJOejVfSzdpZ2lKS3BWTTByR1JBc3VOX0xTa0IxaVVpRzFrc0tUVkd6Q0NzNURJaWNxT2RJeEs5WlVqdDZoVVVwWUhMLW1NcEdXYm84a1NGb1RYTWhVeUE2QWR5Ym0zc3ZIVmtGSG1YdDlNc1FtVWFxRXFuZFY5Rkk3QQ?oc=5",
+  "quelle": "NewsBytes",
+  "datum": "2026-11-05",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "xiaomi-cyberone",
+  "lat": 40.03,
+  "lon": 116.3,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "Xiaomi zeigt humanoide Roboter bei Achtstundenschicht im Autowerk",
+  "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5UdW91LUV3ODViUjl6b1ZmUWYzWTBwSnp6d0c5RkExOWlFS3l1eEt6VHNUYjlXdVNMaUZGSGNQTjBrTjRtY2M4SWF2d3dZZ2ZvcWFkTmJyRWstNTRlUFVJVGdzdTdhVGRrZldmX0dpOU1kMlE0YTVkTmN3?oc=5",
+  "quelle": "Tuningblog",
+  "datum": "2026-11-05",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "xiaomi-cyberone",
+  "lat": 40.03,
+  "lon": 116.3,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "1X Neo: Der sanfte humanoide Haushaltsroboter, der wirklich hilft.",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOb0huR2YtVTMxbjhMSG54b2xQMUhSMVNMNVZvbG5DWnd3MzhZMktTUUpfc2pQTUpwb1FIdzBDQXFjQURBT1pJTHI1ZXFEMGZfbFUxNXpTdVg5YzlscGQzUEk5UzlDekk4NVBlWkVmS2ZJSjJ5bG1TSm9FUmk5ZkdObEl0SU1ET0szaHVsN1FwaHB1cTQ?oc=5",
+  "quelle": "quasa.io",
+  "datum": "2026-11-05",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "1x-neo",
+  "lat": 37.44,
+  "lon": -122.14,
+  "ort": "Palo Alto, USA"
  },
  {
   "titel": "Xiaomi’s humanoid robots work a full 8-hour shift in its EV factory",
@@ -4744,18 +4348,6 @@ window.ROBOT_NEWS = [
   "titel": "Xiaomi humanoid robots complete eight-hour shift at automotive factory",
   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPaEpKTXRuekEyLWNVX2tZc2E4NW8zQ1J3UzNJZHFONk5PaGdnMzlQbmpXeDZoNEc2UFdrX3lncnlwU3k5RlZtWHNmNWgzdU5aazMwLUFuNHB6RjJGSWN4YXVJNy1ZbXBGclYzbFV3NW9Va190empXQnR6MXRxVHNCaHJhWTQ5VDJwWnZvQjNhakFMVkwwYzVxT01JSmY2Mnc2VWlzdHZqbGlJMTBKWVRhV1hHZUt2c2lpYUkxOS1CQUZYamhEV09tYkRURlVVNE5wOHVHZGpoVTZYY0RCbldhZmVR?oc=5",
   "quelle": "Mid-Day",
-  "datum": "2026-11-05",
-  "sprache": "en",
-  "feed": "Roboter-Suche",
-  "robotId": "xiaomi-cyberone",
-  "lat": 40.03,
-  "lon": 116.3,
-  "ort": "Peking, China"
- },
- {
-  "titel": "Xiaomi’s humanoid robots sorted car parts for 8 hours and recharged twice",
-  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZjRfUUtzSlJRX0ExTHJ3Q01HUlI2QmU2Zk5CeXE4d2FWcGJqelRiTHhBektCQllxZHdNWXhId25qak9OdVFGNnVMZnpRSUt1dWVaMHFlZDRJMWpvMUt5bEhXVGZUcndTZlRDMnBrZGFsckRqWUhYWHBwYld4ZktYbXBGeEZ4bnF6VHh6TTRUNnFXRnlXVlo3cFhFbW5QOTQ3emFXekFXZw?oc=5",
-  "quelle": "Martin Cid Magazine",
   "datum": "2026-11-05",
   "sprache": "en",
   "feed": "Roboter-Suche",
@@ -4816,6 +4408,18 @@ window.ROBOT_NEWS = [
   "titel": "Meta & China’s Fourier: A Humanoid Robot for Muse AI Agent",
   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWWFrUm41VGlrbHRQSFU2WUFFS2hMVGNFUEFlTlgwbnVCUlM0WXFkRzR5NzJMM0JoUlBTSkdFSjhKUHdfeHlzb0dOZHBYdGx6MDhtWVhUNlBNOG1jcldTX05GM2JoZVJlSHJCUm1VZ2xtakF2ZmxoSS1RQWRvQTNNTmdRWDVscWNGZUE?oc=5",
   "quelle": "AI Magazine",
+  "datum": "2026-11-03",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "fourier-gr3",
+  "lat": 31.23,
+  "lon": 121.47,
+  "ort": "Shanghai, China"
+ },
+ {
+  "titel": "Meta Reportedly Builds Humanoid Robot With China's Fourier in Just Three Months",
+  "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5rY0poUTNiT2JCY2hZWXF1R1BGWVI4ZW5iOHdpb1J3WmFWRTQtcGs5dXVTUHNmVGNwSEtZN2Y5cmZiRFFxQ2xseHAxRjNFY2JIRkV1VDVEQXBMUDFGZFZaM0J1X0lPcDFHOTA2MGMwS2VWYlRnT2RBUktDSXI?oc=5",
+  "quelle": "eWeek",
   "datum": "2026-11-03",
   "sprache": "en",
   "feed": "Roboter-Suche",
@@ -4945,8 +4549,44 @@ window.ROBOT_NEWS = [
   "ort": "Zürich, Schweiz"
  },
  {
+  "titel": "ANYbotics liefert neuen Inspektionsroboter aus",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTldpczlqd1ZySmM1QmVSTEJPZmRRRXNnUzNQQUlNMVA2RUtaTnAwSFZENEhPNm56MmNqZXp1UEw0Ml9EekMtTk9GSU44LWxyaGY2RnlXWGFtVGFBdjgzSEMwUFRlNnU4THlXenl4LVZxbmZWWlEyc1BDaU4wdlZnTV9OcEtIdWRxWF9pdGwwQlV3YnBpaUE?oc=5",
+  "quelle": "punkt4.info",
+  "datum": "2026-10-29",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "anybotics-anymal",
+  "lat": 47.38,
+  "lon": 8.54,
+  "ort": "Zürich, Schweiz"
+ },
+ {
+  "titel": "Distalmotion CEO on Why DEXTER Is Built for the ASC",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMm5wdURodUMxRnk5cDlneGsybXBnQkxBV2NBQTJPNGxpdWthOFAwRklpVWFNZHoxQ1BXYlFhbkhrZmR4ams1cGtXRXVkOV84VFpSYVo5a1NPSWJUUXplVkVsc3g0YlBVdEpJNzZpM3VFQUhzbWlfN3VTSUlVOExkQmlfdENCMEdJSkJ0TkUtX19GRlZyZXpIVlFlVExXS0dxRzBwcA?oc=5",
+  "quelle": "Medical Device and Diagnostic industry",
+  "datum": "2026-10-29",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "distalmotion-dexter",
+  "lat": 46.55,
+  "lon": 6.67,
+  "ort": "Epalinges, Schweiz"
+ },
+ {
+  "titel": "Kuka: Mit physischer KI in die Automation 2.0",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSGlBeUZzRHBUUXZrbm10cWVWdVRTY2liN0dXZkZFMXlucGdrdmtkekJRU0dFOHl6U3k1Q1BLZmxiVlhIWHNLU0luc0ZVd0lyRXU4d1NiZ3B0YmR2UzFxTmtCdHUwc185UUY1enRzQ24wZl92eElPXzk5b3hMdmZBcTVoeFhkZElsTUxoNVFMNzByeVdUcTlR?oc=5",
+  "quelle": "Automationspraxis",
+  "datum": "2026-10-27",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "kuka-lbr-iisy",
+  "lat": 48.37,
+  "lon": 10.9,
+  "ort": "Augsburg, Deutschland"
+ },
+ {
   "titel": "Unitree H2-X humanoid robot stumbles during Kung fu demo in China, sparks safety concerns",
-  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeUNnXzk1UVFfNnlEMzlQb0VwQVFfckZROUJBUHd6d0Qzb2ZlVkUxS3VadXR2UU05QjhnaWk2OGZMMVVCOVFZMUY0ejdxb3hNWUNNN1hXZ0FkUHRvMXJmV1ZwX1F2QlA3UFp5NWo4ejJfUkhJTXdBMkFBNk1mY25uNkZYWTY2dkRNNnV2cERGQ19fWVFFejdTTWdiOXVzZEFzNk9faTNkNmR0ZU0wTEE4Z2FKNDhMeHRjMlUyR0NBeFkxOGdLMHNRTkhHWEE4bjVpQVVUTVZtZ0VxTDVkTXIzWDcybHpDaUZIZVE?oc=5",
+  "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQeUNnXzk1UVFfNnlEMzlQb0VwQVFfckZROUJBUHd6d0Qzb2ZlVkUxS3VadXR2UU05QjhnaWk2OGZMMVVCOVFZMUY0ejdxb3hNWUNNN1hXZ0FkUHRvMXJmV1ZwX1F2QlA3UFp5NWo4ejJfUkhJTXdBMkFBNk1mY25uNkZYWTY2dkRNNnV2cERGQ19fWVFFejdTTWdiOXVzZEFzNk9faTNkNmR0ZU0wTEE4Z2FKNDhMeHRjMlUyR0NBeFkxOGdLMHNRTkhHWEE4bjVpQVVUTVZtZ0VxTDVkTXIzWDcybHpDaUZIZVHSAe8BQVVfeXFMTkQ3d3pmSUY3SGpEMnJ5eHlfRThoZHdZVDM0Umg1RWpnNlJKRzN2WV9xWkJpaFJTQTFwS3c3MDlGUXFzOV8yNVRnVXMtZ2xHU2doQ3NDTTdFbmx6elZzTmJMbGdQOWpMM0pyZGFnaVhZOUVISi1fWUg4YjNQUV9DRDNKWEN3UVlJdHJxdTJ4Y2dsNjFYRHlqX0pZdkxubGZMUVlsdUttSHJoZ0pRUC1JQ1JNMUE1WkdzMVpUSUo5cUJra0ljZ3JiQXZKbzROS1ZJYkdkempHUXJRbkpiOG9Obm93TGJmYkJvOXpfSTlNeDQ?oc=5",
   "quelle": "Education Times",
   "datum": "2026-10-26",
   "sprache": "en",
@@ -4981,6 +4621,18 @@ window.ROBOT_NEWS = [
   "ort": "Zürich, Schweiz"
  },
  {
+  "titel": "Massive FANUC Training Academy expands US robotics and industrial automation education",
+  "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNVEl6UEZud1o3R3N3d2ZkQTlhWnd4UU0xVEdld0ZiSjZEVkxqUjd4OHluZG9sS3FySVNzS3ZTZEFNWUN3X0tFdFlpby1aMnhTc3otTXpHQWcyWUNLUldmSTFvOFNTaXd4cTl3ZURoajYzOTJIV0tKMEtXT21jaVRzMjByUFdGRVA4SklUN1NPb1FVdGNCSTFiTWdtWGxZd0pzdWYwZ2U1OWY2VzFaT29RSjNmdnBpaGk5d3FTenNvSEdEaFJJV3hlSTd3?oc=5",
+  "quelle": "Today's Medical Developments",
+  "datum": "2026-10-24",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "fanuc-crx",
+  "lat": 35.46,
+  "lon": 138.84,
+  "ort": "Oshino (Yamanashi), Japan"
+ },
+ {
   "titel": "Unitree’s H2-X Shows China’s Robot Ambition",
   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTjBGM1czZmZqNHU4Y1pmeUFEQTVtYVkzUkxYWHJqc3NfcGRYUXpoaUFlUHlBdExyZmpMTEU0endzRHBxaXdaNy0tSzljVEktcFgzZmxqQmpjLWdxTmFjTWZGdXJzb295bFNqcGQzMGt4akMwOTJnaExJME1wUUVIMnZB?oc=5",
   "quelle": "NAI500",
@@ -4996,6 +4648,18 @@ window.ROBOT_NEWS = [
   "titel": "Unitree unveils H2-X Kung Fu Legend Guardian, sparking discussion on potential of humanoid robots serving as security guards",
   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pMm44ektYWkFCWUZuMmdaUjE2M3dkeVdYQ181S1NocWp5a0lJb0J0QTlBV3IzRkVOYkVXQV9KcHpoYTMwLVVuMUdmT3M0cDZGWXFjZUx5d3NQQkRqV2ViVzBB?oc=5",
   "quelle": "Global Times",
+  "datum": "2026-10-22",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "unitree-h2",
+  "lat": 30.21,
+  "lon": 120.21,
+  "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "China’s Unitree Shows Off H2-X Robot With Kung Fu Moves and Rescue Skills",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNejByRENoRnRwNmFjTHdzcTFMYTlwZ25jaENTNS1ucV9iQjNwT3ZBQnVydHFjU0EtYzNaMHBEOE1rRW92OXpERnVRa2Z2ck9zOV84VHhQNXdMeFF3R0g5YU5NSktudnAxb1BQTlM2S0pkSUtudXAyRDNHV0JIVDhGeUs4MkRYRTZKRGdGM0lYUndEcHhVYzBpb3lBcDdNdw?oc=5",
+  "quelle": "TechRepublic",
   "datum": "2026-10-22",
   "sprache": "en",
   "feed": "Roboter-Suche",
@@ -5041,6 +4705,18 @@ window.ROBOT_NEWS = [
   "ort": "Palo Alto, USA"
  },
  {
+  "titel": "ABB IRB 1700 Robots: 20% Faster Cycle Times",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTENfcTN4LVZucGN0dE9iMkV0ZXdwUGtDMW9abTFpSGFiMGtyd0h4bllUV0JuWHdGVXZPMFZhUUxlMkZlWnRkNUdMQnVOSjY0dzhnYmduanRCTHB2RlN6YUNkb2lXTExUUXBrSlZ5aHlPVk00QXRIOTQxT1BDM25XbE5WNU0yd1BVZTVJV002WlgxQjEtR3p0ekhnMUFmUXhYYzRBZ3hkdw?oc=5",
+  "quelle": "Supply & Demand Chain Executive",
+  "datum": "2026-10-21",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "abb-irb-6700",
+  "lat": 47.38,
+  "lon": 8.54,
+  "ort": "Zürich, Schweiz"
+ },
+ {
   "titel": "Neue Batterien: Humanoider Roboter Digit 5 lädt 9 Minuten, arbeitet 90 Minuten",
   "link": "https://www.heise.de/news/Neue-Batterien-Humanoider-Roboter-Digit-5-laedt-9-Minuten-arbeitet-90-Minuten-11492234.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
   "quelle": "heise Thema Roboter",
@@ -5077,6 +4753,66 @@ window.ROBOT_NEWS = [
   "ort": "Hangzhou, China"
  },
  {
+  "titel": "Lifeward’s ReWalk® Personal Exoskeleton Demonstrates",
+  "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQMnNCRFFqZHk2RGNPcTk4ekk2LXJvSFh3TXhxRHZFbjZNV2FtNUtlQWZRSThFWFFubGhPRUlWUEc5LWlneUZvZUkxUWhSbV92Z3A5aHBrWmNBa3F2alhKRTl0ZDE1RXRTXzZyNnk4bF9PUllRb3dCTTFhR3VtT0YyTlJtNzI4eGRuR1JkUkFjTGVzTW5KY3dSYU05bUpiM3dmQUNtQUhxWEE3UmdzbGFFZWE1ZVozalFLbXpRRTJVejNxcEhMRmtNSnQzUmhLUVNvUXBod3MxLWJCbVZmOU5yRDdGUmY5amF4eThVNE8yVnlVVklvU1A5OVNBeEl2bVo4bzlxU0hBLVVGWklOT0xuOTZjdklIUGZoWFM2QU15VGJoTEU0N2prZDBFSTJObGpqaTI1ajBqWDVrWWw0T2w2bm56ZVgyQQ?oc=5",
+  "quelle": "GlobeNewswire",
+  "datum": "2026-10-14",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "lifeward-rewalk-7",
+  "lat": 32.66,
+  "lon": 35.11,
+  "ort": "Jokneam Illit, Israel"
+ },
+ {
+  "titel": "ABB Robotics adds compact IRB 1700 robot family for precision tasks",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNENmRFAzZHVwaUlTV3JoNFNlYUVpdFktUG5PblgyNjFoOTdCZjhONXRwWW1yS0FXS3pyVUlQSVg1cEhWMExMcG5wZW02TjhMYW1pRlJjVkVzeW4xVE5nTUVHMUFpUWVNd0dVQS11elNGbmNhaEdZNi11WnByWHVzbW1mVDJDQUdERHJVQWdzVzJKNkNYb3d5MV9CczY1dlE2TjZ1ZA?oc=5",
+  "quelle": "Design World",
+  "datum": "2026-10-13",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "abb-irb-6700",
+  "lat": 47.38,
+  "lon": 8.54,
+  "ort": "Zürich, Schweiz"
+ },
+ {
+  "titel": "Stryker dives into soft-tissue robotics with $400M play for CMR Surgical’s Versius",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOLUpfV2hucVJKZUJUaXZCQVVEanl5ODlnQmRSQWZ1aVhHbUMzdW1acmtKU3kwb0syc3RmMlVkRHRoU3hsN2hiTjh2ZkJZUzIyOHlOSEhFem1yNUw0YVIxX0NtYzJpYTVvSkZKb18zZjJtTUExZ21HVjZjS21ndEt4cDRDYmE2b05rZ3l3NEExd2tsVjdHM0xMRDFVOHNjb1ExWk5JekhJQktDV0JT?oc=5",
+  "quelle": "MassDevice",
+  "datum": "2026-10-13",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "cmr-surgical-versius",
+  "lat": 52.21,
+  "lon": 0.12,
+  "ort": "Cambridge, Großbritannien"
+ },
+ {
+  "titel": "News: ABB Robotics IRB 1700, IRB 1700ID - 20% shorter cycle times",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQjVCb0RONzl5TnE4MnNvdE5uaGRoRzdLc0hxTlRIMW9SZVB5WHh2dXhsaXlLODFYdVgxQzdTai1yX1ZnOUczUWVacEVKWXBnUE9VN3hCQUpIVElTWElaaFZBbVh5R3VNMHFNd2MxQmJ0dllXUjBvRTlXdHVUaC1lcEJwVVRGT1hYdHhCeEFCRWVfTFZEbmRkWjV4VFEwVWpuX0RLd1VSS3dMTWwybzFHd1VQVWYwWFlVLUpqX21BMA?oc=5",
+  "quelle": "A3 Association for Advancing Automation",
+  "datum": "2026-10-12",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "abb-irb-6700",
+  "lat": 47.38,
+  "lon": 8.54,
+  "ort": "Zürich, Schweiz"
+ },
+ {
+  "titel": "Stryker Launches Mako 4 SmartRobotics in India for Robotic-Assisted Joint Replacement",
+  "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPTVo5b3o0Q0VLNWk0eUt5Ylg0ZUJ2ckYyWEZicUlMaGtLUHoxc3FxV0ExNHVkSzZHLWhXVnp4elFpTmYwWUpDYU02UmJCaW5ma19Xb2tSX1RpZWRhSzVjU3hXZDlwZ1pUbVRwLWpLNEh5VjVRY3J2Tnd2UlB5Y1Jvc0FhYmdoWEtNQXdEVHNXWGx1SE55VFZGeG83blZPNmd1Z1pQQWQ4OTFhRGdJMG5JNTBBRXJhMXZVUU9WWlFQNzV3aHVjYndPXw?oc=5",
+  "quelle": "Voice of Healthcare",
+  "datum": "2026-10-07",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "stryker-mako-4",
+  "lat": 42.2,
+  "lon": -85.58,
+  "ort": "Portage, USA"
+ },
+ {
   "titel": "Agility Robotics reports $1.8M revenue ahead of humanoid SPAC",
   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNallKUzktNHBLcnV4YW9sZ3liNGpfVVBQdDZHWUY4UTUwVnZGZXhDUWJ2MExhTWN5M2xGdVFzWkRwT2drMlQ5TmRNeWdCaHdKcW5uQ2ZYSko1WTBFTW56ZnRPR0lXdVlhVmdfWnF5QU9uLVJDZVF2b2RobUViU2F3VEUtQ0NzcHlJU1hIT0NYVUtpeWRtY1E?oc=5",
   "quelle": "The Robot Report",
@@ -5099,6 +4835,18 @@ window.ROBOT_NEWS = [
   "lat": 37.39,
   "lon": -122.15,
   "ort": "Palo Alto, USA"
+ },
+ {
+  "titel": "Stryker Launches Mako 4 SmartRobotics™ in India, Advancing the Next Generation of Robotic-Assisted Joint Replacement",
+  "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcjNHemdieUV6cTNweUU2ay05MXdnUEw0T1Q4TlBOSUdiV1JZYXozY2lfUnlONXR6b3J3aFlBZVJxamd2dzlfY3pzU3NsUDQ1MTJYMngxLWtwQmd4UFctQlVEendwZEtJYzREdkFJR3o0UEV4c3dIMzlRRW5BSnllS1BRVF9KMldOZFNrbHRYVnNNY1VBNnZDNGZ0YWdmMHNsQldNV0M0alNGVGlPZHJHRmFOSHA4ek9wNVM0aUZ0dHRMN1ZDcWw3NTA4R2lTbFp3SnoxdHBIcFE1czh6TnRFVkt4QV9DLWs4?oc=5",
+  "quelle": "Ortho Spine News",
+  "datum": "2026-10-06",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "stryker-mako-4",
+  "lat": 42.2,
+  "lon": -85.58,
+  "ort": "Portage, USA"
  },
  {
   "titel": "Boston Dynamics: Was macht die neue Atlas-Roboterhand besser?",
@@ -5137,6 +4885,30 @@ window.ROBOT_NEWS = [
   "ort": "Waltham, USA"
  },
  {
+  "titel": "Relay Robotics Deploys Two Delivery Robots at HCA Florida JFK Hospital",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaEh3UWJtYVVaQm9LaGNrLWRHMVRMVEpDTzVDcUxkNmpodGQxalZ2TUpzU1d6WXlNOHNCbjFzNm1nWTJkd0pKd3dZUFgteFNXLTlxWnl3OXp4UkNWeW1YVnVGMHYyeWF6ZFFXeW5zTy1tUlgzbkxYQ1l4NnhwSlVaT1FyTkVFOGF3aFhkUFZKY1pGQmFfWTlv?oc=5",
+  "quelle": "Unite.AI",
+  "datum": "2026-09-30",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "relay-robotics-relay",
+  "lat": 37.38,
+  "lon": -121.92,
+  "ort": "San Jose, USA"
+ },
+ {
+  "titel": "Relay Robotics setzt zwei Lieferroboter im HCA Florida JFK Hospital ein",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYXBLa3NFYVM0eUh1Qm4teE5EQXhlbWZKTl9NUFFQT1NHVzBjX2VPT2FCaVRDUGRjRENJV3NlZGIxS19MMy1ncWZiZU1RVC1fa3NBMEFVZ2liYTRUUTMtX3pVUnZIbGZxN3VQeDl5S1NZUVo5cTdyZzhXdkptb0dSeVJXSEZCQWc0YkVERlptNG1kdVRRMTJ6angxbw?oc=5",
+  "quelle": "Unite.AI",
+  "datum": "2026-09-30",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "relay-robotics-relay",
+  "lat": 37.38,
+  "lon": -121.92,
+  "ort": "San Jose, USA"
+ },
+ {
   "titel": "Hyundai plant Einsatz von 25.000 humanoiden Atlas-Robotern in Auto-Werken",
   "link": "https://www.heise.de/news/Hyundai-plant-Einsatz-von-25-000-humanoiden-Atlas-Robotern-in-Auto-Werken-11469339.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
   "quelle": "heise Thema Roboter",
@@ -5147,6 +4919,18 @@ window.ROBOT_NEWS = [
   "lat": 42.38,
   "lon": -71.24,
   "ort": "Waltham, USA"
+ },
+ {
+  "titel": "Robot Stryker Mako-4 To Redefine Joint Replacement Surgery",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVnBQMlJDb3gyQ21fNWxvYVdXbGx6TlZOdElGcFFMb3FsQWZ4MXVRaGRCMzFhODVidEhZSk9NZXJRXzgxcmcxcFFYRmlKWkw0QWVNNlpFTE84LXZIUXc5WFl2eFhkS2tuUTd3dzdnanFHeFlzczJ2eDJzcGxGdHk1WDUxa3NyUnlIR2NKMnhOaURjTGo2eUdXUFotQlNwRGhEcXlUNXk0aXRUR3JQN3JmdnVfSmk0QjVPWnZKVFZhSWdXMFnSAcgBQVVfeXFMUG5BSVZiY3JlZ2tyRVpwWG9UYm1XVllfT1F3TjBIMVZ4OWowX1VGNjQ3NmVUNUdTNXhZbC1xdUM4NWdXczJPNHZ5YXlqbkdXWkpDdmxNOUZTMHZNdUZoT0poZE83ZEtIRlh4TVN5X2FSUVVfa1hGVHVPWC1PR1IydTNoUHZlNVREUmFIOGgwekxyTTVMN0t6NEpLQk0waldCa09zTWc3MWdFazBvbXV4Q2c2OWlTbFNMck0tQjVsemd3RTN1X0V3Tno?oc=5",
+  "quelle": "Deccan Chronicle",
+  "datum": "2026-09-25",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "stryker-mako-4",
+  "lat": 42.2,
+  "lon": -85.58,
+  "ort": "Portage, USA"
  },
  {
   "titel": "Gen 7 von Universal Robots: Neue Cobot-Plattform für die Physical AI",
@@ -5173,6 +4957,18 @@ window.ROBOT_NEWS = [
   "ort": "Hangzhou, China"
  },
  {
+  "titel": "What makes HONOR’s record-breaking robot faster than humans",
+  "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQc05hVlBXSDdQUG80MWQ4b3RrUVVocW5Sa1prM2xEaXFjb0IzUHVrUnFWdmhvbnRrZzhOUExzdWoyUzdfQ2gwcmRRWWhRdWxsVzEzZkhQSEh5aDgwMDhicEdqTnpWTUo3WDhDaV9UQlBvYURYZ0hoZ3VzWERfYzM4a2dsN2U2emU0dzJIS3ZIQnc5M1R2cnl5WkV3OFpaZ3RkVV80S0dfQWwxejg?oc=5",
+  "quelle": "The Filipino Times",
+  "datum": "2026-09-21",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "honor-lightning",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
   "titel": "Universal Robots Launches Seventh-Generation Cobot Platform",
   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTTZmdHhyd3VoR2xFOUFXNWc5WEZZUnVwcnBhU0lEWmJxZXJFSUc5QTZGMjd1d3c1dWNldUd1RzVub3VhWENmaHBGa3lrS3poajBnbW9pVXJUT3RtMkpwQ2J6NmIybmdZYVBrZ0daUkVQYmF2LW5JOFJQNUNqZDV0WXc3dkc5ek55d09N?oc=5",
   "quelle": "Metrology and Quality News",
@@ -5185,6 +4981,30 @@ window.ROBOT_NEWS = [
   "ort": "Odense, Dänemark"
  },
  {
+  "titel": "Wandercraft’s self-balancing Eve exoskeleton begins US launch",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZFp6aDFXcVZNdHEtQkt1NkJ1YWhSeFhrdHNQSXo3cDVxaldjc0hhSWs0T0gzYVZpTnV3QXVmUDd1eDdVczdXZDRMMW1zSGhyb21kcllhd09ZYWd5YUNxTE5xZ1ZhR212ak5VQVJEN1pkTGJDdzg2eWluMHZMUktFOW5zdnBNbHN0OEotQ245ZzVzUQ?oc=5",
+  "quelle": "MassDevice",
+  "datum": "2026-09-21",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "wandercraft-eve",
+  "lat": 48.86,
+  "lon": 2.35,
+  "ort": "Paris, Frankreich"
+ },
+ {
+  "titel": "Wandercraft’s Eve: First FDA-Cleared Home Exoskeleton",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPQXgtbFVBc1N4QUJnakNQVEtBSVJkUWd2V2VUR1JZNmpqUkNkYkgxeF9DdUZZT3BEUDBsaEJFY0JLRVR4eUJFQ2QzSHVUQkRZeW9QU3BYN3V4WGpkMEtkbW94TWgwdjdkcWFUa2dsSTV5TWFaU1dYOW1vZ290d3VlSkh1MmExdmUyRTZuU1ZOSi1tclZCWGlF?oc=5",
+  "quelle": "Yahoo",
+  "datum": "2026-09-21",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "wandercraft-eve",
+  "lat": 48.86,
+  "lon": 2.35,
+  "ort": "Paris, Frankreich"
+ },
+ {
   "titel": "Boston Dynamics opens Metaplant Application Center to train Atlas humanoids",
   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNaGZaM2Zkb0dVVWJjV2J1LWtGalF0S0VlQ3h5T1UyM2JuS3NCZWc0UHpqU0JXd1J5ZHpxTDBLZFhNekUwYlRjOHFDb3Q5N1VtTG1JdGJXN2Y3QXlHZW5aMWVNTG04NW1iTlBaTEtVRUl4NF9EaTh4RVRscFpUVTRjMGJkdXgtclUycFNLWmJJa2V2Yy1oQkhTMkV3LV9GU0ZRRHJ1a0IteDE1UHpPZkhV?oc=5",
   "quelle": "The Robot Report",
@@ -5195,6 +5015,18 @@ window.ROBOT_NEWS = [
   "lat": 42.38,
   "lon": -71.24,
   "ort": "Waltham, USA"
+ },
+ {
+  "titel": "1X's Bernt Børnich on scaling to 50,000 humanoid robots",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOR2llZVliaUN4M3A3bWxFd29ha3BmejFPRUtVbTFxc3R5X1paUm9PSW9Nb2ZTVzRmWWZIZ0p1XzJpOWxrdHBtS0tsRElLdW1taWlaZHVURndQaERrem9Sb3h4R2FpWXV2UldLampsSzdoT2hFQ1FJN0xfeTVORHpoRHlnaDctLWZwalJWVmNTcEpxNnM?oc=5",
+  "quelle": "Dealroom",
+  "datum": "2026-09-19",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "1x-neo",
+  "lat": 37.44,
+  "lon": -122.14,
+  "ort": "Palo Alto, USA"
  },
  {
   "titel": "Mobileye acquires Mentee Robotics for $637M (closed February 2026)",
@@ -5221,6 +5053,30 @@ window.ROBOT_NEWS = [
   "ort": "Odense, Dänemark"
  },
  {
+  "titel": "Wandercraft Launches Eve™, the World’s First Self-Balancing",
+  "link": "https://news.google.com/rss/articles/CBMipgJBVV95cUxNUDh6X1JTTkNjcHN0Nlhlb1g0WUI3WGVHWnJ6OGJVdVhLZ2lhYzBHaXBqTEFTTTl3SG1HTWM5cVdFMXYwdWk3N1RGS0ExSFhLZFl2NzhWWi13MnFBbFA4YjVTU0t5dDZIUmw1Rkp4dWgxRlludFEyeG9vMnJxZlpXRllmU09Lc245QUlHNUd3Skw0WmNtNFF0ODJXQ243TmJwYVZFWlNSLW1vcmxPZV9aZy1HQWp6U2wxbkRJcHozYU5vaGJUNG41ajZBUHk4TF9IRUtrQlEyTW5iLXhQWmN0NFBHVWk0VXhuWGFGdW5WNXBpREZMYWQ1TjY2QUJQTVNqVEJmR042cFB3VjNMYkQxT1BydGtHUEVVZ0M2XzJjMU5MV2UwVXc?oc=5",
+  "quelle": "GlobeNewswire",
+  "datum": "2026-09-17",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "wandercraft-eve",
+  "lat": 48.86,
+  "lon": 2.35,
+  "ort": "Paris, Frankreich"
+ },
+ {
+  "titel": "Ein Ingenieur arbeitet inmitten der humanoiden Roboter „Tiangong Omni“ und „Tiangong Ultra“ im Forschungs- und Testbereich des Beijing Humanoid Robot Innovation Center – auch bekannt als X-Humanoid – in Peking, China, am 4. September 2026.",
+  "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRHVzLVJkcFg4Q3lRODluanhfRkIxNTZEZ196M3ozaTZDOU90c2tFREYyTmxYSEJWVWxlTXhEV1JmZko3d2FQM0RVaEZaeUhHS3MzUmFnbnBPQzB2WFM1Vm1Bd0x1M2ZRVnBlWDBOY2x1ZmpsdUFRN1FxZDJyekFqNWYySEZ6NU5wZDFaSHRKemhJMVBxSkMzZ1doMzJOT3NGTXM3dg?oc=5",
+  "quelle": "Heute",
+  "datum": "2026-09-16",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "x-humanoid-tiangong-ultra",
+  "lat": 39.79,
+  "lon": 116.51,
+  "ort": "Peking, China"
+ },
+ {
   "titel": "Universal Robots unveils Gen 7 platform for AI-ready automation",
   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUFJNY3BmeldsQ0I0bmVtaXYyYmNBVTByWEh3cUVuOG50VWhWQ2R6N1hHSjJzV0xmWlpLNGVoakVZM0ZBMjJ0SGp0RWw0ZTQzcm5ISVZudjBSQ1ZzWDk3amd4a242anJ1S25DampObFZyMkljRUppVFBkb0ZURjNDeEdrSzF4Z0lOMzNwUENaMkFtbTJ0cFM0?oc=5",
   "quelle": "Engineering.com®",
@@ -5233,6 +5089,18 @@ window.ROBOT_NEWS = [
   "ort": "Odense, Dänemark"
  },
  {
+  "titel": "X-Humanoid TianGong Ultra: Roboter sprintet 100m in 8,64 Sekunden",
+  "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPX1NUTnd2cjVleGsyc3R4RE5XaFBHNXl0TVVhQ1VRa2ZmVDZVUVJFVkdOcTdCU2laQVliaXp2Y25Yb2VCbURVTlY4ZFF1RkVBSmk4YzBNY3RXOFBXREhfektiRVRCRzRxQUo2T3NuUE9JOFBLVEQ3ZHA3akV1VzhiTzVCYzhOM3F1cHpTQlFyeXRyMkhhcFh1TWFmZ1VUQ3JZTHluRzBla1NrOXcwY1V2LUE5OA?oc=5",
+  "quelle": "AD HOC NEWS",
+  "datum": "2026-09-13",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "x-humanoid-tiangong-ultra",
+  "lat": 39.79,
+  "lon": 116.51,
+  "ort": "Peking, China"
+ },
+ {
   "titel": "Unitree Go2 Pro review: remarkable robot dog, unfinished home assistant",
   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbFRTNUdMY0YwS1N6MjRjZ2s4UzV0dWx4UEZLRlZWN1VKYU1nOFc2VzhrNnlsSmtUU1BHQVBXMFBSazBsbnZXdE5sbWpLWDFmWm5ldXp0RG90dVJuYXl6bEtBMWxwYzR6bzVPY1BNeTVTc2RzVzZGRjF5Mk5zbXFERlVnV3U1bWl3WGFmR19UNTYtT0QwcEFaNE1pQQ?oc=5",
   "quelle": "NeoTeo",
@@ -5243,6 +5111,18 @@ window.ROBOT_NEWS = [
   "lat": 30.21,
   "lon": 120.21,
   "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "Royal Care Hospital launches India’s first Stryker Mako 4 for Advanced Joint Replacement",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSndESkVHTnNUeVJYRWNnM1lqQ1BnUXhKWmtzZFA4SUtNVUtBZ0lQVTZrX3hiRzJhWVJwYjJmVDFJZ3U5a1lmS2Jvb3F5dTNqV3h2X0Z3QXdUOXV5dy15dEhMbjRyV2JtTEhoUW1WUjBwM1hYdG9qUnh1MWtsMXdqd1pEcGw4Z0w0MWZmcHNUOWVXSFJYRUFiVW9VZmU3dXV1bFdXdnQ3ZWlVQk5OdGhJ?oc=5",
+  "quelle": "The Covai Mail",
+  "datum": "2026-09-13",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "stryker-mako-4",
+  "lat": 42.2,
+  "lon": -85.58,
+  "ort": "Portage, USA"
  },
  {
   "titel": "Unitree Go2 Pro im Test: Beweglich, faszinierend – aber kein Haushaltsroboter",
@@ -5269,6 +5149,18 @@ window.ROBOT_NEWS = [
   "ort": "Hangzhou, China"
  },
  {
+  "titel": "HONOR Robotics D1 rockt den Malaysia Marathon 2026",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Bd05oVmR3MGtqa0tpbUlKdGZrbTR5bTVXbnVJc3FSU3Z4bEZpRTJvaFlIQ2x6blpEbGliSWxfbTQ0UGN4VXhvMGs3bHFKNVpwOE9PaldQNWRDLTlmdnpkMmlfdy10Ym1UQmZnbF9iVnhSMlU1QTVMV1ZySGdYQQ?oc=5",
+  "quelle": "Tuningblog",
+  "datum": "2026-09-08",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "honor-lightning",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
   "titel": "Booster Robotics' Humanoid Robots Dominate RoboCup 2026",
   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5YZXZGOEtmczBxNVBJNFR4c2N2a2ltUDZQTFdmODVBdk5MTWdEUEFpNzNMQUs2U2R4ZFMycVRsTkx6MzdwdlJVSmRDdDRtTTNpRmRHZA?oc=5",
   "quelle": "BernamaBiz",
@@ -5279,6 +5171,66 @@ window.ROBOT_NEWS = [
   "lat": 39.9,
   "lon": 116.41,
   "ort": "Peking, China"
+ },
+ {
+  "titel": "X-Humanoid, Maker of Tiangong, Plans for IPO",
+  "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9aaFk0d3R0SmtTd3dNQmU0dmY1ck83bGFBako0UEVuTko2WG5nTTdoZUxiWGdFOTllZERLeEFyTTQzdExlNjhmMnpkOVdCY1pDR1BlbVBISHo0MEVSODlj?oc=5",
+  "quelle": "https://mikekalil.com/",
+  "datum": "2026-09-01",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "x-humanoid-tiangong-ultra",
+  "lat": 39.79,
+  "lon": 116.51,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "HONOR's Humanoid Robot Makes Overseas Debut in Malaysia, Takes on 10KM Challenge at Malaysia Marathon",
+  "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPSGRZajJfQ3RhbVlPc1pNd0pXMXFOMExyN29UbVZVNmE2eU5LSFhvX243Q2dzSDZ2RFVBdnhZZjhMQkJxaE93UFV1Rm1PWkdLd2tFYzR5TWVuTFdGem56NlZhWWVpdHh5Q0cxTVRUWGxocHZtLTZUdEU3YWJlQUEzT09pUlViZ3lUMG9ORG5TVDk0OUkxWUdNQ3dlc296Uzlzd3BEOUp4R3VqZUVLOWZicmtuZUw2LVdLckNMTUd1MkZ0YVFjYl9xQUZlWEZoUFlDblpmSTFISzA?oc=5",
+  "quelle": "Borneo Post",
+  "datum": "2026-08-31",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "honor-lightning",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "HONOR's Humanoid Robot Surprises at National Day Parade, Mystery \"National Phone\" Revealed",
+  "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQbWxPWHlVZU9neE9mUWh5MzE2V216NmdIUzIwNUIzckEyVVFhWkthY2xYX3dIRTI5dlJXTHQwOUlQUkF1d2hoWFRtLXBhWnVJa0NMc0lzczBIcENCU0ZmX0std3U3eFVxdnhVMHVuZXcyamI4WTZ0MFFWRU05eXExdW5uczRYMTc2WHdNREtFSEY3Vk5ZdDFqNEFCYUtoTmFtbE5VdC10X0pCMmlIazc1STRrWFdiYWZfQ01xVFQ5b0hhdlB6OXo4?oc=5",
+  "quelle": "Borneo Post",
+  "datum": "2026-08-31",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "honor-lightning",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "HONOR humanoid robot makes overseas debut at Malaysia Marathon 2026",
+  "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcGduSjJBY0oyWGV1YUswdnlhU2U0azItSEZtNFN2VEFWVGhXMGgxeWt1VHRKV1UtWmREeTJhZ2RrcVV0YnVrZkQwMlpRWnpkVldkS29Fd19fMUNWR1lQM1V5eDl3bWR4eC1uQjlTUllEWU9WMmRCdDBwT1hLV0dMbXFROFJlLWIxV2VtSUZ4UzUxcDhlWGdNeEFuTk0yVGhvNVQ3dzJjSXFqUTNGNkhOMTdkUjVKd9IBuwFBVV95cUxOLU40RGFHN0pFbUhMRVV6TTNfM1VvX3UtYXlTY1JhSEc3MlhhWXNySWhnLXFXMEVwdFNnVUMyUXJtZ2dDWF9fb1NJOC0wTkZYc2k4WW94bjN3RS1kZWJMNHdSWjJVYzFEM01nNFBsZWNSUXJVVV8xYUllSEpQUWMwMzJtNkJoVHJITVUteVZieTJUM3NVeVJIT3NueVZtUzFGWkJ5clJIV1hmczh6MTZxM1ZGalFySzkxYlQw?oc=5",
+  "quelle": "NST Online",
+  "datum": "2026-08-30",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "honor-lightning",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "HONOR’s humanoid robot takes on 10km challenge at Malaysia Marathon 2026",
+  "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNME50OHNBNEJsMnVCRHZwV0dtczh3S3JaTVdkeEJIb2g1ZTNHMUpOUjdjaWtfakxxaDV4QkpVcEJkRUs0QXVnQ1YyMC05SVdZVkpWazh0cHJaWWhKaXE3SFBqOVJGZEQxV2VPZlY2VUE4OG44STVoRjRWSk9VLTI4Tm9hQzBtdGJMTGE3WFJOcXVjODBEOG1feGluX2RSczRYcy1MY3dxTmVrZ0xDd2JDT0pTSGROSDlXaFFz?oc=5",
+  "quelle": "The Star",
+  "datum": "2026-08-30",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "honor-lightning",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
  },
  {
   "titel": "Sanctuary AI Built A Robot Body. Now It’s Also Selling A Robot Brain",
@@ -5317,6 +5269,30 @@ window.ROBOT_NEWS = [
   "ort": "Vancouver, Kanada"
  },
  {
+  "titel": "Tennibot launches $1,495 Partner Lite AI ball machine for tennis, padel and pickleball",
+  "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObHBGN2xCMTRDZm91Qm02NXAyand1aHVFNG40eVdlOFMtUUFtZUJlUDlBa2paaTZOd19HRnh0N0JLVjRON190bUhVMEhrOW1RaXVJMG1Jc01XM3AySG1taG1IZGRVQi1rZUpIdjYwUFNvYVdfVWdoN3VMVG9URVBCSDdTanA0d0c4d1dja05wc0VSMnBJbmdDSGZhUkxHT3VrWlFpRnplNzF3bmk0R3N1emNWMXhlV1BaN0syaVAzWVJ1NzU4cEJDSEMtcC02bmNnNlNGb3BsQQ?oc=5",
+  "quelle": "Robotics & Automation News",
+  "datum": "2026-08-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "tennibot-partner-v2",
+  "lat": 32.61,
+  "lon": -85.48,
+  "ort": "Auburn (Alabama), USA"
+ },
+ {
+  "titel": "Stryker's Lobo Says Tech Bets Like Mako Still Have 'Blue Sky' After 13 Years",
+  "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NRWJteVlWUE5zdl83UDFzNzlpelJPOW9OM3FWUXF5bHp6a0pWSmlGbnB2WmdfWTNFOXo5WkxtUWxWSXhzNVFWdUE4bFF0cnU3RVhWcmlMNlpCLTg?oc=5",
+  "quelle": "finance.biggo.com",
+  "datum": "2026-08-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "stryker-mako-4",
+  "lat": 42.2,
+  "lon": -85.58,
+  "ort": "Portage, USA"
+ },
+ {
   "titel": "Kursverlust nach Rekordbörsengang: Aktien von Unitree seit Tagen im Minus",
   "link": "https://www.heise.de/news/Nach-starkem-Boersengang-Unitree-Aktien-haben-45-Prozent-ihres-Werts-verloren-11424481.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
   "quelle": "heise Thema Roboter",
@@ -5327,6 +5303,42 @@ window.ROBOT_NEWS = [
   "lat": 30.21,
   "lon": 120.21,
   "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "Usain Bolt's 100m sprint record shattered by Honor's humanoid robot",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYmRRU3dpcGtwYVY3RHJmR1JRblVFRWJWZ19ieVM1cHNxMndXOFJUQ3hzbHNYSGw3OU42LUwxTTBMUURaX1ppUnpMSmo4SVczQ2FzT3liQWY4ZXVHeVdjV2xXd1NLZ1pZTGtxTm9yWHVXX1lMV0RKek16TVpXTjZOVE51WUdfbEYtYXM1dThjdXBFbVFhbmtj?oc=5",
+  "quelle": "Interesting Engineering",
+  "datum": "2026-08-24",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "honor-lightning",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Honor's Humanoid Robot 'Lightning' Runs 400m in 40.6 Seconds, Beating the Human World Record",
+  "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPb3lrNlRmRjEzVEE0YWQ2TmpsUjFNeFhlWnRKMTFENHNhODdiQVE3MUlHb3ZIMlRsSlNwZFZzTEw4N3NyQmRjX1QwMlF0OW1ZbWo3dXN6a0dTUU85N2JRdUNhNnFQbFVfZHc3b09xYjFhRmpCNmYzSVRFNV9RTzZVQXlRZkNPb00?oc=5",
+  "quelle": "Pandaily",
+  "datum": "2026-08-24",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "honor-lightning",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Booster Robotics Powers Science Robotics Research Article on Vision-Driven Humanoid Soccer Skills",
+  "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOVVdHMkUxT29Ca0VwNDZjbW5iX2d1T1hmUHFJdEYzb05BNW1aOExNTHYtSGFORXlmVjBkT2NURUkwTGhIZTdSbXZOc2U0SHc5b01wQTQ2RmJDT2tYc252ODR0T3lQQnNXUlVzdlJfVWVRYW9FOVE3WThkVXlHcVVESjhXY2paNjBudWlkSVdKa01RM1M2X3hTNm5KcXBjZG80SGQzVVd4WG1UY3U2WDgyZm1WY2c5Z1UwOFlaZ0VhTlZRYXAza3VYWnkzTmtNRGhua09XS0tnTTMyanU1ck1zamNyY0M5aExtYzl5NThCZVJ3RDBiN0ZXVXU5UzZhUzZmQ2VHY2VyNFh3UQ?oc=5",
+  "quelle": "The Globe and Mail",
+  "datum": "2026-08-21",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "booster-t2",
+  "lat": 39.9,
+  "lon": 116.41,
+  "ort": "Peking, China"
  },
  {
   "titel": "Toborlife AI's Great Robot Giveaway Draws 20,000 Entries as Deadline Nears for Unitree R1 Humanoid Robot",
@@ -5341,6 +5353,18 @@ window.ROBOT_NEWS = [
   "ort": "Hangzhou, China"
  },
  {
+  "titel": "Distalmotion’s DEXTER robot cleared by the FDA for ventral hernia repair",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNeHF5b0M3UmE5SlFzU3VOOG5Ha2UxRjVqRW9kSmcwdWp2OGFSdklnd0hLUjNsbzFZSnhDVEFwTnR3aWpkVnkwcVQ4blBEbld0OFc2b0xhNFhsSEJVTU03Um94Nm5tRGxtcTlwUE04T1U2dWV6QXItN0l5WlJNRjdnQ25yUUxSQnFQRDk2VHh2by1hV3phR01rQkZn?oc=5",
+  "quelle": "Greater Geneva Bern area (GGBa)",
+  "datum": "2026-08-20",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "distalmotion-dexter",
+  "lat": 46.55,
+  "lon": 6.67,
+  "ort": "Epalinges, Schweiz"
+ },
+ {
   "titel": "Booster T1 trainiert für die World Humanoid Robot Games 2026",
   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5DakowT1pEOXo0RmRReTU3b1BHeWNna3ItVWgwLVNxODkzRnA4RzRrY0M3Z2lfV0FhLWxjVkt0OE5vbUJzNTJsemF5NjdnUGN1STd6SDY1bjhPYTlsOUk5eE5iLUl6aVFYeUVjYmlWSEpobklD?oc=5",
   "quelle": "Tuningblog",
@@ -5351,18 +5375,6 @@ window.ROBOT_NEWS = [
   "lat": 39.9,
   "lon": 116.41,
   "ort": "Peking, China"
- },
- {
-  "titel": "Roboterhersteller Unitree startet mit starkem Kursgewinn an der Börse",
-  "link": "https://www.heise.de/news/Roboterhersteller-Unitree-startet-mit-starkem-Kursgewinn-an-der-Boerse-11419185.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
-  "quelle": "heise Thema Roboter",
-  "datum": "2026-08-19",
-  "sprache": "de",
-  "feed": "heise Thema Roboter",
-  "robotId": "unitree-g1",
-  "lat": 30.21,
-  "lon": 120.21,
-  "ort": "Hangzhou, China"
  },
  {
   "titel": "What does Unitree Robotics’ IPO mean for the humanoid industry?",
@@ -5377,6 +5389,138 @@ window.ROBOT_NEWS = [
   "ort": "Hangzhou, China"
  },
  {
+  "titel": "Roboterhersteller Unitree startet mit starkem Kursgewinn an der Börse",
+  "link": "https://www.heise.de/news/Roboterhersteller-Unitree-startet-mit-starkem-Kursgewinn-an-der-Boerse-11419185.html?wt_mc=rss.red.ho.themen.roboter.beitrag.beitrag",
+  "quelle": "heise Thema Roboter",
+  "datum": "2026-08-19",
+  "sprache": "de",
+  "feed": "heise Thema Roboter",
+  "robotId": "unitree-g1",
+  "lat": 30.21,
+  "lon": 120.21,
+  "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "Distalmotion receives FDA 510(k) clearance for Dexter robotic system",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbTNFc21oTmJ3SGtGNzh0ZTVXNEJXeEVPRUUxNWRQTU9leTBOcC1CcTB4QlRKaktmUVVaYVJ4V0NPTjk5VmdnSk1kRUdtUkdWUWw2RlhjUWtwZ1VsRms5QVNBTnQ3QmlsTjZnNmhsZC1VMGgxRXoydFpiMFFyZ1hTdjZHUjZGdmtKUERTd3NCdlVUVkpyWTg4?oc=5",
+  "quelle": "Medical Device Network",
+  "datum": "2026-08-14",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "distalmotion-dexter",
+  "lat": 46.55,
+  "lon": 6.67,
+  "ort": "Epalinges, Schweiz"
+ },
+ {
+  "titel": "FDA OKs Distalmotion’s Dexter Robot for Ventral Hernia Repair",
+  "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaHVkTDdYSnpaLXJjOGc4eDU4VEpGa29TRWdtdEZoVDdCUEc1R2lkZTBiaTVTb0tfejl6QW84RndoT3hnSnhZdXJaRmZXTUlhYXRxXzFWVDlrUWZUbV8wOWpHb3hGVXktMDZNY0R0Zy1RTHRJMkZVQUt5bmNPSnVBOGMzbVY1Z3E5THlFLW4yNFhsLWxLa1RpSlMzTGVOQVM4UXJVTXNUMA?oc=5",
+  "quelle": "Medical Product Outsourcing",
+  "datum": "2026-08-14",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "distalmotion-dexter",
+  "lat": 46.55,
+  "lon": 6.67,
+  "ort": "Epalinges, Schweiz"
+ },
+ {
+  "titel": "Distalmotion Expands its DEXTER® US Procedural Portfolio to the Top Four Ambulatory Procedures with FDA 510(k) Clearance for Ventral Hernia Repair",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZ205ekFCeXlzaGJ2ZzdOOVFMRlpMeXJaVGlhbVJYTi1lQ2E4d01mT3k2MzZxaHpldzg5Q0ZGbXltODFBUXRQOFhNaTBUZW1Xei1VVXFDZHRxLUw1TmlRMXY0VE83NTVPVnkxcF83WE53ME9sOUUzRW1kVnEyVXlNX2pPVWdUNmgzVTVnU1N4RjRyT2hX?oc=5",
+  "quelle": "Yahoo Finance UK",
+  "datum": "2026-08-13",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "distalmotion-dexter",
+  "lat": 46.55,
+  "lon": 6.67,
+  "ort": "Epalinges, Schweiz"
+ },
+ {
+  "titel": "Distalmotion Expands its DEXTER® US Procedural Portfolio to",
+  "link": "https://news.google.com/rss/articles/CBMivAJBVV95cUxNWUNqZHBJekI5LVZnVm5XeURRbjBFdXVlZnBGd3g0VzdpUWNiUVRTdll5UU5XX3dlNUMyMzdIb1pFUWI1SXJFeHlCaVM0YU1kTjJBa0lsd2M4WGxMLVExQjZnYS05YkhKZ2RiXzlPeFpFLUowbi1udTJ6WGs2MVVqcnhnU1dJbl9nYVpFSkJ6YkZUMjZDX1FNTFNvalE2Q2pPTTRoLUM0TWl1VEd3SWh3MHN2YXl0ZlA5NFVyZlZQbW9WQkxYZXFCNXYtdmdjMTJLYjFMVlFjTGhZc2tQY3ozVlJEYU02bk5XT1JqWjI4TGRXVlh0Sy16NnJjbUtoWjdMaHRZRml6elFFc0lhVWh5VDZacHNxeV9YY21FQ0dNU2NpUW5hREFXUjNXckU0bTV3bkZ0cFFpRmdBck9l?oc=5",
+  "quelle": "GlobeNewswire",
+  "datum": "2026-08-13",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "distalmotion-dexter",
+  "lat": 46.55,
+  "lon": 6.67,
+  "ort": "Epalinges, Schweiz"
+ },
+ {
+  "titel": "Beni Is What Sony Aibo Grew Up to Be – A $549 Camera Robot That Captures Life While You Live It",
+  "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOYzVIekw1Tjl4UkhkN0czSlh2QXdsdmhzMzJhbGswTjNMaDJnWVRiZ3Y2MXIxWWh5S3FkclBMQUdvUUhIak8tNE12dk9kaVNTVUF4NG95RFhsbVUwUTFGR0FlU3FrVUp0VUo2T29KSlltZ1RneTJXX09mNVAxbEdwUWJSbkNfc2RySzRWT3B5Q3hfRkw3c3JFTlRVODVHd3JIZmFZWVVPSmRKU0JNRmxpSlk5X05FREVPVUh5S1BYOTR0MDl2cHhVMThDeFrSAdIBQVVfeXFMUHFnSFNxS3dCeFlUemdjQ3doWmlDWkVja1NQV1h3N1NuNnR6dmZrcUVkaVVlODM3S1BXT1JHQjNlUUc0R1A1MVFuY3FfcnZHVFJJcDhwSUhhbmhreDVQYXFFNnc1dVpHX3U4eGZKWHp1YlVsblpWbDh5LWtpcEVoZVVWUXdPME9XaTR0TXAxNFVySjVTSFBpUElxRkp3QVdiemMwTG16ZzEyUlRSM3hvLWx1LW9vdUFobDdBZ3A4NklnQ0hEbUlBTTQwQlFsTEJUc21B?oc=5",
+  "quelle": "Yanko Design",
+  "datum": "2026-08-13",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-aibo",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
+ },
+ {
+  "titel": "FDA clears Wandercraft's Eve exoskeleton for wheelchair users",
+  "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY3F4QXhReldGOE5kN1hIX0NuRFdMZmtkc24xOTEySV92OXMwRWJuVkF2MmRYWVJ3SHdZQXFBWEs5YXlxUTQ2WmpZY2htZVdHLVV4YkpmMjktS3FuYkJnWjhDWFFVeEFPNHlBRl96SHRheHkxOENEdEZKb3FMOFB6ejBtUnJJX0hnZk8xUjhNTzdUZmJ4YTRn?oc=5",
+  "quelle": "MobiHealthNews",
+  "datum": "2026-08-11",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "wandercraft-eve",
+  "lat": 48.86,
+  "lon": 2.35,
+  "ort": "Paris, Frankreich"
+ },
+ {
+  "titel": "Robosen rolls out The Transformers: The Movie Fallen Leader Optimus Prime auto-converting robot",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTWRFRzhWbmt3QnlwalJiN0laNlFhejY3TGFGY3BSLTJIcFlNaU1uZ2I3eW9BbGZVWDgwcHFNSzlTQ1lXODBZaUJnR1lLbHFpSUNfYjExdjl2ZlJNOTk4SV93Tk9sU3dNOUw0UzVvTUdjT0ZDQTNITmloVjcwV2FxenVjNnZzT0QyR1pYQlhxYW90Z21aaUpxOHpVaVgxWG85bWFFMTNIYU9ycHJDbldwdWJWWi10c0lEQmE4dlpLeFdXbElr?oc=5",
+  "quelle": "Flickering Myth",
+  "datum": "2026-08-01",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "robosen-optimus-prime",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Robosen Announces 40th Anniversary Transformers Collectable",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONTlEbGU5dnNYcjRLdzNSQnRNMWc3aEZabnREWWdHV3VxUFdiZ0NWT2ZvNlhMbWxTRVdYb3otY0xZVGNFX1ZKSllxc0U5WnRpcUdobE9IY0twcnRUX3A3NlRkUWMzZEhVdXhBQUJZbWxfTl9HWDZObmVOLVZjS1puQlctSWZQcGd4TlZ3Um8xc1FWS0U?oc=5",
+  "quelle": "Explosion Network",
+  "datum": "2026-07-29",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "robosen-optimus-prime",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Stryker (SYK) Launches Mako RPS To Bring Robotic Knee Surgery To More Surgeons",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWUJVTC1pQVRqZ1BNSGg0aGpuNmtlU0J0eFVVRzJ5N052UHdwZk1oUC1PbFN6UTUtT3JObHMzMnRjVUVCbEZUd2lnSFZVcVRJb1g5RzB4RlFOTFAtRmtmVnc0dkkxMFNuRVhRVXZIOF9UU09wWXl1OGlrc1hJV1JXc1JmSlE3eEpoSXk0WnU0Q3hrOWFM?oc=5",
+  "quelle": "Yahoo Finance",
+  "datum": "2026-07-28",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "stryker-mako-4",
+  "lat": 42.2,
+  "lon": -85.58,
+  "ort": "Portage, USA"
+ },
+ {
+  "titel": "Robosen unveils new Optimus Prime anniversary robot toy for $1400",
+  "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOVmF3SWZCOHFRM0diaXB1Z3VPQW42TE9EeGItNDRnWVBxQUhwaTd0ZjBkaUl4cUF2Y0NEemtSaVJkNTVRZUJSVmstQ2l4UkJFS3NFVVNhaFJWMnJzN1JROEE5NHdrYXlhbUtJYkVDUnFma1N0VWJWU1FwSUhSYUpGRl9KOXkzNXFIX1FlUTJydmR3VzlHa2tBbjB6OFJlaGxxaWNqOENnWjkzUjZOUkE?oc=5",
+  "quelle": "Notebookcheck",
+  "datum": "2026-07-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "robosen-optimus-prime",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
   "titel": "Mobileye’s next CEO inherits a $900 million question: What to do with Mentee?",
   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1laW5TYVlBQmFMcVVYbkNxUWp3S05lU0w2cVl4ZldtQlUwbkhIRTFyT29ycjRra0JVRExMVHg0WmNlbVdvV2l3akJBT1BQOEF5c052V0xSSFA0NFk2RFJkd0JvWHJEbjUw?oc=5",
   "quelle": "CTech",
@@ -5387,6 +5531,30 @@ window.ROBOT_NEWS = [
   "lat": 32.17,
   "lon": 34.84,
   "ort": "Herzliya, Israel"
+ },
+ {
+  "titel": "Robosen’s Battle-Scarred Fallen Leader Optimus Prime Marks 40 Years Since the Movie That Changed Everything",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVDdUckNERWdxQ3RCd1pMSW9Zbnp5TmJCOUtjTWJORHlza0VGMmNMeXRoaXA1RlA4WG1ibHkwUHI3YjNQRWpoN0JTNVlYeEJfX1ZmYkNrSklnUUFDVjlhUVRSMVQ1TVpwc1I5ZGFkcFQ4NjVMQlY1MVZGLTJobzJHLUlneTJfMEx5?oc=5",
+  "quelle": "TechEBlog -",
+  "datum": "2026-07-26",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "robosen-optimus-prime",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "SDCC 2026 Robosen Transformers Fallen Leader Optimus Prime Flagship Auto-Converting Robot Reveal & PREORDER!",
+  "link": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFAxaEpCVDgzVU9ISi0tSU9fN05BSjNqNG1feEllck5LbVVYRGtpclB6YmhRLTJCcHRyZ2pDeldORQ?oc=5",
+  "quelle": "Tformers",
+  "datum": "2026-07-25",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "robosen-optimus-prime",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
  },
  {
   "titel": "iCode Bringing Unitree R1 EDU Humanoid Robots to 16 Campuses for New Youth Innovation Program",
@@ -5401,6 +5569,30 @@ window.ROBOT_NEWS = [
   "ort": "Hangzhou, China"
  },
  {
+  "titel": "CMR Surgical and NVIDIA showcase future of intelligent surgery with Versius Plus™ at SRS 2026",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNDYtRm1vdXB3RmV1U3VrakJkNmJtZXVQLUZRdWNlNnlhMHMtR0FEQnlyekxIY2RjU1BKRVFJNmVfZm9INngtWk5NS19wajhnckFnTUdtYVFRVjhxb0dOQjM4aEZfbzg0dERLTVNINnNBWkR0N2R1YkN6aktJOEI4Nmwyck0ydXpzbmdCcjVBWHJVUFNXQ3lRbXpsQWc?oc=5",
+  "quelle": "Yahoo Finance",
+  "datum": "2026-07-22",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "cmr-surgical-versius",
+  "lat": 52.21,
+  "lon": 0.12,
+  "ort": "Cambridge, Großbritannien"
+ },
+ {
+  "titel": "Sony to Lend aibo Prototype Models to 2 University Laboratories for Research and Development",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE91MEkwTFlpTV9ZUEtlekdTdjhoMEh6V1piMXdJZ1k1OW8xZXJ4bUZnQlVyWVFLRnB6RVQ4bUhJZ2l3Ul9tV0V1eFBjVFdCMzB5QU1CZWRCdngxSC15SXBOc3k0U1JteERDOEM3c1NHTEJwaWpMTVE?oc=5",
+  "quelle": "The Japan News",
+  "datum": "2026-07-21",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-aibo",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
+ },
+ {
   "titel": "WAIC 2026 | Kepler Unveils World's First Hybrid-Architecture Passenger-Carrying Quadruped Robot",
   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQQzFsUkMyRUIySk95NnJHRUJEY3lsZk1Bc0hJSDRGcHFxVkF0Y2FJLTBJbnRxdXF6WEVvQXRYX0JfemE3UGtuRTYxUWJyQ3BXcVk4WnJoWE5jcHk0bU9ETVFIeHFfTnBRWF9OX0lSX0locURKTDhkUTZtSGpvdlRvWkJBaTQ1RWlRUDl6WlVrc1QzYWphU3Y0UUQ2OXhrcUtjWFFyVnQwVndReHd4dU5jM1FQTEdJYnZlNlBtY2pBSFB6SUdEelJEdExQRm5vdVlzT0ZuQkdUdmUwdTVGS2FmOFoyMmxTckJvSUE?oc=5",
   "quelle": "Gasgoo",
@@ -5411,6 +5603,54 @@ window.ROBOT_NEWS = [
   "lat": 31.2,
   "lon": 121.6,
   "ort": "Shanghai, China"
+ },
+ {
+  "titel": "Mako Handheld Robotic Knee System Launch Might Change The Case For Investing In Stryker (SYK)",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbGFPSVcyS0d6MHpyQXpleHJ1RUhzU0JybVNQZUdJRW9HSGpzaVZ4WG9mVUZLdHpsdjVMVHBob2FaYy04SFBDSnU2MEVsSks3eEg2R3Fjb2VlTkhOMXFEb1NZQ3pBT1VYQTVwZjYyZmMyNDZrY3daWVh5dlprM2s5a05aeDBfRnE5LTdzdkVTcU5mZ0RsZzBic093?oc=5",
+  "quelle": "Yahoo Finance",
+  "datum": "2026-07-17",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "stryker-mako-4",
+  "lat": 42.2,
+  "lon": -85.58,
+  "ort": "Portage, USA"
+ },
+ {
+  "titel": "Sony Aibo Review 2026: Price ($2,899), Specs & the Final-Generation Window",
+  "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBTS1Z3cjZnbUROa2o1Wlp4amgyS2NhbjBzNFd0SVFDWVFTMmJzR1BqOW84aHRsTzNNYWJHWXFZX3lJZlJlTWZ2VGZBOEZuRVJmWnVkV29XMA?oc=5",
+  "quelle": "RoboZaps",
+  "datum": "2026-07-16",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-aibo",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
+ },
+ {
+  "titel": "Medicaroid obtains CE marking for hinotori surgical robot",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPb01NN1RhMFZkNUUzckFCZ09mZUpuUndwYVFEcmpudjRNT19Sbzl4M2JMX0ZtdUNUWDN3Y0dzOHR3RFd3YklvYnlYUktLQ2dyYUNpUnpwWEhjT0pNRUNLODJfYk9MRTRFTGwwUUJJSi1COWxQcGk3aks4YTRQbWZTamt0Tno2NkJJaVVnT194eUVXYWMxYlRCNGlTeUU?oc=5",
+  "quelle": "Med-Tech Insights",
+  "datum": "2026-07-16",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "medicaroid-hinotori",
+  "lat": 34.69,
+  "lon": 135.2,
+  "ort": "Kobe, Japan"
+ },
+ {
+  "titel": "Sony Lays Groundwork for Next-Gen Aibo, Lends Prototypes to University of Tokyo and UC Berkeley",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95dTNtdElUVEExYjZydGdVMVhFeXBDMlh6VDNqMmkxVXFVMUlzV0RHamgxelZCR3hWalB4Sm80cXVqcTVaWnBVWWJna1FRTXVrZFF0SU5McUU1Qmk5SDJYOFRRdktiXzBfSV9YbXI4MUhuVm1FWUE?oc=5",
+  "quelle": "BigGo Finance",
+  "datum": "2026-07-16",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-aibo",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
  },
  {
   "titel": "Booster T2: A humanoid robot with powerful onboard Nvidia compute",
@@ -5425,6 +5665,18 @@ window.ROBOT_NEWS = [
   "ort": "Peking, China"
  },
  {
+  "titel": "Medicaroid Wins CE Mark for Hinotori Surgical Robot - Medical Devices Industry News",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSXRURHI2TjVfb1cydjNTTTNzdDZaTDhNd1E3ZmdjT3F5SlZpdHRSLXRLNm5OTmdGSnhfV2lSM2xHSmVmQUx4enpPREJneGFxallfNGdiLVlYT1ZyOXA4aEJ4Wmp3ZXNrSXRDdVlZT0liQWYwZldZNlkxeHpGOXhxRg?oc=5",
+  "quelle": "Zenopa",
+  "datum": "2026-07-13",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "medicaroid-hinotori",
+  "lat": 34.69,
+  "lon": 135.2,
+  "ort": "Kobe, Japan"
+ },
+ {
   "titel": "Booster Robotics Unveils Booster T2, Its Flagship Humanoid Platform for Embodied AI Development",
   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUlNnOXktckFrai1OZU5LcGFKVnFxcFJCQ2FjYnBaeHB1Qm9Cd3htOVBQNzExZnNnWmhxaU5GdDdkYTVleEZ1TVdHbEMtcmFvOXE5UjhPZjB5RGFBSFFRXy1oaTRZZVhJY29MZmhkR3dfNlIwVG9ROFh0UHozdk5BQjlwaE5JcmJFX2FKRUptaHVJcjFLTGdBS1ExUDhjMTBp?oc=5",
   "quelle": "Yahoo Finance",
@@ -5437,6 +5689,42 @@ window.ROBOT_NEWS = [
   "ort": "Peking, China"
  },
  {
+  "titel": "Richtech Robotics launches 24/7 interactive livestream featuring AI robot ADAM",
+  "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUFBvdDJ3RC12eUM1Yktsc21QeDlVVjZDLXI1ZTlXdnRXMU5fQ1haTWtNcWdvbDVHNEdFelFRM1hoTHZ3TXlIMUt5Y2xvZU0xUDFYZ3A3bkVtcGo4dUZ1N0JSblpNSW5jMGFwYmVkZmwwNllSOEx0UzB6eE9RdkVmVjlDSFA0alFOQV9xWUhMS0xwckRFVy13bzYzWjBkUGRjREh0XzdBb3hYSTNoS01fNTJtZG9oeVBOM3Zyam1BRE1CX1NHc0R6QTQ4TmxqMHdu?oc=5",
+  "quelle": "Robotics & Automation News",
+  "datum": "2026-07-10",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "richtech-adam",
+  "lat": 36.17,
+  "lon": -115.14,
+  "ort": "Las Vegas, USA"
+ },
+ {
+  "titel": "Medicaroid wins Europe’s CE mark for Hinotori surgical robot",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdWVzeWVMUnFXOFh3OWt4U3Z1UzBfY3VHNF81akQ2cDF6SlctVFBzcGdUQjhsWlh3dkFXQ2RnQV9yelBnMFNQdEVodmdURUxMb293dXl2RGdKS0hPWWFSQWJQNDlOLTFLUVVvNS03ZC04dHQ2c1JLbmdCS2hfZzVnZkk1ODRFSXhBckstZ0lRUVphQVVtVERjZndIbFpiSnZHRkE?oc=5",
+  "quelle": "MedTech Dive",
+  "datum": "2026-07-10",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "medicaroid-hinotori",
+  "lat": 34.69,
+  "lon": 135.2,
+  "ort": "Kobe, Japan"
+ },
+ {
+  "titel": "Taiwan airline unveils plane featuring Japanese designer known for role in Sony robot dog Aibo",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VNXBFMzVtZzh3dW1lM1BkbHZ1LWoxNXdwU00wYngtazc2WjFMRmpmc2Q1RTRDTkgtWk9Ub08xQy1jVS1jdnEweWUweHZNRTIzWmNsdEhLc25vZw?oc=5",
+  "quelle": "Japan Wire by Kyodo News",
+  "datum": "2026-07-09",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-aibo",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
+ },
+ {
   "titel": "Booster Robotics' Humanoid Robots Claim All Championship Titles at RoboCup 2026",
   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdGR0VEhhVGtTU1FySjBER2dmRGcya1NrRFhobDR2ZC1WNlpBenZ1eGlCbWFUeFVNV1VYdDZpNFlpdTRQWkloVkRjOVFEa2RkaDFkLTJjUERRLVdrd0FHX3NNRFZRRmxFUFN5QzBDZ0l4Q0RTb0lvMFoyZkdTaElzNUNELXVIN3M3eG44UnhZNHFlS1J6R0FDMWFwRjIzR1dITWNqOHdsRTVjN0FEdFZxMHRnYWQybWFRc1REekR3OU1VOHRBRmVOLVpyZ05teVl6Q203aXE4c0NBYVZjSWQwcFNZdU4?oc=5",
   "quelle": "GlobeNewswire",
@@ -5447,6 +5735,18 @@ window.ROBOT_NEWS = [
   "lat": 39.9,
   "lon": 116.41,
   "ort": "Peking, China"
+ },
+ {
+  "titel": "Richtech Robotics (RR) Launches Live, 24/7 Interactive Streaming Platform Built Around ADAM, The Company’s AI-Powered Humanoid Robot",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQS1FSR05MYmZMZldWbW5oLThrSkNDX2lNRUxkdG9FcFYxSHhXT3dKR21Jd0hYWFBlRnY5bHc3MGhGYmZ2TC1QNDI2ejl4Ymw0RFNLcUtXTFZOekFQblFyeGtwQW85a3JjMVdwQVZXUFRTaDlmQ1RPbGQ0RGxmWFBnX19iR1F4OVlvR2hTbTZiaDFiTDVGRGF1QzRFZW1mOG8?oc=5",
+  "quelle": "Yahoo Finance",
+  "datum": "2026-06-29",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "richtech-adam",
+  "lat": 36.17,
+  "lon": -115.14,
+  "ort": "Las Vegas, USA"
  },
  {
   "titel": "Robot hand company settles Tesla trade secret suit and announces $11M raise",
@@ -5485,11 +5785,59 @@ window.ROBOT_NEWS = [
   "ort": "Vancouver, Kanada"
  },
  {
+  "titel": "Japan sales of robot puppy 'aibo' discontinued",
+  "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNa1BUNUV1dGxTb2ZlX3R4TVRaSlZQbFJHTHFQcUFYSmxWUnpWUllYeGdURnpVMTN4MnN3eXNSVTVtQ1R1N3BIMjl6Wk5HUmM4bHlKRTRCZ0s1WTkxQkhMZ3VBcy1NTW5uSWU4VnpMUmtJT3JwNExtQWtLSmE3cTlTRllheXh6elZVOGxQZjBqTXJoa2JN?oc=5",
+  "quelle": "Bangkok Post",
+  "datum": "2026-06-26",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-aibo",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
+ },
+ {
+  "titel": "Sony stellt Verkauf von Roboterhündchen Aibo in Japan ein",
+  "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMjRzd3plbkFtTVVESDNRVDE2aTVtaEhjUm5WRGFJeFNVeURvUFpCX3k5Z2xtWHJGdEpiX0pXcnVnWW9hbTBMUFMwVmt4X1p2QUZCNlFhWko3QXdIbmxIaTlCT3JqbjlGT2d6WU5EVVEzTWVGVXVuUFZ0QkV0b0E5Y1EwQ2JldENmTTktTTVaa2lUbmluZTFPeTc0S29nbFE?oc=5",
+  "quelle": "STERN.de",
+  "datum": "2026-06-26",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-aibo",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
+ },
+ {
+  "titel": "Sony beendet Verkauf von aibo in Japan",
+  "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdEhjQW5ZOW5tbll4bHlCNUNUX2Y2b3ZPWlBHYTRfUVZYSlFKV05DbEpxTW1nSDkxWnE3dUR5VjNnZi12RE12cU45LXg5MUxHWG9NMV9SbUtHU1dBSmdBemJTZVFtYi1PNUxnb2pqTHhDbHljY2N3TGNUSmxrd2NrTDNFd3VnVmNFazZ2Q1hva2ZGUQ?oc=5",
+  "quelle": "Sumikai",
+  "datum": "2026-06-26",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-aibo",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
+ },
+ {
   "titel": "Unitree R1: Günstiger humanoider Roboter bringt Hightech näher!",
   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBNWm5hRkUyRzlKUi1NN1d0LWRfSUN6cmROOW5SM0QyeThjNE9BRllVWHM3d1RtbnZobzFtS2gtaFdHd0xXN3YzWTJ4ZC1PWDQ1cGY2MXZpVUVraUFNdEhaVkgxVUtGa0tNYWYtd3NabHlkc2Yz?oc=5",
   "quelle": "Tuningblog",
   "datum": "2026-06-25",
   "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "unitree-r1",
+  "lat": 30.21,
+  "lon": 120.21,
+  "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "Unitree R1 | Price from $4,900, Ready Stock - YouTube",
+  "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9lRGo4MEZMRTJaWnVzS0FJdDlmMmpibVZSMnZGaXNfZE5HVDNXdGhGVmpJV3I5ZHk0aWtV?oc=5",
+  "quelle": "Howl.Link",
+  "datum": "2026-06-24",
+  "sprache": "en",
   "feed": "Roboter-Suche",
   "robotId": "unitree-r1",
   "lat": 30.21,
@@ -5521,6 +5869,18 @@ window.ROBOT_NEWS = [
   "ort": "Shanghai, China"
  },
  {
+  "titel": "Distalmotion expands gynecology capabilities for DEXTER following FDA clearance",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE96cXl0QTk2akp0dmExekVkdTFTM3p0TDM2SkNPdnpUbkY3eUNNeG1TVzhkcFVSNzN2aHhVWk9qZi1PWF9ZZzE4VDN4Mk5LNUtPNEZtZm5mcHpXY19FSTJsbVBCaVZUWE8xUkRfOEppNTl6QnBZaFdOcjVoXzRNZw?oc=5",
+  "quelle": "MedTech World",
+  "datum": "2026-06-19",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "distalmotion-dexter",
+  "lat": 46.55,
+  "lon": 6.67,
+  "ort": "Epalinges, Schweiz"
+ },
+ {
   "titel": "Sanctuary AI Claims Breakthrough in Wire Harness Assembly Automation",
   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9fYkY2TGZNbjlzTDA1c2RqLXlpaUR6WXc3dEljZ0FFd0VSV0pQdTlrZW9wS2YycVZ6TFMzYVZUVTVOd1lHMVFVazV3M0VMeVJIWWdiekktci01MGl6VVRkeXpVYVpEcUVEQm91UFVXNA?oc=5",
   "quelle": "mikekalil.com",
@@ -5531,6 +5891,18 @@ window.ROBOT_NEWS = [
   "lat": 49.28,
   "lon": -123.12,
   "ort": "Vancouver, Kanada"
+ },
+ {
+  "titel": "Richtech Robotics launches livestream for ADAM AI-powered humanoid",
+  "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNHZkYmxRTEJnSlVhemhOb2tEdjRrQ3dUYURpY2tybTJaeVlrVU0xeFV5eXdlM3Y0eXhBWUk2MHFpMUEzdXNWSFA5WTFIQUpaM1pKRzdDNXRhT1JLZ2dGYXo3YjJqYjdqUnlITGs0TFBmZXB5SXhmXzVNRHlZdDZUSC1VcXdtWmVGZTRxd0NXYTBKdHY2Q2syZkdB?oc=5",
+  "quelle": "The Robot Report",
+  "datum": "2026-06-18",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "richtech-adam",
+  "lat": 36.17,
+  "lon": -115.14,
+  "ort": "Las Vegas, USA"
  },
  {
   "titel": "Sanctuary AI Expands Physical AI Strategy to Industrial Robotics, Demonstrating Production-Ready AI Performance",
@@ -5569,6 +5941,42 @@ window.ROBOT_NEWS = [
   "ort": "Vancouver, Kanada"
  },
  {
+  "titel": "Distalmotion gets FDA nod to expand Dexter surgical robot indications to gynecology",
+  "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORmpabjJSUy10elA4NDBPYWxOWDBKbnZEdVcwbXRoRjMtVGJodXJHZjJaU1dyMmY4RzhlNHo5Y1ZmUEZ6ODJKSkpaVkxQTmVlT1pfeDZmY1NDUThUZmFlYkNqQl9MY3Jic1M3Z2s1UnZFN1dFdHloNk9CN3lwMy1DbHVkdVNJSy1aOWpN?oc=5",
+  "quelle": "MassDevice",
+  "datum": "2026-06-16",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "distalmotion-dexter",
+  "lat": 46.55,
+  "lon": 6.67,
+  "ort": "Epalinges, Schweiz"
+ },
+ {
+  "titel": "News: ABB evolves IRB 1200 small robots, faster and more precise",
+  "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRU9yR3BNbVNWYVhPZnlIN2F3TExoRC1zLVE0ZFBJR0VYaFg3dFZTc1Z2SGpzWVZzaHNSLVJWUEZCb2pMY0Q5eDNrbTkwa2J4RTNTT1RFelRSRmlVNTJRUTNJRWc1Si1vZHBocEhsdk5PbEJib3l2ckV3MTRUSFBFMjJhS3VJbXVYRk1ybGNWU1VhU1R0bVpERlR5VTJiRW5YYmJ3WHRucF9iS3F2RmJ1bVZhVXlsc2RkeTI4NGZkRQ?oc=5",
+  "quelle": "A3 Association for Advancing Automation",
+  "datum": "2026-06-11",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "abb-irb-6700",
+  "lat": 47.38,
+  "lon": 8.54,
+  "ort": "Zürich, Schweiz"
+ },
+ {
+  "titel": "Tiangong Omni von X-Humanoid zeigt, was Roboter alles können!",
+  "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uVHZxZWMwWU1TREx5RG5jYkZxYkh4RHFMRURLa0NpOGRld2F4aV9qeEJ0aS1uLVJsWEh0dWxNOTJxQkFrZ19oNGM2cElaMVBaT1BwMW1YaXRRQzdqcW5iUVIwYUx1UW8xTHVZTlVVaU1OQV84ak5LMg?oc=5",
+  "quelle": "Tuningblog",
+  "datum": "2026-06-08",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "x-humanoid-tiangong-ultra",
+  "lat": 39.79,
+  "lon": 116.51,
+  "ort": "Peking, China"
+ },
+ {
   "titel": "Talking humanoid robot 'Ameca' makes appearance at San Mateo County Fair",
   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUllEZ3RTTkhXLVpwNklwZkNZdzFjRmhESWZuZklDdFQ3b3N5WC1iOHpSRVJ0QkZfbG5KMEZBZm1ITFB0RGx2c1daZ2pzd1pubUwyR1ZHTGgyLWZPaDV2eVl6MjlQRzVDZnJVdFNOVERtcldjT3N5Zklqb2x2UjlaZXFBQVFwQmJKY3p4SmxfYVhUelozNV9UMVJNOFU1SFVHRUJoRkZ30gGrAUFVX3lxTFAtckpVNWpiZ3VSN1Y2N3BBMWxIZmwyeFNadm9yOGlDekZuNTM0d2pleXk2QlFjT0oyVUJqV0NfNUIzTVpZTTZXZFA3Y295ZjF4YWhZWFI2SUtxN3RzZlFmS25Ld3VUWGMxNjdDZlJnazAxWF9VanZNMTZVSUlvUzQ2S2ZZd2hPeDJfYkxMcnNEZUZZRkpGQ1pHemhYRXY2VmhBMGUySlh0MllRSQ?oc=5",
   "quelle": "ABC7 Bay Area",
@@ -5591,6 +5999,30 @@ window.ROBOT_NEWS = [
   "lat": 50.15,
   "lon": -5.07,
   "ort": "Falmouth, Großbritannien"
+ },
+ {
+  "titel": "Robosen Is Making a Fully Auto-Converting Transformers Soundwave Robot",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUU1kaUhSdzZXNHFZVXJwUEtvbXZvZDdFQ1FSUUVqY05XZzRyS192M1FUeVhndUU1T2ttTkREenh6Qm9fcUZkOFU4RF95Q2paU0I1bmplb1FoVWdWTXV3aFBZLTdyVWFKUVAyZUhyemNsMGVxVW94eV93WGJFTjdZMG95MHN5YU5UN213aHUwcEw2c1lETXJvaXM2MlFUQQ?oc=5",
+  "quelle": "IGN",
+  "datum": "2026-05-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "robosen-optimus-prime",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "DIY Indian-Made Petoi Bittle Replica from Scratch",
+  "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNX2RRTTU5QXlhc29zNzdxMEdjY2EzU2UwcHdhZGxReGlHYl91NkJYV0V6eFpBQWhvZzVnTUp2dDBJcmR1QXE0M3hSbFMwMkhOUUhFd3drWU5aSzRSRVNQR0Yyd0VDQkFPLWYzX1NvdmJ6UllORDVmcFV6MmJEM09CdmlmZ3RjUm1laXN4cVdUc05MNzlrd3c?oc=5",
+  "quelle": "Hackster.io",
+  "datum": "2026-05-27",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "petoi-bittle-x",
+  "lat": 37.39,
+  "lon": -122.08,
+  "ort": "Mountain View, USA"
  },
  {
   "titel": "Kepler Robot Sells 51% Stake to Hangzhou Kelin at approximately $106.3 Million Valuation, Highlighting Humanoid Robotics Sector's Capital Tensions",
@@ -5653,6 +6085,18 @@ window.ROBOT_NEWS = [
   "ort": "Shanghai, China"
  },
  {
+  "titel": "Sanctuary AI: Humanoid Robots Will Hit Homes In 3-7 Years",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOGNCQ3NjOWpNRFdHWGhNQzlnaDA1MGM0Y1M0QVhxbElnaWNRZjJUVGdfZVY1aHc2U0VEd3MtWUVpMDFmVXRqLUE3MFpDazZwNzVNMldCLWh6OUdYSmlwWUNtOTVLd25vVUhfTEstX1hUS2MyaFM3T3A1OWdjd0duLXdiT25GYld6d2hkS2dFVzZDSnBZRUtKZGVhT2xyQS04ejZucFlrTnJrSE9GNW0w?oc=5",
+  "quelle": "Forbes",
+  "datum": "2026-05-16",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "sanctuary-phoenix",
+  "lat": 49.28,
+  "lon": -123.12,
+  "ort": "Vancouver, Kanada"
+ },
+ {
   "titel": "Unitree Go2-X & Go2 Pro | Smart AI Quadruped Robots in Action",
   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE8yV0IwRE1TbVc0M3hPQW5NOUpzeDQwT29zd08tMk9xX1E5b1hYd3kxSU5LM3BwQnVLMXlnSzNMMWxBZw?oc=5",
   "quelle": "YouTube",
@@ -5663,6 +6107,42 @@ window.ROBOT_NEWS = [
   "lat": 30.21,
   "lon": 120.21,
   "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "Behind Honor's Robot Marathon: 7 Chinese Suppliers Powering the 'Lightning' Robot",
+  "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9FNktJOGxrUE5hZm05Y0kwLU5RSlpnRkJfUEVUSlltWFdXNXlwZXRzWjRWUVhBdWZMNzF4ZVN1X1ZYY2lKTzhoOXVjNzhhN1BMc2QxY0psVFhvNTlSWEN4R19RUFBuX3IzTm1wSU5B?oc=5",
+  "quelle": "Pandaily",
+  "datum": "2026-05-15",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "honor-lightning",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Toyota’s New Basketball Robot CUE7 Unveiled – A Glimpse Behind Its Evolution｜TOYOTA TIMES",
+  "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE04eUx3MWV3a2liaEJyUDA1eWRMMW5ja04zYkxmbC02QXN2OEVfRUVkNDZQNE9VYlp1SHBCZFdnbUtVT2VUclQxSHZ2MVoxYWpqM2Vzaw?oc=5",
+  "quelle": "トヨタイムズ",
+  "datum": "2026-05-07",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "toyota-cue7",
+  "lat": 35.08,
+  "lon": 137.16,
+  "ort": "Toyota City, Japan"
+ },
+ {
+  "titel": "Sony’s Ace Robot Just Served Up a Wake-Up Call for Humanity",
+  "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9FSFFYdm5RYk9VMTRmQ19pNWNVak93THJEcHduS1hzM2RLNWNROTRfZ1dCSDliQWRqa2x4eDk3RUx6V3d6TUc4NzNzbUo5czJzUjJodGhDRFJXdWRScTRxX2RYSkVVM1BRakVPZmVOdHJGaXdS?oc=5",
+  "quelle": "Kingy AI",
+  "datum": "2026-05-04",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-ace",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
  },
  {
   "titel": "$4,290+ Unitree R1-A5 and R1-A7 humanoid robots features grippers or dexterous hands, fixed or wheeled base",
@@ -5677,6 +6157,30 @@ window.ROBOT_NEWS = [
   "ort": "Hangzhou, China"
  },
  {
+  "titel": "Software Beats Metal: Inside the Strategy for the CMR Surgical Versius Plus Robot",
+  "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON2JwVDVGZWZhU3U5TXRMOFl0WUtmZHlxdkg4SDBUOEtlSXV4MjJRYWRtSmZ1NFRnRGJGMjVOeER4ckxzLXpjQ0FWVGJXcURHczRHdFpFRmV6X1UxeV9jRWdPUmhrZkZ1N2NUOHpOVUs4ZEhxMm1MbHlMcE9mQkk0ZVRMbEp3ZWY3VjV2bDJxQjNITVc2QUVvbElKc3c0SVdTWjVOOHc2M1lfU2wwbHNsS0t3OXhQT3FBTmlTNXgtUGVLbGcx?oc=5",
+  "quelle": "Healthcare IT Today",
+  "datum": "2026-04-29",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "cmr-surgical-versius",
+  "lat": 52.21,
+  "lon": 0.12,
+  "ort": "Cambridge, Großbritannien"
+ },
+ {
+  "titel": "CMR Surgical Submits 510(k) Application to U.S. FDA to Expand Versius Plus™ into Gynecology",
+  "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQTTA2WEdva1hmYkkzX1pHWWdZVjZCWU8yNWpkbjFCMENSOGhla1NLbGRDNEhhRlVWaEhlMFEyRXpTZG11di1fU19Lb0FQcTNPT2pBYjBSYjJtSThtSHhVSHMwdDU3ZUs1aTRGMTF0Z0xKU0FVdXBGaURZeVUwd0VHTWswdFIxS080dXcyaHUwUFFGaXdXRUZ6MU9zWFhNR3VvaC01R3pxRzFoLTdKOWlnNjl6ZndfR3YwR1RfVDMwaDltcVhkczkxa0s4WXJCT19IWXE1QlQ2d2JmZEZjN0ZTRGF6VFdBTnRHa29hOWNEZTIyUQ?oc=5",
+  "quelle": "GlobeNewswire",
+  "datum": "2026-04-29",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "cmr-surgical-versius",
+  "lat": 52.21,
+  "lon": 0.12,
+  "ort": "Cambridge, Großbritannien"
+ },
+ {
   "titel": "Unitree’s R1 humanoid robot could soon become available via AliExpress",
   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRTZqM0h2WmdINGlIc29fOXdmNXZ3Z2trQlNmMWxPQ0I5VUZWYVJ1Nlo2NTJxQ3UySGxaRmIxaTRWNG1JZGwzRzY2MUNxQ25VbXlpYWFJX1FaY2k1Vks5RThOcmpUZVlfd1JZQXFyUUs4TWhNTm56c0RQNXpXQzNhQjdRN0d3Q3VsSk5Fd0poWXBaUjNWV2JqN1NqaFp0TmdwZEpV?oc=5",
   "quelle": "Stuff South Africa",
@@ -5687,6 +6191,162 @@ window.ROBOT_NEWS = [
   "lat": 30.21,
   "lon": 120.21,
   "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "9 cameras and 0 emotions: Sony's Ace robot just beat professional ping-pong players",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaVJ5dWZuUmhCRnY3N2tkSFp6SFlIUUtmeEEwd2hqOU5OMXUxbmo5VGx2bDRDeDctS2V5NnB3UkpvRGRWNktCTmt2Y3pQSS14TlVocjBPMUljenpPaDBSWGY2dVpCWTBTWE5DOW5Ib1V5R3VqR1d0aG1HWXlzb2F6dlhZdEp3bWl0?oc=5",
+  "quelle": "Cybernews",
+  "datum": "2026-04-25",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-ace",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
+ },
+ {
+  "titel": "'It totally blew my mind': Sony's Project Ace robot beat elite table tennis players and marks a major robotics turning point",
+  "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxQek1vVnl6OU5hV3dVNlktajN2SjFHRWdIcDA1MGI3Q0JaMGxZNnVmNXVENVV4MEF5X3ZiZTluVzR0V05tQ0VLN1pqNXNuY0RmRGdGa1pPU0FPUDZzRC03bzVpMmxsNmFMOXIwMTQyOTM1d2llSmZ3a3lfYVpPWENBWUloYnlKeGlQYURndzVaZnphUnhSdjBfVnpWMWpEdmluM3BmeGh2UmN6QjVyaS1xUFFxNnBhNUlEbkoxME5kal9hckNObzk2WWRLRWg0OWRxUlVKTlRIVWlCTVRuYjB4U1Q2bTQ4YzdMbFFYbVdTQ3dCZkF4cG1KTjBCbGZvWUFBYlNkZV9iX19lejk5?oc=5",
+  "quelle": "TechRadar",
+  "datum": "2026-04-24",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-ace",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
+ },
+ {
+  "titel": "Sony AI: Table tennis robot Ace beats human professionals",
+  "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORlVHZzJCUDR4bHY1dWZodzFJZHJJSHpzVFdldi01cUVuQk5RSDBxb05TNy1FcTdHR0gtRE5wb1llQ21CQmowNWJCMHZxVDRTN3J0YmpQd0FWaTFaVEcwbG1pdGlUQkl2UW1uN1pvaWNxZVJlMkdYbWZBOXFjT2EyTVNjSU56Y2FzOTI4X21Md1JWSHNEdXpuNg?oc=5",
+  "quelle": "Digitec",
+  "datum": "2026-04-24",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-ace",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
+ },
+ {
+  "titel": "Sony AI: Tischtennis-Roboter Ace schlägt menschliche Profis",
+  "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZlhtMGtkTEZaaWlyQWxiUFBnT21mYVhPUGt1Q282ZUxDQmFFem4xMHZ4WXNMdnR0V2pnUkxyTDF6ajg4VEZIYTNGVEZqUW5ldERLSUpINTRkdXVYdFBMQlZGYS03U0Nid080Z1U2dzNidjB1ZG8yY3BRXzdxcm1TUEdDb2tqMTN3M01PN1ZjTm9BZ2FBX0Fzd1llV3k?oc=5",
+  "quelle": "Digitec",
+  "datum": "2026-04-24",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-ace",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
+ },
+ {
+  "titel": "Sony AI’s table tennis robot Ace humbles players at national level",
+  "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hMnpSY2dJRlB0TXlhQzY0VUdmU3BNdDRmMFhUZTFpbmcwd3ZhWkhxS29FTnBpREtoSE1JeWFld2RaMXlES0l3T1Zjek1yOFA5M1ZRak9R?oc=5",
+  "quelle": "朝日新聞",
+  "datum": "2026-04-23",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-ace",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
+ },
+ {
+  "titel": "Sony's Ace Robot Arm Beats Pro Table Tennis Players: A New Milestone in AI Speed and Precision",
+  "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc0NHeG92b0hJVnJtOVhXYVJxUFFkYVVWMGlHN3A3ZVpYRDNEa0xiS1M4dm51OVlxRUtMX0Z1QXBVQVRJMGpOMGhFMklyV21BeXRDdDlEcGFkOExiSUxlWnhtaG9mYXpsT0tnODB1Nm9JRTc4NVVNNG5SVjFneUtoZzA4SEpEMTNDR2RoVF92c1FHMk0?oc=5",
+  "quelle": "finance.biggo.com",
+  "datum": "2026-04-23",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-ace",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
+ },
+ {
+  "titel": "Sony AI’s Research Paper Published in International Science Journal “Nature” - Autonomous system “Ace” adopts Sony Semiconductor Solutions image sensors -",
+  "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5UWFIybkdyU3ZWNkp1S25tMjhnb2d3T0FrWTc0blFEZ3VoNG14SFVUaS04dmllRWJVSFd6LW1FZ0JNdTJ1UzItc1ZBcEtKaEF5bG5HaTU3dDdnNEt6VFl3bVNBNWIybGFa?oc=5",
+  "quelle": "sony-semicon.com",
+  "datum": "2026-04-23",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "sony-ace",
+  "lat": 35.63,
+  "lon": 139.74,
+  "ort": "Tokio, Japan"
+ },
+ {
+  "titel": "Toyota’s CUE7 robot shoots hoops using AI",
+  "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9FNzNUS3FEdGtaUlNVXzNhMURIMjJXT0lzbVV0dkh1RExBQ3lUeDlpR1VUb0EyV2RLamtrUHZsbWd6T3JXWTN1enlsZjRYTGZtWWhkbGpWSEVNTnlyZmxMOGdId2pCdWJkSFg5MzBuc0paUUJGc0pyelV3eXktdw?oc=5",
+  "quelle": "Kurt the CyberGuy",
+  "datum": "2026-04-22",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "toyota-cue7",
+  "lat": 35.08,
+  "lon": 137.16,
+  "ort": "Toyota City, Japan"
+ },
+ {
+  "titel": "The Robot Sanctions Built: How Huawei’s Crisis Gave Rise to Honor’s Lightning",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE82ZS0wOTBBREdQeEp0YlFoa0ZfRGtSQy1hTTQ0cXJ6VVVQd2xBZ2J3NmVRTnBuaEQybkRRVUpCLTBGbFZnWVNIZGtzV2x6ZGpMMkNEaW9zSWFqYXJ0bmhoYktn?oc=5",
+  "quelle": "mikekalil.com",
+  "datum": "2026-04-22",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "honor-lightning",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Honor’s Lightning humanoid robot has beaten the human half-marathon record",
+  "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZUI5SERyNHQwaVZaajdMUXdUM1VyNFgxeHF4dnFQcG5wZmFXdTFzMVFMTVF1TzNPdHRrVkxrWUZWMzJYQV9ZTmFxd2tnWmJheUxVbmt0VmwxQ0lOY1hqa2JZNXNFSUJGMHBNcEZkR2ctZmJzS2RvU0lxVlhPcmdmT1RsWVYzYlBO?oc=5",
+  "quelle": "Stuff South Africa",
+  "datum": "2026-04-20",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "honor-lightning",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Honor Develops New Robotics Lineup After “Lightning,” Including Quadruped Robot Dog and Dexterous Hand",
+  "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbzR3bHU3Vm5xV0pKQ0tnWW5zX2NUMEs4Ry1LTE50MzVBWXJzV1BiM0xfUFNaOVZNaFJHWHpjWGwzSVZMQ1FuV3MyWWlpUDZGdUEzQ0YtWTZfc2VJNWdZM19nQ0dDN3lfMTFwMFJnS3EzdlJJdGQ3ejlpQ2pmMDRvcmR5Vm9yaktmdnhueUx0YVJvaEpaU0JvWkdKWFBweDF6alMtNnpBbnFTbF9EYkI3WC1zUG8tczdPU3ZDdQ?oc=5",
+  "quelle": "Pandaily",
+  "datum": "2026-04-19",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "honor-lightning",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
+  "titel": "Optimizing predictive maintenance with synthetic data: a case study on ABB IRB 1100 industrial robot",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNbXRXNGRCbE51VHVpTld5a29raEtKd1ZvQ0hIMFlxa3JkMm14M08ySTM2V2JId2NaOTJ4V0Z3UGoxeDM1Qy1JVVIzZHhBMDZHNVYyek05cV96OExCVGRkS2Z0MENFQWo4YWNQR1R2aElGbTBQZ1pKT09fWjNiR0ZET0tXSmNlSkNiVVM3N25jTktvWWxYVTh4cFdJSWU0MzJJbnc?oc=5",
+  "quelle": "Frontiers",
+  "datum": "2026-04-17",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "abb-irb-6700",
+  "lat": 47.38,
+  "lon": 8.54,
+  "ort": "Zürich, Schweiz"
+ },
+ {
+  "titel": "Meet Toyota’s CUE7 basketball-playing humanoid robot",
+  "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBOaC1mUV9oU2xtNC02MC1iNVhIaUtaQkxWTE1WOU94QzB2Qi1HYUUyUUhYaGQwWUZiQW9XU20yeEJRR3BnWEZwd1FxRDFwWG01ZVZYVWtaTHVjNUVGcVFvdTg1bG8zcHNoM0FzQjdvQ1F1S3V0Q0hvRUZESTJkdXc?oc=5",
+  "quelle": "Stuff South Africa",
+  "datum": "2026-04-16",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "toyota-cue7",
+  "lat": 35.08,
+  "lon": 137.16,
+  "ort": "Toyota City, Japan"
  },
  {
   "titel": "AGIBOT deploys semi-humanoid robots in electronics manufacturing",
@@ -5715,7 +6375,7 @@ window.ROBOT_NEWS = [
  {
   "titel": "Unitree H1: Zweibeiniger Roboter rennt fast so schnell wie Usain Bolt",
   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQWFCSUhWdDV4SmNxYUMtd1JkV2FhOGdnQUkwUlZJaUlhUlB5RXRJVFhtdm1VMzFzM1pESHN3TlVLRWF0QjBoS1ZFaEx0Q1djcDJ5S20zbVJZNG1qclhVbFpmYWZlRmhBdDFHdm92d2M4RDR2Z3FodThfVk01VnRtLS1aUEh5cWlOeExQekFYVC1pdHZSVTFNc1JCLTlnS2dibUF0Ynl4eEFXb2Nxb2JCcA?oc=5",
-  "quelle": "Golem",
+  "quelle": "Golem.de",
   "datum": "2026-04-14",
   "sprache": "de",
   "feed": "Roboter-Suche",
@@ -5737,6 +6397,18 @@ window.ROBOT_NEWS = [
   "ort": "Hangzhou, China"
  },
  {
+  "titel": "Toyota’s CUE7 Robot Masters Free Throws by Learning from Its Own Mistakes",
+  "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVZnczeFJVVUpJeEV3Z2FJTloweGhzcnI1NGZrNDRVRmlOM3I5TUlxU09MUmZOUGxCWmZpRlJ3VkNfNWZUSHlTYlZVN3VjcUUyOTR6anY4bDVvSFBITk11a2RNN1prdDI4QmI2bA?oc=5",
+  "quelle": "TechEBlog -",
+  "datum": "2026-04-14",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "toyota-cue7",
+  "lat": 35.08,
+  "lon": 137.16,
+  "ort": "Toyota City, Japan"
+ },
+ {
   "titel": "Unitree H1 Humanoid Robot Sets Fresh Mark By Sprinting At 10 Meters Per Second",
   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tN0x5ekgyTlBBQTVjMmt1dHVoTlRhME1PYWk4M3BLdHFoMXVuVUotMzM2b3o2WnR2V21OWGRQUzZ3Tml6MHFJWVExckljcHBXZEx4WXV4QjVpVzNNR2RxTkVGY05GRVB6TnJ2dkJOT05tNklkRDJCcHRfX3pHVmc?oc=5",
   "quelle": "TechEBlog -",
@@ -5747,6 +6419,54 @@ window.ROBOT_NEWS = [
   "lat": 30.21,
   "lon": 120.21,
   "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "Toyota's CUE7 humanoid robot shoots basketballs with precision tech",
+  "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPN19zbEYxNHdldURNTkpRRkxONEhFbE9JUWw2SWd4amcxSVk1TUp0T2txb0VmT2g1UDRLX0lxWWM3QWZ4dEpramE4b2htbVZhMm83eUdJQ2o5R00wZExLdnNhd3lIMVUxekc4dUptaklHemRkRWU4QldmWkN2LWlzTQ?oc=5",
+  "quelle": "Interesting Engineering",
+  "datum": "2026-04-13",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "toyota-cue7",
+  "lat": 35.08,
+  "lon": 137.16,
+  "ort": "Toyota City, Japan"
+ },
+ {
+  "titel": "Toyota’s CUE7 Basketball Playing Robot is Machine-Level Accurate",
+  "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9DVnhRRWJXVVZ3LTdRbUNpeVYya250YmZpeGFYeXhmaEsxTHJwSHJ1ajVDRW1VWVN0NkIxdGxzQ2h0dlZfalFiSlhqVmtQenpfTWl4TDJBZXFCSjNxejE4NDhPZjVHa3c?oc=5",
+  "quelle": "mikekalil.com",
+  "datum": "2026-04-13",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "toyota-cue7",
+  "lat": 35.08,
+  "lon": 137.16,
+  "ort": "Toyota City, Japan"
+ },
+ {
+  "titel": "Bot-sketball star – Toyota’s CUE7, an AI-powered robot, hopes to take the court by storm in Japan",
+  "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNMV93LUtIeVBoYmI2cWVESGdrSlVFQVhYUWFhMG9WUHRDUHZzTmxEdnpQT2JhRVRUT1E1QlJtZG0ta3dlZXo3bXI2RmZpbENJODBkVG5SZ3NSRE83MlJxQTdkVm0zZDR1N2tTS1Z1M1MyS1M2dkpPX0dEZHJrX3ctc3FfUjFvc1JQNGhSeHkyekd4aFZqT2REdmtkbjM0bFBpTzdvMzhKdHVwM3VzZEFVQ04xbms2SW9BT2VCVVhiSm5XNjVSdWl6TUpFbzUzRHpPZTA2UkdRb1hDMWlqakVINndhRWctckZTSklDeUxVdWbSAfYBQVVfeXFMUGozc05mQ0s0T2xieElmMXF5SDFmWGxfNFdYUFNXb28wNVBDY25Fd3doWlpfMGE3dkxlWm9yLTNxMHRrZHg5NnI4bFd3YzhjcjZid1J2NElVVXJFcG1ia2c4Wll1WW5PTjZNOF9MNzRhcXNJanZmaHFLWE43SFNVdFRZZnFOSlREd1c4ZndLN0diVmRlMzEwbFlGOG5CYjNRb1cyUnFKMzdLa29RS3VQd21ST0x0MjBvbGk1bU5WaGxJaWpEWjRUN1FLQ1I2RmdrSGlnVktURElPekJyVlNvbWtOUjdNaVVyRTd4T3ZLaG5DMDdraGR3?oc=5",
+  "quelle": "News.com.au",
+  "datum": "2026-04-13",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "toyota-cue7",
+  "lat": 35.08,
+  "lon": 137.16,
+  "ort": "Toyota City, Japan"
+ },
+ {
+  "titel": "Honor’s “Lightning” and “Energetic Boy” robots are heading to a marathon",
+  "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMFhJUDdONmZhUDM5Q3V5OTFjUzBOenpQY2MtalpFUVBmMGg1Um1BZm5jRk16WGtOcHVEVDdmTHJoWW1yamFJNzJnMlV4OVZOS2NrVm44SjNTRDVXTWQ1bW1jeURBa0ZTYmJhYWc3UEdlZ2h0N3I3Ti1zYW8zTVpBWmJFS3cteWVxUFFtWEtZTDdDcHUtWHFFQlF1SlYyRzAtVHhvRThpQl9iUQ?oc=5",
+  "quelle": "Gizmochina",
+  "datum": "2026-04-13",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "honor-lightning",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
  },
  {
   "titel": "Unitree's H1 robot runs 10 meters per second",
@@ -5783,6 +6503,42 @@ window.ROBOT_NEWS = [
   "lat": 30.21,
   "lon": 120.21,
   "ort": "Hangzhou, China"
+ },
+ {
+  "titel": "Tennibot launches Partner V2, its latest robotic tennis ball machine",
+  "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOelBJNnNVbG5DX3ZKb2pDWVhZYjNoNC1HVVdrZUVENzQwZDhIZWZpcWpLQlp2Z0VGZVlVNUNsMGFDTGFIWW92alF3NnBTekZCQTFIaFJSZ2lVOTJlbHpvMl9xcGlNblQ4S0VRZldMQkwxbGhtN0pUSjZUQ2p6VkdSU2tqNWdPV0tYdjlkempiTmtobjRHemF2M2YyMA?oc=5",
+  "quelle": "The Robot Report",
+  "datum": "2026-04-06",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "tennibot-partner-v2",
+  "lat": 32.61,
+  "lon": -85.48,
+  "ort": "Auburn (Alabama), USA"
+ },
+ {
+  "titel": "CMR Surgical hits 45,000 patients milestone as Versius set to take US by storm",
+  "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVU5vZDZ1cDVQVmx4VVBXd2pSUHZOVG9UdkVUcFRROXFsdmVuR0dTLTR3Y3hUMl9tam5Yc2l6QkZzN203ZnE3MzVYZ21RUEhMaEwxejJ5aWdjY212aVNmZm11UDZtU05pdXN5TnhobnJLUXByQ2tuOXBKN0tJUHZLNDE5OXRKTjdqRm1ZbGozV0wtdzF5TFRHQ0Rmck5reTVNc1pLaVFMU1U0WlVPVjM3MTVqTnNNYzQ?oc=5",
+  "quelle": "Business Weekly",
+  "datum": "2026-03-29",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "cmr-surgical-versius",
+  "lat": 52.21,
+  "lon": 0.12,
+  "ort": "Cambridge, Großbritannien"
+ },
+ {
+  "titel": "CMR Surgical kicks off Versius Plus robot’s US commercial launch",
+  "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWThlY2pjX09tQy1VdE1qcDYzaUc2am82MmZ1a0c1ZkE4M1dPNmRtZEpCVWRQQkRVcXJ5MnU5cFhDTVF4bk83SlZTaG1wNkxPX09BYS1qVGRVOFc2M0ZJVXo0bGN1MTRfMFV4Q1JfZ3dwSEFjTExmYlJMTDlaSTRiejhqR1RaN0NSeldKVVQ1TDZ1VjBCUWdNWmljZXBiUQ?oc=5",
+  "quelle": "Fierce Biotech",
+  "datum": "2026-03-26",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "cmr-surgical-versius",
+  "lat": 52.21,
+  "lon": 0.12,
+  "ort": "Cambridge, Großbritannien"
  },
  {
   "titel": "Mentee Robotics presents a new humanoid robot with AI",
@@ -5881,6 +6637,18 @@ window.ROBOT_NEWS = [
   "ort": "Hangzhou, China"
  },
  {
+  "titel": "Galgotia University Demos China’s Unitree Go2 Robotic Dog: Everything You Need To Know",
+  "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbm52RUxZSzhFaHg5Unp4VWh5eHMyQl9aUWt5RTVwVFJqZktRVEhHckNldVRGU0Nzb052MkVjS0FfcExFNGlCS0N4LV9pdU5rbnFwWmg0SEI1V3o0M1B0bmpBS2JWcktHTElaYk5fRmpLVHVsX2toaTlYMkNVRnpTYXdYMDliMWIxSUMwUXpsX1BYdXl2RnlBR1Vldkc1MjRaM1Z3cVZCOXoybXBsOF9GdV9adERncXphdDBYMnB0WjNta1XSAcgBQVVfeXFMUEVIdDBMWVg3YzluVEN0dlhKLUdHZlVrU2w2ZDBPUWtzamFFRkRpeFQzSUxLM3VMc0c2cXRKb2pDVTRsQXBpQWpSNWhDNVBmVlZUdXY0MWxvTDJzRm50ZFhKMmdvaG15c05SdnVuZTA5YkVMeEFVTnZaYi1tbEtrclFkS2RhRFlPQS1iczBHZDA0azFJV2J0Y1NhY3U0ZjNpSllyN1lsZGxfZ1RuNEo4c2hpTHhIUmEtMTd0bXB6YURsc3ZhNEJHWWg?oc=5",
+  "quelle": "News18",
+  "datum": "2026-02-18",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "unitree-go2",
+  "lat": 30.21,
+  "lon": 120.21,
+  "ort": "Hangzhou, China"
+ },
+ {
   "titel": "Mentee Bot V3.1 brings human-like touch to 24/7 factory floors",
   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNakhrT21uYXFvcWYtV2FkOG03bl9vZk5EYVNFclpiN3FqY0lxMG0zWFJmTVlMU0RMRmh3UUxnZjdSN3BZRlVZaTZmM3FNVmxlUG41N2xGa0xWeVV0Nmw1aFloR2NEUGZkb1cya2NtUmRWeERHbHFlZWNFMGdmVF9GNWdVcGFxeDZsaFJQc1RnNk8xaW9IdlkwNVVQeWl2eDNZX28wd1RjMDQ5MnRYMWJHOTZOZ0hNMnQ4VEtUbVhYX1pFLWg0?oc=5",
   "quelle": "Interesting Engineering",
@@ -5891,6 +6659,66 @@ window.ROBOT_NEWS = [
   "lat": 32.17,
   "lon": 34.84,
   "ort": "Herzliya, Israel"
+ },
+ {
+  "titel": "X-Humanoid Unveils Embodied Tiangong 3.0, Next-Generation General-Purpose Humanoid Robot",
+  "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQVFsMk1sOS1qOXBjOXFhYkYzeWtWeWNuQnVvYU1oSmhaNjFEcXFGZzZ2U01yM3dZbldNV0F1SkI4MmRFUS1TVklIdUZaVUtWMkpiTTM3NFZxdy1xb2p5NGFleC05d2tmOU9fOXVnMWNrTVdROHdMRXRBaG4ydGh5MkdLS3ZIY3FqeWNnc3M2SFpRVXBHRlFsRGdoWWZyak9VX0FzdzQxRVFYRjJp?oc=5",
+  "quelle": "Pandaily",
+  "datum": "2026-02-09",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "x-humanoid-tiangong-ultra",
+  "lat": 39.79,
+  "lon": 116.51,
+  "ort": "Peking, China"
+ },
+ {
+  "titel": "Mobileye completes $900 million acquisition of Mentee Robotics, issues shares",
+  "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPVEJfczBXM1pOcEVPQjJWaGtrSFJGcVJyREU3cFRvUDdaTTQ5aFBKYld0VUJkOTVaUTEzZDBQbGZhYTZSVXRMQnRPZVlqY1lPcmR0SFA4clRVMDluZ1haY01GcTB4OENXN0NtS1NsMjJXLWdmSUltLWRBblQ3aldjZDhWalVEdFpIalRKcEpUOUdtRy1lSWEyNUhfdWJuZFBmV1BWSUVsWVdlX1BEc1dHZVREcWFwZGRmc2JwRV9ETG1ObFBZV1pURXJyZw?oc=5",
+  "quelle": "Investing.com",
+  "datum": "2026-02-05",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "mentee-menteebot",
+  "lat": 32.17,
+  "lon": 34.84,
+  "ort": "Herzliya, Israel"
+ },
+ {
+  "titel": "SoftBank announces AI-powered Pepper 'Pepper+'",
+  "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YSnF5YjhkNGdzWThsSUhlclVrTjdoQkVzYWI3Zm1uVVFuaGh1ckFiUWt0S2tDbno3Mml5aU9UcWtZYXhGaUhYbzc4UUQ0RFpWQXpOLTRJWDFuckctTlkzbVpndzhLT3pRbGdxeVJTUmRPUHRIRGNGcTFVNA?oc=5",
+  "quelle": "GIGAZINE",
+  "datum": "2026-02-03",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "softbank-pepper-plus",
+  "lat": 35.66,
+  "lon": 139.75,
+  "ort": "Tokio, Japan"
+ },
+ {
+  "titel": "SoftBank robot Pepper recognized by Guinness as 1st mass-produced humanoid",
+  "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9FOVQzZlhleG1iUGt4c24tY0R1ckNoYjNHUk45Z3NvM0RsRGQ1UFpXTHZaOWI4azFPRDg0WEppWmNZenFwNkhfRWJ6a1ZuUEdmb0p1cWdMSFhDQQ?oc=5",
+  "quelle": "Japan Wire by Kyodo News",
+  "datum": "2026-02-02",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "softbank-pepper-plus",
+  "lat": 35.66,
+  "lon": 139.75,
+  "ort": "Tokio, Japan"
+ },
+ {
+  "titel": "Experiment im Pflegeheim: Wie kommt Roboter \"Ameca\" bei Senioren an?",
+  "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeUZiRmJUTmtfVl9FOWVyZ1RZdTlWQ3I5ZHZrcExSQ2U2bTlmLVZBUjRhcmJ5dUptLVFtempqVTdTVUM0TVhhLVBaVUM0YTdFTDh1NlUxWWliWG5WaHVBQjI1eEdEVnlnUnkxb2ZiNlZfWTJNRjhDa0VneDhwalc5LW5yYmtfcVFRZWlabA?oc=5",
+  "quelle": "n-tv.de",
+  "datum": "2026-01-19",
+  "sprache": "de",
+  "feed": "Roboter-Suche",
+  "robotId": "engineered-arts-ameca",
+  "lat": 50.15,
+  "lon": -5.07,
+  "ort": "Falmouth, Großbritannien"
  },
  {
   "titel": "Forschung zu Robotik-Akzeptanz: Fitness mit \"Ameca\" – Können Roboter in der Pflege helfen?",
@@ -5905,6 +6733,18 @@ window.ROBOT_NEWS = [
   "ort": "Falmouth, Großbritannien"
  },
  {
+  "titel": "CMR Surgical receives CE Mark for use of Versius in paediatric surgery",
+  "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcnNKZXc5YkJMVlFMS0xHWDNJT2NpU2JYRFlta2luX3BobVk1b2VpUm40Q0dWZ2lGdHEtTGNtbGNJRF9IYmJxU1JCbnJhQmJOeTh4SVZXdVpCc1VVQWZhSmJJQTFZaUZPMzZtTFIyNWFFS3pwM0R3LVlhMjBJclRBamN0WkM3Q05Cc3VhaVF0NVc3OE9qQzdPT3BVNXNJM0dJLWc?oc=5",
+  "quelle": "Cambridge Network",
+  "datum": "2026-01-13",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "cmr-surgical-versius",
+  "lat": 52.21,
+  "lon": 0.12,
+  "ort": "Cambridge, Großbritannien"
+ },
+ {
   "titel": "Israel’s $900M Humanoid: Why Did Mobileye Buy Mentee Robotics?",
   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5zbTBfalBiZnEwTnExMk5nQ05tS3lzbUxBNmpfN0QxYV9YdW5FczdfNTU0VDl4WFYtNzZLbEhzVm9LTFpEVEVDVGZTYlRpX213ejlyMW16Nm8wYTFNY05EdjBB?oc=5",
   "quelle": "mikekalil.com",
@@ -5917,9 +6757,33 @@ window.ROBOT_NEWS = [
   "ort": "Herzliya, Israel"
  },
  {
+  "titel": "Robosen Flagship G1 Soundwave Robot In-Hand Images & Video PREORDER DISCOUNT!",
+  "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRC1tQUgtZXhSRmd4bk56a0R1U3VaYkdySWxnR0YwWXJtYW1Sc01DeVlwa2Q1TmVkQ2lEb2N5QktWMGlmNkM2RlB1SW9tdW1YeGVYY0N3a0VxMWdwMUlqclVDQWNxX0lXNjJqY0FmN2JhQVpCdGRFaE5TTDlqZVl1TVdzS3RnT3BtV2VyakhVYW9BR3VSek9SSHczaUtacHZYNnVRSGJHalZYNjNuaWFF?oc=5",
+  "quelle": "Tformers",
+  "datum": "2026-01-10",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "robosen-optimus-prime",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
+ },
+ {
   "titel": "Israel's Mobileye buys CEO Shashua's Mentee Robotics for $900 million",
   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBPNG41cEJDOTVTeU9MU05tNHVONmV1cjRrSU02eEt5RmFlU044WWlLdVhKS1FoLVVscWNQZUpEN21qejVCdS1qVU9mTGFwV2VZeUlDN2JpazYtMEwwUmFoRGN5SFoyNElsYTJnaA?oc=5",
   "quelle": "The Jerusalem Post",
+  "datum": "2026-01-08",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "mentee-menteebot",
+  "lat": 32.17,
+  "lon": 34.84,
+  "ort": "Herzliya, Israel"
+ },
+ {
+  "titel": "Mobileye acquires Mentee Robotics: Advancing autonomous driving and humanoid robotics",
+  "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNU3BERGY5Y19uTG9TZm8zWEo0X09aUlo4WUVJMVFsa3pjeFlma1N0WExFeEd6NWZzSEg5QXhPXzF4TUJUcVZGVmI2dGVFS0JsclJOLXFCaG1ZS0RnUVp4aTlaQV9oUm9UNG96T1MxdklxQTAtczFycG9UOWw4WnVicnNicjdrMERBZEZoSFRmN2VpUThNOVVYcm8tSEhkeFl3Si1UMld1aW9zODRCWDBEaTYxQUxxSE15T2hFVzJDbGxid01jNF84Q2lqYURoeV9QaGQyalA0UU4tVmkza3Vz?oc=5",
+  "quelle": "All-About-Industries",
   "datum": "2026-01-08",
   "sprache": "en",
   "feed": "Roboter-Suche",
@@ -5939,6 +6803,18 @@ window.ROBOT_NEWS = [
   "lat": 32.17,
   "lon": 34.84,
   "ort": "Herzliya, Israel"
+ },
+ {
+  "titel": "CMR Surgical wins CE mark for Versius in pediatric procedures",
+  "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE80LTY4X2M0MExFV0F5NmlXN3psYTJHQUJxRXdkNDBxVkNDNTJ2SzBWU25PeTlrazBaN3dMVC03eW0zejBwS181NmhvUjMxWFpjTGxsczRTcWw4ODZhVHJyR2JnOV9HT0NFY18yVnVQS214ajRoVVE?oc=5",
+  "quelle": "MassDevice",
+  "datum": "2026-01-08",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "cmr-surgical-versius",
+  "lat": 52.21,
+  "lon": 0.12,
+  "ort": "Cambridge, Großbritannien"
  },
  {
   "titel": "QUANTUM X LABS WARMLY CONGRATULATES PROF. LIOR WOLF, CEO OF MENTEE ROBOTICS, ON THE SUCCESSFUL ACQUISITION OF MENTEE ROBOTICS BY MOBILEYE",
@@ -5987,6 +6863,18 @@ window.ROBOT_NEWS = [
   "lat": 42.38,
   "lon": -71.24,
   "ort": "Waltham, USA"
+ },
+ {
+  "titel": "All Hail Megatron: Robosen Flagship Megatron Auto-Converting Robot Review",
+  "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9MeHVfeXZfSGhabl9VZ2ZSS19LeUE2WmdCNUJYWW9NX05DdFNEV0JQNFJ3bGRRNjRCaUZ0SlJWZ1czb19YOVdKeXgzV3gwa1lOVDl5WHVmRTJRcTU3YThrRFZn?oc=5",
+  "quelle": "GeekDad",
+  "datum": "2026-01-02",
+  "sprache": "en",
+  "feed": "Roboter-Suche",
+  "robotId": "robosen-optimus-prime",
+  "lat": 22.54,
+  "lon": 114.06,
+  "ort": "Shenzhen, China"
  }
 ];
-window.ROBOT_NEWS_STAND = "2026-12-22 18:07";
+window.ROBOT_NEWS_STAND = "2026-12-28 23:15";

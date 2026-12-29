@@ -1,4 +1,4 @@
-// Automatisch erzeugt von tools/sammler.py am 2026-12-22 18:07 – nicht von Hand bearbeiten
+// Automatisch erzeugt von tools/sammler.py am 2026-12-28 23:15 – nicht von Hand bearbeiten
 // Quelle der Texte: Wikipedia (CC BY-SA 4.0), Link je Eintrag im Feld "url"
 window.ROBOT_INFOS = {
  "tesla-optimus": {
@@ -9,7 +9,7 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Optimus_Tesla.jpg/500px-Optimus_Tesla.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
-  "news": 11
+  "news": 21
  },
  "figure-03": {
   "wiki": {
@@ -19,7 +19,7 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Figure-ai-logo.svg/500px-Figure-ai-logo.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
-  "news": 8
+  "news": 17
  },
  "boston-dynamics-atlas": {
   "wiki": {
@@ -29,7 +29,7 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": null
   },
-  "news": 21
+  "news": 27
  },
  "agility-digit": {
   "wiki": {
@@ -39,7 +39,7 @@ window.ROBOT_INFOS = {
    "sprache": "en",
    "bild": null
   },
-  "news": 17
+  "news": 26
  },
  "1x-neo": {
   "wiki": {
@@ -49,7 +49,7 @@ window.ROBOT_INFOS = {
    "sprache": "en",
    "bild": null
   },
-  "news": 8
+  "news": 9
  },
  "apptronik-apollo": {
   "wiki": null,
@@ -64,7 +64,7 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": null
   },
-  "news": 14
+  "news": 22
  },
  "unitree-h2": {
   "wiki": {
@@ -74,7 +74,7 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": null
   },
-  "news": 8
+  "news": 9
  },
  "unitree-h1": {
   "wiki": {
@@ -94,7 +94,7 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": null
   },
-  "news": 8
+  "news": 9
  },
  "ubtech-walker-s": {
   "wiki": {
@@ -104,7 +104,7 @@ window.ROBOT_INFOS = {
    "sprache": "en",
    "bild": null
   },
-  "news": 10
+  "news": 19
  },
  "fourier-gr3": {
   "wiki": {
@@ -114,7 +114,7 @@ window.ROBOT_INFOS = {
    "sprache": "en",
    "bild": null
   },
-  "news": 8
+  "news": 9
  },
  "agibot-a-serie": {
   "wiki": {
@@ -124,7 +124,7 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": null
   },
-  "news": 10
+  "news": 13
  },
  "xpeng-iron": {
   "wiki": {
@@ -134,11 +134,11 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": null
   },
-  "news": 10
+  "news": 18
  },
  "sanctuary-phoenix": {
   "wiki": null,
-  "news": 8,
+  "news": 9,
   "wikiGeprueft": true
  },
  "engineered-arts-ameca": {
@@ -149,11 +149,11 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Ameca_Generation_1.jpg/500px-Ameca_Generation_1.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
-  "news": 6
+  "news": 7
  },
  "galbot-g1": {
   "wiki": null,
-  "news": 8,
+  "news": 9,
   "wikiGeprueft": true
  },
  "kepler-k2": {
@@ -169,7 +169,7 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": null
   },
-  "news": 11
+  "news": 14
  },
  "mentee-menteebot": {
   "wiki": {
@@ -179,11 +179,11 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Lane_Guidance_Camera_PCB.jpg/500px-Lane_Guidance_Camera_PCB.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
-  "news": 8
+  "news": 10
  },
  "booster-t2": {
   "wiki": null,
-  "news": 8,
+  "news": 13,
   "wikiGeprueft": true
  },
  "engineai-t800": {
@@ -194,7 +194,7 @@ window.ROBOT_INFOS = {
    "sprache": "en",
    "bild": null
   },
-  "news": 9
+  "news": 12
  },
  "xiaomi-cyberone": {
   "wiki": {
@@ -204,7 +204,62 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Xiaomi_logo_%282021-%29.svg/500px-Xiaomi_logo_%282021-%29.svg.png?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
+  "news": 11
+ },
+ "richtech-adam": {
+  "wiki": null,
+  "news": 4,
+  "wikiGeprueft": true
+ },
+ "softbank-pepper-plus": {
+  "wiki": {
+   "titel": "Pepper (Roboter)",
+   "text": "Pepper ist ein humanoider Roboter, der darauf programmiert ist, Menschen und deren Mimik und Gestik zu analysieren und auf diese Emotionszustände entsprechend zu reagieren. Er wurde gemeinschaftlich von dem französischen Unternehmen Aldebaran Robotics SAS und dem japanischen Telekommunikations- und Medienkonzern SoftBank Mobile Corp. entwickelt und ist als „Roboter-Gefährte“ (companion robot) und „persönlicher Roboter“ (personal robot) konzipiert, der aber vorerst seinen Einsatz in Verkaufsräumen, hinter Empfangstischen und in den Bereichen Erziehung und Gesundheitswesen haben sollte.",
+   "url": "https://de.wikipedia.org/wiki/Pepper_(Roboter)",
+   "sprache": "de",
+   "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Innorobo_2015_-_Aldebaran_-_Pepper.JPG/500px-Innorobo_2015_-_Aldebaran_-_Pepper.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "news": 2
+ },
+ "hiwonder-tonypi": {
+  "wiki": null,
+  "news": 0,
+  "wikiGeprueft": true
+ },
+ "robosen-optimus-prime": {
+  "wiki": null,
+  "news": 10,
+  "wikiGeprueft": true
+ },
+ "toyota-cue7": {
+  "wiki": {
+   "titel": "Toyota",
+   "text": "Die Toyota Motor Corporation ist ein multinationales Unternehmen und einer der größten Automobilhersteller der Welt. 2020 stellte das Unternehmen rund 10,55 Millionen Fahrzeuge her und war damit nach der Volkswagen AG nach Produktionszahlen der weltweit zweitgrößte Autobauer. Toyota hat seinen Unternehmenssitz im japanischen Toyota und ist laut der Forbes-Global-2000-Liste das zehntgrößte börsennotierte Unternehmen der Welt (Stand: 2022).",
+   "url": "https://de.wikipedia.org/wiki/Toyota",
+   "sprache": "de",
+   "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Toyota_Headquarter_Toyota_City.jpg/500px-Toyota_Headquarter_Toyota_City.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
   "news": 8
+ },
+ "x-humanoid-tiangong-ultra": {
+  "wiki": null,
+  "news": 6,
+  "wikiGeprueft": true
+ },
+ "honor-lightning": {
+  "wiki": {
+   "titel": "Honor (company)",
+   "text": "Honor Device Co., Ltd., commonly known as Honor, is a Chinese consumer electronics company majority-owned by Shenzhen Zhixin New Information Technology Co. Ltd. It was formerly a subsidiary of Huawei, which sold the brand in November 2020.",
+   "url": "https://en.wikipedia.org/wiki/Honor_(company)",
+   "sprache": "en",
+   "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Honor_headquarter.jpg/500px-Honor_headquarter.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "news": 14
+ },
+ "booster-k1": {
+  "wiki": null,
+  "news": 0,
+  "wikiGeprueft": true
  },
  "boston-dynamics-spot": {
   "wiki": {
@@ -214,7 +269,7 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/TechCrunch_Disrupt_London_2016_-_Day_1_%2831439120615%29.jpg/500px-TechCrunch_Disrupt_London_2016_-_Day_1_%2831439120615%29.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
-  "news": 8
+  "news": 10
  },
  "unitree-b2": {
   "wiki": {
@@ -234,7 +289,7 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": null
   },
-  "news": 8
+  "news": 9
  },
  "anybotics-anymal": {
   "wiki": {
@@ -244,7 +299,22 @@ window.ROBOT_INFOS = {
    "sprache": "en",
    "bild": null
   },
-  "news": 9
+  "news": 10
+ },
+ "sony-aibo": {
+  "wiki": {
+   "titel": "Aibo",
+   "text": "Aibo – was sowohl das japanische Wort für „Partner“ bedeutet als auch als Abkürzung für Artificial Intelligence roBOt verstanden werden kann – ist ein Roboterhund, der vom japanischen Elektronik-Konzern Sony als Spielzeug zur Unterhaltung entwickelt wurde. Mit dem Aibo leistete Sony Pionierarbeit für die Einführung von Robotern in Haushalte. Insgesamt wurden mehr als 150.000 Aibos verkauft.",
+   "url": "https://de.wikipedia.org/wiki/Aibo",
+   "sprache": "de",
+   "bild": null
+  },
+  "news": 12
+ },
+ "petoi-bittle-x": {
+  "wiki": null,
+  "news": 1,
+  "wikiGeprueft": true
  },
  "boston-dynamics-stretch": {
   "wiki": {
@@ -274,7 +344,7 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/FANUC_R2000iB_AtWork.jpg/500px-FANUC_R2000iB_AtWork.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
-  "news": 8
+  "news": 10
  },
  "kuka-lbr-iisy": {
   "wiki": {
@@ -284,7 +354,32 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": null
   },
-  "news": 8
+  "news": 12
+ },
+ "abb-irb-6700": {
+  "wiki": {
+   "titel": "ABB",
+   "text": "ABB is a Swedish-Swiss technology company, that operates in the fields of electrification and automation. The company was formed in 1988 from the merger of two electrical engineering companies, ASEA of Sweden and BBC of Switzerland. Incorporated in Worldwide as ABB Group, and headquartered in Västerås and Zürich, it is dual-listed on the Nasdaq Stockholm exchange in Stockholm, Sweden, and the SIX Swiss Exchange in Zürich, Switzerland in addition to OTC Markets Group's pink sheets in the United States.",
+   "url": "https://en.wikipedia.org/wiki/ABB",
+   "sprache": "en",
+   "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/ABB_logo.svg/500px-ABB_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "news": 6
+ },
+ "amazon-vulcan": {
+  "wiki": {
+   "titel": "Amazon Robotics",
+   "text": "Amazon Robotics LLC, formerly Kiva Systems, is a Massachusetts-based company that designs and manufactures mobile robotic fulfillment systems. It has been a subsidiary of Amazon since 2012. Before the Amazon acquisition, Kiva created systems used by companies including Gap, Walgreens, Staples, Gilt Groupe, Office Depot, Crate & Barrel, Saks Fifth Avenue and Amazon.",
+   "url": "https://en.wikipedia.org/wiki/Amazon_Robotics",
+   "sprache": "en",
+   "bild": null
+  },
+  "news": 0
+ },
+ "sony-ace": {
+  "wiki": null,
+  "news": 8,
+  "wikiGeprueft": true
  },
  "roborock-saros-z70": {
   "wiki": {
@@ -294,7 +389,62 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": null
   },
-  "news": 8
+  "news": 14
+ },
+ "pudu-bellabot-pro": {
+  "wiki": null,
+  "news": 0,
+  "wikiGeprueft": true
+ },
+ "keenon-dinerbot-t10": {
+  "wiki": null,
+  "news": 0,
+  "wikiGeprueft": true
+ },
+ "bear-robotics-servi-plus": {
+  "wiki": null,
+  "news": 0,
+  "wikiGeprueft": true
+ },
+ "relay-robotics-relay": {
+  "wiki": null,
+  "news": 2,
+  "wikiGeprueft": true
+ },
+ "keyi-loona": {
+  "wiki": null,
+  "news": 0,
+  "wikiGeprueft": true
+ },
+ "makeblock-mbot2": {
+  "wiki": {
+   "titel": "Makeblock",
+   "text": "Makeblock is a private Chinese technology company with headquarters in Shenzhen, China. It develops Arduino-based hardware, robotics hardware, and Scratch-based software for the purpose of providing educational tools for learning. This includes programming, engineering and mathematics through the use of robotics.",
+   "url": "https://en.wikipedia.org/wiki/Makeblock",
+   "sprache": "en",
+   "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Makeblock_logo.png/500px-Makeblock_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "news": 0
+ },
+ "groove-x-lovot": {
+  "wiki": null,
+  "news": 0,
+  "wikiGeprueft": true
+ },
+ "robotis-turtlebot3": {
+  "wiki": {
+   "titel": "TurtleBot",
+   "text": "TurtleBot is a personal robot kit with open source software. It was created at Willow Garage by Melonee Wise and Tully Foote in November 2010.",
+   "url": "https://en.wikipedia.org/wiki/TurtleBot",
+   "sprache": "en",
+   "bild": null
+  },
+  "news": 0
+ },
+ "tennibot-partner-v2": {
+  "wiki": null,
+  "news": 2,
+  "wikiGeprueft": true
  },
  "intuitive-da-vinci-5": {
   "wiki": {
@@ -304,7 +454,62 @@ window.ROBOT_INFOS = {
    "sprache": "de",
    "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Cmglee_Cambridge_Science_Festival_2015_da_Vinci.jpg/500px-Cmglee_Cambridge_Science_Festival_2015_da_Vinci.jpg?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
   },
+  "news": 11
+ },
+ "medtronic-hugo": {
+  "wiki": {
+   "titel": "Medtronic",
+   "text": "Medtronic plc mit Hauptsitz in Dublin ist ein börsennotiertes Unternehmen auf dem Gebiet der Medizintechnik. Das Unternehmen ist in den Aktienindizes S&P 100 und S&P 500 sowie dem Global Challenges Index vertreten. Bekannt ist die Firma für ihre Herzschrittmacher, implantierbare Kardioverter-Defibrillatoren, Herzklappen, Insulinpumpen, Aortenstentgrafts, Koronarstents und Neurostimulatoren.",
+   "url": "https://de.wikipedia.org/wiki/Medtronic",
+   "sprache": "de",
+   "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/2009-0610-001-Fridley-MedtronicHQ.JPG/500px-2009-0610-001-Fridley-MedtronicHQ.JPG?utm_source=de.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
   "news": 8
+ },
+ "cmr-surgical-versius": {
+  "wiki": {
+   "titel": "CMR Surgical",
+   "text": "CMR Surgical is a British medical device company based in Cambridge. It produces a robot-assisted surgery system called Versius. The company achieved Unicorn status in 2019, while in 2021 it received a valuation of $3 billion.",
+   "url": "https://en.wikipedia.org/wiki/CMR_Surgical",
+   "sprache": "en",
+   "bild": "https://upload.wikimedia.org/wikipedia/commons/3/3d/CMR_Surgical_logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+  },
+  "news": 8
+ },
+ "stryker-mako-4": {
+  "wiki": {
+   "titel": "Stryker",
+   "text": "The Stryker is a family of eight-wheeled armored fighting vehicles based on the Canadian LAV III, which in turn derived from the Swiss Mowag Piranha. Stryker vehicles are produced by General Dynamics Land Systems-Canada (GDLS-C) for the United States Army in a plant in London, Ontario. It has four-wheel drive (8×4) and can be switched to all-wheel drive (8×8).",
+   "url": "https://en.wikipedia.org/wiki/Stryker",
+   "sprache": "en",
+   "bild": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Stryker_ICV_front_q.jpg/500px-Stryker_ICV_front_q.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "news": 8
+ },
+ "distalmotion-dexter": {
+  "wiki": null,
+  "news": 8,
+  "wikiGeprueft": true
+ },
+ "medicaroid-hinotori": {
+  "wiki": null,
+  "news": 3,
+  "wikiGeprueft": true
+ },
+ "microport-toumai": {
+  "wiki": null,
+  "news": 0,
+  "wikiGeprueft": true
+ },
+ "lifeward-rewalk-7": {
+  "wiki": null,
+  "news": 4,
+  "wikiGeprueft": true
+ },
+ "wandercraft-eve": {
+  "wiki": null,
+  "news": 4,
+  "wikiGeprueft": true
  }
 };
-window.ROBOT_INFOS_STAND = "2026-12-22 18:07";
+window.ROBOT_INFOS_STAND = "2026-12-28 23:15";

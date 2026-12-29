@@ -88,7 +88,7 @@ UNITREE = [("de", "Unitree Robotics"), ("en", "Unitree Robotics")]
 ROBOT_RULES = {
     "tesla-optimus": dict(
         q='"Tesla Optimus"', q_de="Tesla Optimus Roboter",
-        strict=[(r"\bOptimus\b", r"Tesla|Musk|humanoid|robot|roboter")],
+        strict=[(r"^(?!.*(Robosen|Optimus Prime|Transformers)).*\bOptimus\b", r"Tesla|Musk|humanoid|robot|roboter")],
         fb=(r"\bTesla\b", RCTX),
         wiki=[("de", "Tesla Bot"), ("en", "Optimus (robot)"), ("de", "Tesla, Inc."), ("en", "Tesla, Inc.")],
         kw=["Optimus", "Tesla"]),
@@ -172,7 +172,7 @@ ROBOT_RULES = {
         kw=["Mentee", "Mobileye"]),
     "booster-t2": dict(
         q='"Booster Robotics"', q_de='"Booster Robotics" Roboter',
-        strict=[(r"Booster Robotics|\bBooster [TK]\d\b", None)],
+        strict=[(r"\bBooster T\d\b", None), (r"^(?!.*\bK1\b).*Booster Robotics", None)],
         wiki=[("de", "Booster Robotics"), ("en", "Booster Robotics")], kw=["Booster"]),
     "engineai-t800": dict(
         q='"EngineAI" robot', q_de='"EngineAI" Roboter',
@@ -224,6 +224,23 @@ ROBOT_RULES = {
         wiki=[("de", "Da-Vinci-Operationssystem"), ("en", "Da Vinci Surgical System"),
               ("de", "Intuitive Surgical"), ("en", "Intuitive Surgical")],
         kw=["Vinci", "Intuitive"]),
+    "booster-k1": dict(
+        q='"Booster K1" robot', strict=[(r"\bBooster K1\b", None), (r"\bK1\b", r"Booster")],
+        wiki=[("de", "Booster Robotics"), ("en", "Booster Robotics")], kw=["Booster"]),
+    "robosen-optimus-prime": dict(
+        q='"Robosen" robot', strict=[(r"Robosen", None), (r"Optimus Prime", r"robot|roboter|transform")],
+        wiki=[("en", "Robosen"), ("en", "Robosen Robotics")], kw=["Robosen"]),
+    "honor-lightning": dict(
+        q='"Honor" humanoid robot', q_de='Honor humanoider Roboter',
+        strict=[(r"\bHonor\b", r"humanoid|robot|roboter|marathon|Lightning|Blitz")],
+        wiki=[("en", "Honor (brand)"), ("de", "Honor (Marke)")], kw=["Honor"]),
+    "robotis-turtlebot3": dict(
+        q='"TurtleBot3" OR "TurtleBot 3"', strict=[(r"TurtleBot", None)],
+        wiki=[("en", "TurtleBot"), ("de", "TurtleBot")], kw=["TurtleBot"]),
+    "sony-aibo": dict(
+        q='"Sony aibo" robot dog', q_de='Sony aibo Roboterhund',
+        strict=[(r"\baibo\b", None)],
+        wiki=[("de", "Aibo"), ("en", "AIBO")], kw=["aibo", "AIBO"]),
 }
 
 

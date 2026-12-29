@@ -5,7 +5,8 @@
   const COLS = [
     { k: "name", l: "Roboter", get: r => r.name, txt: true },
     { k: "hersteller", l: "Hersteller", get: r => r.hersteller, txt: true },
-    { k: "typ", l: "Typ", get: r => r.typ, txt: true },
+    { k: "kat", l: "Kategorie", get: r => Cards.kat(r), txt: true },
+    { k: "typ", l: "Form", get: r => r.typ, txt: true },
     { k: "score", l: "Punkte", get: r => U.score(r) },
     ...U.SPECS.map(s => ({ k: s.k, l: s.l.replace("Hand-Freiheitsgrade", "Hand-DoF").replace("Freiheitsgrade", "DoF") + (s.u && s.u !== "DoF" ? ` (${s.u})` : ""), get: r => U.spec(r, s.k), spec: s })),
     { k: "preis", l: "Preis (USD)", get: r => r.preis_usd, money: true },
@@ -75,7 +76,7 @@
   }
 
   function drawTable() {
-    const col = COLS.find(c => c.k === P.sort) || COLS[3];
+    const col = COLS.find(c => c.k === P.sort) || COLS.find(c => c.k === "score");
     const list = rows().sort((a, b) => {
       const va = col.get(a), vb = col.get(b);
       if (va == null && vb == null) return 0;
@@ -97,6 +98,7 @@
   function cell(r, c) {
     const v = c.get(r);
     if (c.k === "name") return `${U.TYPE_ICON[r.typ] || ""} ${U.esc(v)}`;
+    if (c.k === "kat") return `${Cards.KAT_BY_K[v].icon} ${U.esc(v)}`;
     if (c.open) return `<span class="open-meter"><span class="track"><span class="fill" style="width:${v}%;display:block"></span></span>${v} %</span>`;
     if (v == null) return U.LOCK_SHORT;
     if (c.money) return U.esc(U.money(v));

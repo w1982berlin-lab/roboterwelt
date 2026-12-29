@@ -249,7 +249,7 @@
   function addView(canvas, r, big) {
     let s;
     try { s = makeScene(r, true); } catch (e) { console.error(e); return; }
-    const v = { canvas, scene: s.scene, cam: s.cam, model: s.model, stage: null, angle: -0.5, phase: hash(r.id) % 10, visible: true, hover: false, dragging: false };
+    const v = { canvas, scene: s.scene, cam: s.cam, model: s.model, stage: null, angle: -0.5, phase: hash(r.id) % 10, visible: !(io && !big), hover: false, dragging: false };
     v.stage = s.model;   // nur der Roboter dreht sich, der Vergleichsmensch bleibt stehen
     if (big) {
       v.own = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true });

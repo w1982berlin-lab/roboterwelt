@@ -1,6 +1,7 @@
-/* Router: #/  #/karte  #/karte/<id>  #/technik */
+/* Router: #/  #/industrie #/bedienung #/hobby #/sport #/medizin  #/karte  #/karte/<id>  #/technik  #/news */
 (function () {
   const ROUTES = { "": ["top", window.PageTop], karte: ["karte", window.PageKarte], technik: ["technik", window.PageTechnik], news: ["news", window.PageNews] };
+  Object.entries(window.PageKategorie).forEach(([id, page]) => { ROUTES[id] = [id, page]; });
   let current = null;
 
   function go() {

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>RoboterWelt – die 3D-Welt der Roboter</title>
-  <meta name="description" content="Alle Informationen über Roboter: die besten Roboter nach Formen mit Fotos, Videos und Datenblättern, Weltkarte der Roboter-Geburten, technische Daten, News – und wo Menschen am besten leben.">
+  <meta name="description" content="Alle Informationen über Roboter: die besten Roboter in 5 Kategorien (Industrie, Bedienung, Hobby, Sport, Medizin) mit Fotos, Videos und Datenblättern, Weltkarte der Roboter-Geburten, technische Daten, News.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Orbitron:wght@500;700;900&display=swap" rel="stylesheet">
@@ -20,10 +20,17 @@
   <header class="topbar">
     <a class="logo" href="#/"><span class="logo-core"></span>ROBOTER<span class="dot">·</span>WELT</a>
     <nav class="nav">
-      <a href="#/" data-route="top"><b>01</b>Top-Roboter</a>
-      <a href="#/karte" data-route="karte"><b>02</b>Geburtskarte</a>
+      <a href="#/" data-route="top"><b>01</b>Top</a>
+      <span class="nav-group" aria-label="Kategorien">
+        <a href="#/industrie" data-route="industrie" title="Industrie-Roboter">🏭 Industrie</a>
+        <a href="#/bedienung" data-route="bedienung" title="Bedien-Roboter: Kellner, Hotel, Haushalt">🍽️ Bedienung</a>
+        <a href="#/hobby" data-route="hobby" title="Hobby-Roboter: Spielen, Lernen, Basteln">🎮 Hobby</a>
+        <a href="#/sport" data-route="sport" title="Sport-Roboter: Fußball, Boxen, Tischtennis">⚽ Sport</a>
+        <a href="#/medizin" data-route="medizin" title="Medizin-Roboter: OP & Reha">⚕️ Medizin</a>
+      </span>
+      <a href="#/karte" data-route="karte"><b>02</b>Karte</a>
       <a href="#/technik" data-route="technik"><b>03</b>Technik</a>
-      <a href="#/news" data-route="news"><b>04</b>News &amp; Infos</a>
+      <a href="#/news" data-route="news"><b>04</b>News</a>
     </nav>
     <span class="stand" id="stand"></span>
     <button class="theme-btn" id="themeBtn" title="Farben wählen" aria-label="Farben wählen"></button>
@@ -50,18 +57,22 @@
   </script>
   <!-- Daten -->
   <script src="data/robots.js"></script>
-  <script src="data/laender.js"></script>
-  <script src="data/lebensqualitaet.js"></script>
   <script src="data/medien.js"></script>
+  <script src="data/versionen.js"></script>
+  <script src="data/technik.js"></script>
   <script src="data/news.js"></script>
   <script src="data/infos.js"></script>
+  <script src="data/wettkaempfe.js"></script>
   <!-- App -->
   <script src="js/util.js"></script>
+  <script src="js/details.js"></script>
   <script src="js/world.js"></script>
   <script src="js/charts.js"></script>
   <script src="js/robot3d.js"></script>
-  <script src="js/lq.js"></script>
+  <script src="js/cards.js"></script>
   <script src="js/page-top.js"></script>
+  <script src="js/sport.js"></script>
+  <script src="js/page-kategorie.js"></script>
   <script src="js/page-karte.js"></script>
   <script src="js/page-technik.js"></script>
   <script src="js/page-news.js"></script>

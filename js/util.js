@@ -23,15 +23,14 @@
   U.ytUrl = v => "https://www.youtube.com/watch?v=" + encodeURIComponent(v.youtube);
   U.ytThumb = v => "https://i.ytimg.com/vi/" + encodeURIComponent(v.youtube) + "/hqdefault.jpg";
   U.credit = b => `Foto: ${U.esc(b.autor || "unbekannt")} · ${U.safeUrl(b.lizenz_url) ? `<a href="${U.esc(b.lizenz_url)}" target="_blank" rel="noopener noreferrer">${U.esc(b.lizenz || "Lizenz")}</a>` : U.esc(b.lizenz || "")} · ${U.link(b.quelle, "Wikimedia Commons")}`;
-  // Medien-Feld einer Karte: Foto / Video / 3D (umschaltbar)
+  // Medien-Feld einer Karte: eigenes Foto / 3D (umschaltbar). Videos nur im Info-Fenster.
   U.mediaBlock = (r, opts = {}) => {
     const m = U.media(r.id);
-    const mode = opts.mode || (m.bilder.length ? "foto" : m.videos.length ? "video" : "3d");
-    return `<div class="media ${opts.big ? "big" : ""}" data-id="${U.esc(r.id)}" data-mode="${mode}">
+    const mode = opts.mode || (m.bilder.length ? "foto" : "3d");
+    return `<div class="media ${opts.big ? "big" : ""}" data-id="${U.esc(r.id)}" data-mode="${mode}" ${opts.own ? "data-own" : ""}>
       <div class="media-view">${U.mediaView(r, mode, opts)}</div>
       <div class="media-tabs" role="tablist">
         ${m.bilder.length ? `<button data-mode="foto" class="${mode === "foto" ? "on" : ""}" title="Echtes Foto">📷</button>` : ""}
-        ${m.videos.length ? `<button data-mode="video" class="${mode === "video" ? "on" : ""}" title="Video">🎬</button>` : ""}
         <button data-mode="3d" class="${mode === "3d" ? "on" : ""}" title="3D-Modell (symbolisch)">🧊</button>
       </div></div>`;
   };
@@ -40,6 +39,7 @@
     if (mode === "foto" && m.bilder[0]) {
       const b = m.bilder[0];
       return `<img src="${U.esc(b.thumb || b.url)}" alt="${U.esc(r.name)} – ${U.esc(b.titel || "Foto")}" loading="lazy" referrerpolicy="no-referrer">
+        ${b.vorgaenger || /Vorgänger|frühere Generation|Modellreihe/i.test(b.titel || "") ? `<span class="pre-badge" title="${U.esc(b.titel || "")}">⚠ Foto zeigt Vorgängermodell</span>` : ""}
         <div class="credit">${U.credit(b)}</div>`;
     }
     if (mode === "video" && m.videos[0]) {
@@ -48,7 +48,7 @@
         <img src="${U.esc(U.ytThumb(v))}" alt="Video: ${U.esc(v.titel || r.name)}" loading="lazy" referrerpolicy="no-referrer">
         <span class="play">▶</span><span class="yt-cap">${v.offiziell ? "✔ " : ""}${U.esc(v.kanal || "YouTube")} · ${U.esc(v.titel || "")}</span></a>`;
     }
-    return `<canvas class="r3d" data-r3d="${U.esc(r.id)}" ${opts.big ? "data-big" : ""} aria-label="3D-Modell ${U.esc(r.name)}"></canvas>
+    return `<canvas class="r3d" data-r3d="${U.esc(r.id)}" ${opts.own ? "data-big" : ""} aria-label="3D-Modell ${U.esc(r.name)}"></canvas>
       <div class="r3d-cap">${window.Robot3D ? Robot3D.caption(r) : ""}<span class="sym">symbolisch · ziehen = drehen</span></div>`;
   };
   // Klick auf 📷/🎬/🧊 in einem Bereich behandeln
@@ -58,16 +58,17 @@
       e.stopPropagation(); e.preventDefault();
       const box = b.closest(".media"), r = U.byId(box.dataset.id);
       box.dataset.mode = b.dataset.mode;
-      box.querySelector(".media-view").innerHTML = U.mediaView(r, b.dataset.mode, { big: box.classList.contains("big") });
+      box.querySelector(".media-view").innerHTML = U.mediaView(r, b.dataset.mode, { big: box.classList.contains("big"), own: box.hasAttribute("data-own") });
       box.querySelectorAll(".media-tabs button").forEach(x => x.classList.toggle("on", x === b));
       if (b.dataset.mode === "3d" && window.Robot3D) Robot3D.attach(box);
     }, true);
   };
   U.mediaLinks = r => {
     const m = U.media(r.id), out = [];
-    if (m.videos[0]) out.push(`<a href="${U.esc(U.ytUrl(m.videos[0]))}" target="_blank" rel="noopener noreferrer">▶ Video</a>`);
+    const man = m.katalog.find(k => k.typ === "anleitung" && k.format === "pdf") || m.katalog.find(k => k.typ === "anleitung");
+    if (man) out.push(`<a class="manual" href="${U.esc(man.url)}" target="_blank" rel="noopener noreferrer" title="${U.esc(man.titel || "Anleitung")}">📘 Anleitung</a>`);
     const pdf = m.katalog.find(k => k.typ === "pdf"); if (pdf) out.push(`<a href="${U.esc(pdf.url)}" target="_blank" rel="noopener noreferrer">📄 Datenblatt</a>`);
-    const page = m.katalog.find(k => k.typ !== "pdf") || (U.safeUrl(r.quelle) ? { url: r.quelle } : null);
+    const page = m.katalog.find(k => k.typ === "seite") || (U.safeUrl(r.quelle) ? { url: r.quelle } : null);
     if (page) out.push(`<a href="${U.esc(page.url)}" target="_blank" rel="noopener noreferrer">🌐 Produktseite</a>`);
     return out.join("");
   };
@@ -197,12 +198,12 @@
   };
 
   U.scoreRing = (s, size = 108) => {
-    const r = 46, c = 2 * Math.PI * r, off = c * (1 - s / 100);
+    const r = 46, c = 2 * Math.PI * r, off = c * (1 - s / 100), gid = "rg" + (U._rg = (U._rg || 0) + 1);
     return `<div class="score-ring" style="width:${size}px;height:${size}px">
       <svg viewBox="0 0 108 108" aria-hidden="true">
-        <defs><linearGradient id="rg${s}" x1="0" x2="1"><stop offset="0" stop-color="#ffd36b"/><stop offset="1" stop-color="#4fd1ff"/></linearGradient></defs>
+        <defs><linearGradient id="${gid}" x1="0" x2="1"><stop offset="0" stop-color="#ffd36b"/><stop offset="1" stop-color="#4fd1ff"/></linearGradient></defs>
         <circle cx="54" cy="54" r="${r}" fill="none" stroke="rgba(255,255,255,.08)" stroke-width="8"/>
-        <circle cx="54" cy="54" r="${r}" fill="none" stroke="url(#rg${s})" stroke-width="8" stroke-linecap="round"
+        <circle cx="54" cy="54" r="${r}" fill="none" stroke="url(#${gid})" stroke-width="8" stroke-linecap="round"
           stroke-dasharray="${c}" stroke-dashoffset="${off}"/>
       </svg>
       <div class="num">${s}<small>PUNKTE</small></div></div>`;
@@ -219,7 +220,7 @@
     m.innerHTML = `
       <div class="modal-card" role="dialog" aria-modal="true" aria-label="${U.esc(r.name)}">
         <button class="close" aria-label="Schließen">✕</button>
-        <div class="eyebrow">${U.TYPE_ICON[r.typ] || ""} ${U.esc(r.typ)} · ${rk ? "Rang " + rk.rank : U.esc(r.status)}</div>
+        <div class="eyebrow">${window.Cards ? (k => k.icon + " " + U.esc(k.titel) + " · ") (Cards.KAT_BY_K[Cards.kat(r)]) : ""}${window.Cards && Cards.kat(r) === r.typ ? "" : (U.TYPE_ICON[r.typ] || "") + " " + U.esc(r.typ) + " · "}${rk ? "Rang " + rk.rank : U.esc(r.status)}</div>
         <div style="display:flex;gap:22px;align-items:center;margin-top:8px;flex-wrap:wrap">
           ${U.scoreRing(s, 96)}
           <div style="flex:1;min-width:220px">
@@ -253,10 +254,12 @@
               ${evs.map(e => `<div style="font-size:13px;margin:6px 0"><span style="color:var(--text-muted)">${U.esc(U.date(e.datum))}</span> – ${U.esc(e.titel)} <span style="color:var(--text-muted)">(${U.esc(e.ort || "")})</span></div>`).join("")}` : ""}
           </div>
         </div>
+        ${U.techBlock ? U.techBlock(r) : ""}
+        ${U.versionBlock ? U.versionBlock(r) : ""}
         ${(() => {
           const md = U.media(id);
           const embed = /^https?:/.test(location.protocol);
-          return `<h3 style="margin:24px 0 10px">🎞️ Bilder, Videos & Kataloge</h3>
+          return `<h3 style="margin:24px 0 10px">🎞️ Bilder, Videos, Kataloge & Anleitungen</h3>
             <div class="gallery">
               ${md.bilder.map(b => `<figure><a href="${U.esc(U.safeUrl(b.quelle) || b.url)}" target="_blank" rel="noopener noreferrer"><img src="${U.esc(b.thumb || b.url)}" alt="${U.esc(b.titel || r.name)}" loading="lazy" referrerpolicy="no-referrer"></a>
                 <figcaption>${U.esc(b.titel || "")}<br><small>${U.credit(b)}</small></figcaption></figure>`).join("")}
@@ -265,7 +268,7 @@
                 <figcaption>${U.esc(v.titel || "")}<br><small>${v.offiziell ? "✔ offizieller Kanal: " : ""}${U.esc(v.kanal || "")}${v.datum ? " · " + U.esc(U.date(v.datum)) : ""}</small></figcaption></figure>`).join("")}
               ${!md.bilder.length && !md.videos.length ? `<div class="r3d-stage" style="max-width:420px"><canvas class="r3d" data-r3d="${U.esc(id)}"></canvas><div class="r3d-cap">${window.Robot3D ? Robot3D.caption(r) : ""}<span class="sym">kein freies Foto gefunden – symbolisches 3D-Modell</span></div></div>` : ""}
             </div>
-            ${md.katalog.length ? `<div class="catalog">${md.katalog.map(k => `<a class="btn ghost" href="${U.esc(k.url)}" target="_blank" rel="noopener noreferrer">${k.typ === "pdf" ? "📄" : "🌐"} ${U.esc(k.titel || "Katalog")} ↗</a>`).join("")}</div>` : ""}`;
+            ${md.katalog.length ? `<div class="catalog">${md.katalog.slice().sort((x, y) => (x.typ === "anleitung" ? 0 : 1) - (y.typ === "anleitung" ? 0 : 1)).map(k => `<a class="btn ghost" href="${U.esc(k.url)}" target="_blank" rel="noopener noreferrer">${k.typ === "anleitung" ? "📘" : k.typ === "pdf" ? "📄" : "🌐"} ${U.esc(k.titel || (k.typ === "anleitung" ? "Anleitung" : "Katalog"))} ↗</a>`).join("")}</div>` : ""}`;
         })()}
         ${(() => {
           const w = U.wikiFor(id), ns = U.newsFor(id).slice(0, 6);
