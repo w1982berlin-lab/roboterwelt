@@ -2744,5 +2744,1835 @@ window.ROBOT_TECH = {
     "art": "Datenblatt"
    }
   ]
+ },
+ "honda-asimo": {
+  "aktoren": "Elektrische Servomotoren mit Harmonic-Drive-Getrieben (sehr genaue, spielarme Getriebe) und eigener Antriebselektronik",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": 51.8,
+  "akku_chemie": "Lithium-Ionen (ca. 6 kg, sitzt im Rucksack)",
+  "ladezeit_h": 3,
+  "akku_wechselbar": true,
+  "rechner": "Von Honda selbst entwickeltes Rechen- und Steuersystem im Roboter",
+  "kameras": "2 Kameras im Kopf (räumliches Sehen, schätzen Entfernungen)",
+  "sensoren": [
+   "6-Achsen-Kraftsensoren in den Füßen",
+   "Gyroskop und Beschleunigungssensor im Rumpf",
+   "Tastsensoren in den Handflächen, Kraftsensor an jedem Finger",
+   "Mikrofone im Kopf"
+  ],
+  "software": "Echtzeit-Betriebssystem VxWorks mit eigener Honda-Steuersoftware; Bedienung über Arbeitsplatzrechner oder tragbares Steuergerät",
+  "schnittstellen": "Funknetzwerk (Bedienung per PC oder tragbarem Steuergerät)",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Rahmen aus Magnesiumlegierung, Verkleidung aus Kunststoff",
+  "zertifizierungen": null,
+  "wartung": "Akku kann im Roboter oder ausgebaut geladen werden (ca. 3 Stunden für eine volle Ladung, ca. 1 Stunde Betrieb)",
+  "hinweis": "Antriebsart, Ladezeit und Akkugewicht stammen aus Honda-Unterlagen zum Vorgänger (54 kg, 34 Gelenke mit 34 Servomotoren); für die Version 2011 mit 57 Freiheitsgraden ist die genaue Motorenzahl nicht veröffentlicht.",
+  "quellen": [
+   {
+    "titel": "ASIMO – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/asimo",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "ASIMO – Technical FAQ (Honda, PDF, archiviert)",
+    "url": "https://web.archive.org/web/2014/http://asimo.honda.com/downloads/pdf/asimo-technical-faq.pdf",
+    "art": "Handbuch"
+   },
+   {
+    "titel": "ASIMO – Specifications (Honda, archiviert)",
+    "url": "https://web.archive.org/web/2013/http://asimo.honda.com/asimo-specs/",
+    "art": "Datenblatt"
+   }
+  ]
+ },
+ "sony-qrio": {
+  "aktoren": "38 Motoren; in den Körpergelenken Sonys eigene Servoantriebe ISA (Motor, Getriebe, Regler, Prozessor und Positionssensor in einem Modul) in 3 Größen",
+  "aktoren_anzahl": 38,
+  "max_drehmoment_nm": 2.2,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": "Lithium-Ionen",
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "3 × 64-Bit-RISC-Prozessor (Bewegung, Sprache, Sehen/Verhalten), 192 MB Arbeitsspeicher",
+  "kameras": "2 kleine CCD-Farbkameras (je ca. 110.000 Bildpunkte) für räumliches Sehen",
+  "sensoren": [
+   "7 Mikrofone im Kopf",
+   "Infrarot-Abstandssensoren im Kopf und in beiden Händen",
+   "Gyroskope und Beschleunigungssensoren im Becken",
+   "je 4 Kraftsensoren und 1 Beschleunigungssensor pro Fußsohle",
+   "Kontakt- und Temperatursensoren"
+  ],
+  "software": "Sonys Echtzeit-Betriebssystem Aperios mit der Roboter-Plattform OPEN-R",
+  "schnittstellen": "OPEN-R-Bus zwischen Rechner, Motoren und Sensoren; beim Vorgänger SDR-4X auch WLAN zu einem externen PC (für Spracherkennung) und Memory Stick",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "2,2 Nm ist das Nenn-Drehmoment des stärksten ISA-Antriebs, kein Spitzenwert. WLAN und Memory Stick sind nur für den fast baugleichen Vorgänger SDR-4X (2002) belegt.",
+  "quellen": [
+   {
+    "titel": "Sony QRIO – Fachkapitel des Sony-Entwicklers K. Nagasaka (PDF)",
+    "url": "http://www.cs.columbia.edu/~allen/S19/SonyQRIO.pdf",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "QRIO – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/qrio",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Sony-Pressemitteilung zum SDR-4X (2002, archiviert)",
+    "url": "https://web.archive.org/web/20060428004427/http://www.sony.net/SonyInfo/News/Press_Archive/200203/02-0319E/",
+    "art": "Herstellerseite"
+   }
+  ]
+ },
+ "aist-hrp": {
+  "aktoren": "Leistungsstarke Elektromotoren mit gekühltem Antrieb; einige Gelenke werden von mehreren Motoren gleichzeitig bewegt (Drehmoment und Tempo im Schnitt etwa doppelt so hoch wie beim HRP-2 Kai)",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": null,
+  "kameras": "Stereokamera im Kopf, dazu je eine Kamera in den Handflächen zum Erkennen von Gegenständen",
+  "sensoren": [
+   "LiDAR und 3D-Sensoren im Kopf (vermessen die Umgebung laufend, etwa alle 3 Sekunden)",
+   "Kameras in beiden Handflächen"
+  ],
+  "software": "Eigene AIST-Software (rund 250.000 Programmzeilen), rund um die Uhr im Robotersimulator Choreonoid getestet",
+  "schnittstellen": null,
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "37 Freiheitsgrade: Hals 2, Hüfte/Taille 3, Arme je 8, Beine je 6, Hände je 2. Drehmomente, Akku und Rechner nennt AIST in den frei zugänglichen Quellen nicht; je Arm sind waagerecht ausgestreckt 2,9 kg Last möglich.",
+  "quellen": [
+   {
+    "titel": "AIST: Entwicklung des HRP-5P (2018, englisch)",
+    "url": "https://www.aist.go.jp/aist_e/list/latest_research/2018/20181116/en20181116.html",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "AIST-Pressemitteilung zum HRP-5P (2018, japanisch)",
+    "url": "https://www.aist.go.jp/aist_j/press_release/pr2018/pr20180927/pr20180927.html",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "HRP-5P – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/hrp5p",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "kaist-hubo": {
+  "aktoren": "33 Elektromotoren (Maxon EC-Powermax 30 und RE-Max 29) mit Luftkühlung (Lüfter und Kühlrippen) und eigenen Motorreglern; so vertragen sie kurzzeitig den 3- bis 4-fachen Nennstrom; angetriebene Räder an den Knien",
+  "aktoren_anzahl": 33,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": "2 Lithium-Ionen-Akkus, dazu ein Superkondensator als Reserve für Rechner und Funk",
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "2 × Intel-NUC-PC (einer für das Sehen, einer für die Bewegung)",
+  "kameras": "1 bewegliche Kamera zusammen mit dem LiDAR und 1 feste Kamera oben am Kopf",
+  "sensoren": [
+   "Hokuyo-2D-LiDAR auf schwenkbarer Halterung",
+   "Kraft-Momenten-Sensoren an Händen und Füßen",
+   "IMU (ADIS-16480)",
+   "Faserkreisel (KVH-1750)",
+   "2 optische Bewegungssensoren an den Schienbeinen"
+  ],
+  "software": "Linux mit PODO, der eigenen Bewegungssteuerung des KAIST",
+  "schnittstellen": null,
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Aluminium",
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "Laut IEEE Robots Guide 170 cm, 80 kg und bis zu 4 Stunden Betrieb. Bei den Freiheitsgraden widersprechen sich die Quellen: 31 (IEEE Spectrum) oder 32 (Robots Guide).",
+  "quellen": [
+   {
+    "titel": "DRC-HUBO – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/drchubo",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "How South Korea’s DRC-HUBO Robot Won the DARPA Robotics Challenge (IEEE Spectrum)",
+    "url": "https://spectrum.ieee.org/how-kaist-drc-hubo-won-darpa-robotics-challenge",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "toyota-partner-robot": {
+  "aktoren": "Elektrisch bewegte Gelenke, davon 17 in beiden Armen und Händen; genau genug für Vibrato auf der Geige",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": null,
+  "kameras": null,
+  "sensoren": [],
+  "software": null,
+  "schnittstellen": null,
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "Toyota hat zum Violinen-Roboter fast keine Technik-Daten veröffentlicht (nur 152 cm, 56 kg, 17 Arm- und Handgelenke). Für den älteren Trompeten-Roboter (148 cm, 40 kg) nennt der IEEE Robots Guide 31 Freiheitsgrade, einen Intel-Rechner mit Echtzeit-Linux und einen Lithium-Ionen-Akku für 30 Minuten.",
+  "quellen": [
+   {
+    "titel": "Toyota stellt den Violinen-Roboter vor (Pressemitteilung 2007)",
+    "url": "https://global.toyota/en/detail/275807",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Toyota Partner Robot – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/partner",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "toyota-t-hr3": {
+  "aktoren": "29 Drehmoment-Servomodule (Motor, Untersetzungsgetriebe und hochempfindlicher Drehmomentsensor in einem), entwickelt mit Tamagawa Seiki und Nidec Copal Electronics; 32 Achsen und 10 Finger",
+  "aktoren_anzahl": 29,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": null,
+  "kameras": "Kamerabild aus Sicht des Roboters für die VR-Brille des Bedieners (Anzahl und Typ nicht veröffentlicht)",
+  "sensoren": [
+   "Drehmomentsensoren in den Gelenken (Dünnschicht aus Chrom-Stickstoff-Legierung)"
+  ],
+  "software": "Steuerung durch einen Menschen im „Master Maneuvering System“ (16 Achsen, Datenhandschuh, VR-Brille) mit Kraft-Rückmeldung; eine Schutzfunktion verhindert, dass sich Roboter und Bediener bei Bewegungen gegenseitig stören",
+  "schnittstellen": "Kabelverbindung zum Steuerstand; 2018 auch 5G-Mobilfunk über ca. 10 km getestet",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "Der Steuerstand wiegt 170 kg und gehört nicht zum Robotergewicht (75 kg). Akku, Rechner und Drehmomente hat Toyota nicht veröffentlicht.",
+  "quellen": [
+   {
+    "titel": "Toyota stellt T-HR3 vor (Pressemitteilung mit technischen Daten, 2017)",
+    "url": "https://global.toyota/en/detail/19666346",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "DOCOMO und Toyota steuern T-HR3 über 5G (2018)",
+    "url": "https://www.docomo.ne.jp/english/info/media_center/pr/2018/1129_01.html",
+    "art": "Herstellerseite"
+   }
+  ]
+ },
+ "nasa-robonaut-2": {
+  "aktoren": "54 Servomotoren; Arme mit eingebauten Federn (seriell-elastisch, dadurch nachgiebig), Finger über Sehnen gezogen",
+  "aktoren_anzahl": 54,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "38 PowerPC-Prozessoren im Rumpf",
+  "kameras": "4 Kameras hinter dem Visier (2 für räumliches Sehen, 2 Hilfskameras) und 1 Infrarotkamera im Mundbereich für die Tiefe",
+  "sensoren": [
+   "über 350 Sensoren insgesamt",
+   "bis zu 14 winzige 6-Achsen-Kraftsensoren pro Hand",
+   "sehr genaue Positionssensoren in den Gelenken",
+   "Kraft- und Drehmomentmessung in den Armen"
+  ],
+  "software": "Fernsteuerung (Telepräsenz) und selbstständiger Betrieb; Bildverarbeitung mit der Software HALCON",
+  "schnittstellen": null,
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Hauptsächlich Aluminium, dazu Stahlteile",
+  "zertifizierungen": null,
+  "wartung": "Auf der ISS mehrfach repariert und umgebaut (Beine, stärkere Rechner, neue Sensoren); 2018 wegen eines elektrischen Fehlers zur Erde zurückgeholt",
+  "hinweis": "Werte für den Oberkörper ohne die 2014 nachgerüsteten Kletterbeine. Strom kommt über Kabel; ein Rucksack mit Akkus war für den kabellosen Betrieb vorgesehen.",
+  "quellen": [
+   {
+    "titel": "Robonaut 2 – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/robonaut",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "The First Humanoid Robot in Space: Robonaut 2 (NASA-Vortrag, PDF)",
+    "url": "https://ntrs.nasa.gov/api/citations/20120001665/downloads/20120001665.pdf",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "How Robonaut 2 Will Help Astronauts in Space (IEEE Spectrum)",
+    "url": "https://spectrum.ieee.org/how-robonaut-2-will-help-astronauts-in-space",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "NASA: Robonaut 2",
+    "url": "https://www.nasa.gov/robonaut2/",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Robonaut (Wikipedia, englisch)",
+    "url": "https://en.wikipedia.org/wiki/Robonaut",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "nasa-valkyrie": {
+  "aktoren": "Elektrische, seriell-elastische Antriebe (mit eingebauter Feder): Drehantriebe in Armen, Rumpf und Beinen, paarweise Linearantriebe in Rumpf und Fußgelenken",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": 1800,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": true,
+  "rechner": "2 × Intel Core i7",
+  "kameras": "Carnegie Robotics MultiSense SL im Kopf (Stereokamera, Laser und Infrarot-Muster), dazu Gefahrenkameras vorne und hinten im Rumpf",
+  "sensoren": [
+   "MultiSense SL mit Laserscanner",
+   "2 IMUs im Becken",
+   "6-Achsen-Kraft-Momenten-Sensoren in den Füßen"
+  ],
+  "software": "ROS; Laufsteuerung des Instituts IHMC",
+  "schnittstellen": "Ethernet und WLAN",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Außen mit Schaumstoff und weichem Stoff verkleidet",
+  "zertifizierungen": null,
+  "wartung": "Arme und Beine lassen sich mit Schnellverschluss (mechanisch und elektrisch) für Transport und Reparatur abnehmen; Akku tauschbar oder Betrieb am Netz",
+  "hinweis": "Spezieller Akku mit zwei Spannungen (Voltwerte nicht genannt), reicht etwa 1 Stunde. Wikipedia nennt 3 statt 2 Prozessoren; hier gilt die NASA-Angabe.",
+  "quellen": [
+   {
+    "titel": "R5 Valkyrie – NASA-Projektseite mit technischen Daten",
+    "url": "https://www.nasa.gov/technology/r5/",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Valkyrie – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/valkyrie",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Valkyrie (Wikipedia, englisch)",
+    "url": "https://en.wikipedia.org/wiki/Valkyrie_(robot)",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "aldebaran-nao": {
+  "aktoren": "25 kleine Gleichstrommotoren (Portescap, eisenlos) mit Untersetzungsgetrieben von etwa 36:1 bis 201:1",
+  "aktoren_anzahl": 25,
+  "max_drehmoment_nm": null,
+  "akku_wh": 62.5,
+  "akku_spannung_v": 21.6,
+  "akku_chemie": "Lithium-Ionen, 2,9 Ah",
+  "ladezeit_h": 1.5,
+  "akku_wechselbar": true,
+  "rechner": "Intel Atom (4 Kerne, 1,91 GHz), 4 GB Arbeitsspeicher, 32 GB SSD",
+  "kameras": "2 Kameras mit 5 Megapixeln (OmniVision) im Kopf",
+  "sensoren": [
+   "IMU (3-Achsen-Beschleunigungssensor und Gyroskope)",
+   "Ultraschall-Sonar",
+   "4 Mikrofone",
+   "2 Infrarotsensoren",
+   "Berührungssensoren",
+   "8 Drucksensoren in den Füßen"
+  ],
+  "software": "NAOqi (Linux); grafisches Programmieren mit Choregraphe, SDK für Python und C++, NAO Activities mit generativer KI",
+  "schnittstellen": "WLAN, Bluetooth, Ethernet",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Kunststoff (PC-ABS, Polyamid) und kohlefaserverstärkter Thermoplast",
+  "zertifizierungen": null,
+  "wartung": "Akku mindestens alle 3 Monate ganz laden, sonst kann er sich dauerhaft sperren; bei langer Lagerung ausbauen. Reinigung mit alkoholischen Desinfektionstüchern. Nur für Innenräume, unter 80 % Luftfeuchte",
+  "hinweis": "Der Akku lädt nur, wenn der Roboter ausgeschaltet am Ladegerät hängt. Das Drehmoment der Gelenke ist nicht direkt angegeben (nur Motorwerte). Der IEEE Robots Guide nennt noch 27,6 Wh, das passt nicht zur Dokumentation des NAO V6.",
+  "quellen": [
+   {
+    "titel": "NAO V6 – Battery (Aldebaran-Entwicklerdokumentation)",
+    "url": "http://doc.aldebaran.com/2-8/family/nao_technical/battery_naov6.html",
+    "art": "Datenblatt"
+   },
+   {
+    "titel": "NAO V6 – Motors (Aldebaran-Entwicklerdokumentation)",
+    "url": "http://doc.aldebaran.com/2-8/family/nao_technical/motors_naov6.html",
+    "art": "Datenblatt"
+   },
+   {
+    "titel": "NAO6 – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/nao",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "NAO – User Guide (Maxtronics)",
+    "url": "https://maxtronics.com/en/nao-robot-user-guide/",
+    "art": "Handbuch"
+   },
+   {
+    "titel": "NAO6 – Produktseite (Maxtronics)",
+    "url": "https://maxtronics.com/en/nao6/",
+    "art": "Herstellerseite"
+   }
+  ]
+ },
+ "hanson-sophia": {
+  "aktoren": "Viele kleine Servomotoren: im Gesicht 5 Dynamixel- und 23 Xpert-Servos, 2 für die Augen, 3 für den Hals, je Arm mit Hand 15 weitere",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": 24,
+  "akku_chemie": "Lithium-Polymer (alternativ Netzbetrieb 110/220 V)",
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "Intel i7 (3 GHz), 32 GB Arbeitsspeicher, integrierte Grafik",
+  "kameras": "2 HD-Kameras (720p) in den Augen, 1 Weitwinkelkamera (1080p) in der Brust, 1 Intel-RealSense-Tiefenkamera",
+  "sensoren": [
+   "Winkel- und Kraftsensoren in den Armgelenken",
+   "Berührungssensoren in den Fingern",
+   "Mikrofonanordnung zur Ortung von Geräuschen und externes USB-Mikrofon",
+   "IMU"
+  ],
+  "software": "Ubuntu Linux; Gesprächssystem, Gesichtserkennung und Blickverfolgung",
+  "schnittstellen": "Ethernet, WLAN",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Gesichtshaut „Frubber“, dazu Kohlefaser, Aluminium, Stahl, Spectra-Fasern, Kunststoffe und 3D-Druck-Teile",
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "Sophia wird laufend umgebaut, die Werte gelten für den Stand im IEEE Robots Guide (167 cm, 20 kg, 83 Freiheitsgrade mit fahrbarer Basis). Andere Angaben nennen 74 Freiheitsgrade.",
+  "quellen": [
+   {
+    "titel": "Sophia – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/sophia",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Sophia (Wikipedia, englisch)",
+    "url": "https://en.wikipedia.org/wiki/Sophia_(robot)",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "iit-icub": {
+  "aktoren": "54 angetriebene Freiheitsgrade: bürstenlose Motoren in Rumpf, Armen und Beinen (110 W, an Hüfte, Knie und Fußgelenk 179 W), kleine Gleichstrommotoren in Kopf, Handgelenken und Händen; Harmonic-Drive-Getriebe 100:1 bis 160:1, Finger über Sehnen",
+  "aktoren_anzahl": 54,
+  "max_drehmoment_nm": null,
+  "akku_wh": 600,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "Intel Core i7 (11. Generation, 16 GB) im Kopf, NVIDIA Jetson Xavier NX für die Kamerabilder, dazu viele ARM-Cortex-Steuerplatinen",
+  "kameras": "2 bewegliche 4K-Kameras (Basler) in den Augen und 1 Tiefenkamera Intel RealSense D435i im Rumpf",
+  "sensoren": [
+   "8 Sechs-Achsen-Kraft-Momenten-Sensoren mit eingebauter IMU (Schultern, Oberschenkel, Füße)",
+   "künstliche Haut mit Tastsensoren an Oberarmen und Händen",
+   "je 2 Winkelgeber pro Gelenk",
+   "Mikrofon in jedem Ohr"
+  ],
+  "software": "Ubuntu Linux; Open-Source-Software YARP, Bauplan und Software frei verfügbar (GPL)",
+  "schnittstellen": "Ethernet, WLAN (5 GHz); intern Ethernet- und CAN-Bus",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Aluminiumlegierung mit Kunststoffabdeckungen",
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "Akku ist eine Eigenentwicklung, alternativ Betrieb am Kabel. Die Kaufversion iCub 2 ist kleiner (104 cm). Die Quelle nennt nur Motorwerte (Nennmoment 0,43 Nm vor dem Getriebe), keine Gelenk-Drehmomente.",
+  "quellen": [
+   {
+    "titel": "iCub3 Avatar System (Fachartikel des IIT, arXiv 2203.06972)",
+    "url": "https://arxiv.org/pdf/2203.06972",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "iCub – Produktseite (IIT)",
+    "url": "https://icub.iit.it/products/icub-robot",
+    "art": "Herstellerseite"
+   }
+  ]
+ },
+ "schaft-s-one": {
+  "aktoren": "Flüssigkeitsgekühlte Hochleistungs-Elektromotoren mit eigenen Treibermodulen; Hände: gekaufte Adaptive Gripper von Robotiq",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": null,
+  "kameras": null,
+  "sensoren": [],
+  "software": "Eigener „Intelligent Robot Kernel“ für Erkennen, Planen, Bewegungssteuerung und Bedienung, aufbauend auf Software für den HRP-2",
+  "schnittstellen": null,
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "SCHAFT hat kaum technische Daten veröffentlicht. Belegt sind 148 cm Höhe, 95 kg und 131 cm Spannweite der Arme. Ob S-One wie sein Vorläufer HRP3L-JSK Kondensatoren statt eines Akkus nutzt, ist laut IEEE Spectrum unklar.",
+  "quellen": [
+   {
+    "titel": "SCHAFT-Porträt nach dem Kauf durch Google (IEEE Spectrum, 2014)",
+    "url": "https://spectrum.ieee.org/schaft-robot-company-bought-by-google-darpa-robotics-challenge-winner",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Team SCHAFT bei der DARPA Robotics Challenge (archiviert)",
+    "url": "https://web.archive.org/web/2014/http://www.theroboticschallenge.org/teams/schaft",
+    "art": "Herstellerseite"
+   }
+  ]
+ },
+ "boston-dynamics-petman": {
+  "aktoren": "29 hydraulisch bewegte Gelenke (reibungsarme Zylinder und kompakte Drehantriebe); der Öldruck kommt von einem externen Aggregat über einen Schlauch am rechten Fußgelenk",
+  "aktoren_anzahl": 29,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "Eigener Bordrechner, der alle Sensoren liest und die Gelenke steuert",
+  "kameras": null,
+  "sensoren": [
+   "rund 90 Sensoren",
+   "Trägheitssensoren im Körper",
+   "Positions- und Kraftsensoren in den Gelenken",
+   "Chemiesensoren in der künstlichen Haut"
+  ],
+  "software": "Eigene Software von Boston Dynamics",
+  "schnittstellen": "Versorgungsleitung für Hydraulik, Strom und Kühlwasser",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Künstliche Haut aus festen Schalen und beweglichen Gelenkmanschetten, luftdicht und chemikalienbeständig",
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "PETMAN hatte keinen Akku und hing immer an einer Versorgungsleitung.",
+  "quellen": [
+   {
+    "titel": "PETMAN: A Humanoid Robot for Testing Chemical Protective Clothing (Fachartikel von Boston Dynamics, PDF)",
+    "url": "https://www.jstage.jst.go.jp/article/jrsj/30/4/30_30_372/_pdf",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "PETMAN – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/petman",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "PETMAN – Boston Dynamics (archiviert, 2013)",
+    "url": "https://web.archive.org/web/20131227084541/http://www.bostondynamics.com/robot_petman.html",
+    "art": "Herstellerseite"
+   }
+  ]
+ },
+ "agility-cassie": {
+  "aktoren": "10 bürstenlose Gleichstrommotoren (5 je Bein) mit eigens entwickelten Getrieben; Blattfedern in den Unterschenkeln",
+  "aktoren_anzahl": 10,
+  "max_drehmoment_nm": null,
+  "akku_wh": 984,
+  "akku_spannung_v": 48,
+  "akku_chemie": "Lithium-Akku, 20,5 Ah",
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "Steuerrechner mit Intel Atom, dazu Intel NUC (Core i5) für eigene Programme der Nutzer und Mikrocontroller in den Beinen",
+  "kameras": null,
+  "sensoren": [
+   "IMU",
+   "Winkelgeber in den Gelenken"
+  ],
+  "software": "Echtzeitsteuerung mit MATLAB/Simulink; frei verfügbare Simulatoren für MuJoCo und Gazebo",
+  "schnittstellen": null,
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Aluminium, Kohlefaser-Verbundteile, Polycarbonat",
+  "zertifizierungen": null,
+  "wartung": "3 Jahre Support waren im Kaufpreis enthalten",
+  "hinweis": "Akkuenergie aus 48 V × 20,5 Ah berechnet; das reicht laut IEEE Robots Guide für ca. 5 Stunden gemischten Betrieb (ca. 100 W im Stehen, 300 W beim Gehen). Der Hersteller nennt nur „den ganzen Tag“.",
+  "quellen": [
+   {
+    "titel": "Cassie – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/cassie",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Cassie – Agility Robotics (archiviert, 2018)",
+    "url": "https://web.archive.org/web/20181229005515/http://www.agilityrobotics.com/robots",
+    "art": "Herstellerseite"
+   }
+  ]
+ },
+ "kondo-khr": {
+  "aktoren": "17 Servomotoren KRS-2552R3HV ICS mit Metallgetriebe; ausbaubar auf 22",
+  "aktoren_anzahl": 17,
+  "max_drehmoment_nm": 1.37,
+  "akku_wh": 8.4,
+  "akku_spannung_v": 9.9,
+  "akku_chemie": "Lithium-Eisen (Li-Fe), 850 mAh, 3 Zellen",
+  "ladezeit_h": null,
+  "akku_wechselbar": true,
+  "rechner": "Steuerplatine RCB-4HV",
+  "kameras": null,
+  "sensoren": [],
+  "software": "HeartToHeart4 für Windows 10/11 (Bewegungen per Maus oder durch Vormachen erstellen); Python-Bibliothek für die Steuerung per PC oder Raspberry Pi",
+  "schnittstellen": "USB-Adapter (Dual USB Adapter HS), Servo-Bus ICS; Funkfernsteuerung KRC-6FS als Zubehör",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Rahmen aus eloxierter Aluminiumlegierung, Servoarme aus verstärktem Kunststoff",
+  "zertifizierungen": null,
+  "wartung": "Bausatz, mit Schraubendreher in etwa 1 bis 3 Tagen montierbar; Servos einzeln tauschbar, Reparaturdienst bei Kondo",
+  "hinweis": "Drehmoment aus 14,0 kgf·cm bei 11,1 V umgerechnet, Akkuenergie aus 9,9 V × 850 mAh. Gyroskop und Beschleunigungssensor sind nur als Zubehör erhältlich.",
+  "quellen": [
+   {
+    "titel": "KHR-3HV Ver.3.1 mit Li-Fe-Akku – Produktseite (Kondo, japanisch)",
+    "url": "https://kondo-robot.com/product/03234",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "KHR-3HV Ver.3.1, 22-Achsen-Version (Kondo, japanisch)",
+    "url": "https://kondo-robot.com/product/03243",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Servo-Erweiterungsset mit Daten des KRS-2552R3HV (Kondo, japanisch)",
+    "url": "https://kondo-robot.com/product/03233",
+    "art": "Datenblatt"
+   },
+   {
+    "titel": "Akku ROBO Power Cell F3-850 (Kondo, japanisch)",
+    "url": "https://kondo-robot.com/product/life_f3_850",
+    "art": "Datenblatt"
+   }
+  ]
+ },
+ "robotis-darwin-op": {
+  "aktoren": "20 Servomotoren DYNAMIXEL XM430-W350-R",
+  "aktoren_anzahl": 20,
+  "max_drehmoment_nm": 4.1,
+  "akku_wh": 36.6,
+  "akku_spannung_v": 11.1,
+  "akku_chemie": "Lithium-Polymer, 3 Zellen, 3.300 mAh",
+  "ladezeit_h": null,
+  "akku_wechselbar": true,
+  "rechner": "Intel NUC (Core i3, 2 Kerne), 8 GB Arbeitsspeicher, 250 GB SSD; dazu Steuerplatine OpenCR",
+  "kameras": "1 Webcam Logitech C920 HD Pro",
+  "sensoren": [
+   "IMU: 3-Achsen-Gyroskop, -Beschleunigungssensor und -Magnetometer"
+  ],
+  "software": "Linux, ROS 2, C++, DYNAMIXEL SDK (quelloffen); auch Windows installierbar",
+  "schnittstellen": "Ethernet, USB, HDMI und DisplayPort",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": "Zahnräder der Servos müssen gelegentlich ersetzt werden; Akku ohne Ausschalten tauschbar, 2 Akkus im Lieferumfang. Verkleidung zum Selberdrucken (3D-Daten frei)",
+  "hinweis": "4,1 Nm ist das Haltemoment des Servos bei 12 V (3,8 Nm bei 11,1 V Akkuspannung). Akkuenergie aus 11,1 V × 3.300 mAh berechnet.",
+  "quellen": [
+   {
+    "titel": "ROBOTIS OP3 – e-Manual",
+    "url": "https://emanual.robotis.com/docs/en/platform/op3/introduction/",
+    "art": "Handbuch"
+   },
+   {
+    "titel": "DYNAMIXEL XM430-W350 – e-Manual",
+    "url": "https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/",
+    "art": "Datenblatt"
+   }
+  ]
+ },
+ "boston-dynamics-bigdog": {
+  "aktoren": "16 Hydraulikzylinder mit Servoventilen (ca. 207 bar / 3.000 psi); ein Go-Kart-Benzinmotor mit etwa 15 PS treibt die Ölpumpe an",
+  "aktoren_anzahl": 16,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "PC/104-Industrierechner mit Pentium-Prozessor",
+  "kameras": "Stereokamera zum Erkennen von Hindernissen und zur Bewegungsschätzung",
+  "sensoren": [
+   "rund 69 Sensoren insgesamt",
+   "LiDAR (folgt einem Menschen)",
+   "GPS",
+   "Kreisel- und Beschleunigungssensoren",
+   "Weg- und Kraftsensoren in den Beinen",
+   "Öldruck, Öltemperatur und Motordrehzahl"
+  ],
+  "software": "Echtzeit-Betriebssystem QNX mit eigenen C++-Programmen; LS3 versteht rund zehn Sprachbefehle",
+  "schnittstellen": "Funk-Bediengerät (Operator Control Unit)",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "Die Technik-Werte gelten für BigDog. Für den größeren LS3 nennt Boston Dynamics nur bis 400 Pfund (181 kg) Last und Treibstoff für 20 Meilen (32 km) in 24 Stunden.",
+  "quellen": [
+   {
+    "titel": "BigDog Overview (Boston Dynamics, PDF, archiviert)",
+    "url": "https://web.archive.org/web/2012/http://www.bostondynamics.com/img/BigDog_Overview.pdf",
+    "art": "Datenblatt"
+   },
+   {
+    "titel": "BigDog – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/bigdog",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "LS3 – Boston Dynamics (archiviert, 2013)",
+    "url": "https://web.archive.org/web/2013/http://www.bostondynamics.com/robot_ls3.html",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Legged Squad Support System (Wikipedia, englisch)",
+    "url": "https://en.wikipedia.org/wiki/Legged_Squad_Support_System",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "mit-mini-cheetah": {
+  "aktoren": "12 baugleiche elektrische Antriebe (3 je Bein) mit 6:1-Getriebe, eingebautem Regler und Positionssensor; Motoren aus dem Drohnen-/Modellbau",
+  "aktoren_anzahl": 12,
+  "max_drehmoment_nm": 17,
+  "akku_wh": 120,
+  "akku_spannung_v": null,
+  "akku_chemie": "Lithium-Ionen",
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "UP Board mit Intel Atom (4 Kerne); dazu ein STM32F4-Mikrocontroller in jedem Antrieb",
+  "kameras": null,
+  "sensoren": [
+   "IMU (VectorNav VN-100)",
+   "Positionssensor in jedem Motor"
+  ],
+  "software": "Echtzeit-Linux",
+  "schnittstellen": null,
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Aluminium, Schutzteile aus Kunststoff",
+  "zertifizierungen": null,
+  "wartung": "Alle Motoren sind gleich und lassen sich einzeln schnell austauschen",
+  "hinweis": "17 Nm ist das Spitzenmoment, dauerhaft sind es 6,9 Nm. Der Akku reicht je nach Aufgabe 30 Minuten bis 2 Stunden.",
+  "quellen": [
+   {
+    "titel": "Mini Cheetah – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/minicheetah",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "MIT News: Mini Cheetah macht als erster Vierbeiner einen Rückwärtssalto (2019)",
+    "url": "https://news.mit.edu/2019/mit-mini-cheetah-first-four-legged-robot-to-backflip-0304",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Real-time Optimal Landing Control of the MIT Mini Cheetah (arXiv 2110.02799)",
+    "url": "https://arxiv.org/pdf/2110.02799",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "unitree-a1": {
+  "aktoren": "Elektrische Gelenkmotoren mit Kreuzrollenlagern (Industriequalität), bis 21 rad/s; einzeln nach Position, Tempo und Drehmoment steuerbar",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": 33.5,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "2 Bordrechner (einer für Wahrnehmung, einer für Bewegung)",
+  "kameras": "1 Intel-RealSense-Tiefenkamera (1080p, Tiefe 0,3 bis 10 m); Weitwinkelkamera als Zubehör",
+  "sensoren": [
+   "4 Drucksensoren in den Füßen",
+   "Positions-, Geschwindigkeits- und Drehmomentdaten der Motoren",
+   "LiDAR (nur Explorer-Version)",
+   "Ultraschall und 6 Mikrofone (Zubehör)"
+  ],
+  "software": "Programmierschnittstelle (API) für Einzelgelenke und fertige Bewegungen in Echtzeit; Personen folgen, Hindernisse umgehen, visuelles SLAM (Kartieren mit Kamera)",
+  "schnittstellen": "4 × USB, 2 × HDMI, 2 × Ethernet; Stromeingang 24 V, Ausgänge 5 V, 12 V und 19 V",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": "Gelenke und Füße schnell abnehmbar und leicht zu tauschen",
+  "hinweis": "Nur die Füße sind laut Hersteller wasser- und staubdicht, eine Schutzklasse für den ganzen Roboter ist nicht angegeben. Akkudaten nennt die Produktseite nicht (nur 1 bis 2,5 Stunden Laufzeit).",
+  "quellen": [
+   {
+    "titel": "Unitree A1 – Produktseite",
+    "url": "https://www.unitree.com/a1/",
+    "art": "Herstellerseite"
+   }
+  ]
+ },
+ "ghost-robotics-vision-60": {
+  "aktoren": "12 elektrische Motoren (3 je Bein), von außen rückwärts bewegbar und dadurch nachgiebig; läuft auch auf dem Rücken liegend weiter",
+  "aktoren_anzahl": 12,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": 3,
+  "akku_wechselbar": true,
+  "rechner": "NVIDIA Xavier mit 32 GB Arbeitsspeicher und 2 TB SSD",
+  "kameras": "5 RGB-Kameras (1080p) und 4 Tiefenkameras (Intel RealSense D435)",
+  "sensoren": [
+   "RTK-GPS mit 2 Antennen (sehr genaue Ortung)",
+   "LiDAR (als Zusatzmodul)"
+  ],
+  "software": "Mission Control (Webbedienung), Schnittstellen für C/C++, ROS, ROS 2 und MAVLink; Simulator für Windows, Linux und Mac",
+  "schnittstellen": "WLAN 2,4 und 5,8 GHz, 4G/LTE, 3 × Ethernet, 1 × USB 3.1, 6 × GMSL2 (Kameras); 5G-, Funk- und Satellitengeräte anschließbar",
+  "schutzklasse": "IP67",
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": "-40 bis 55 °C",
+  "material": "Aluminium und Verbundwerkstoffe, Fußsohlen von Vibram",
+  "zertifizierungen": null,
+  "wartung": "Beine, Akku und Sensorköpfe vorne und hinten im Feld in wenigen Minuten tauschbar; kabellose Ladestation für Dauerbetrieb erhältlich",
+  "hinweis": "Kaltstart nur bis -20 °C, Laden nur zwischen 0 und 40 °C ohne Einschränkung. Akkukapazität und Drehmoment nennt der Hersteller nicht.",
+  "quellen": [
+   {
+    "titel": "Vision 60 – Produktseite mit technischen Daten (Ghost Robotics)",
+    "url": "https://www.ghostrobotics.io/vision-60",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Vision 60 – Datenblatt V3.3 (PDF, Ghost Robotics)",
+    "url": "https://cdn.prod.website-files.com/67b418349cd29a4f7829b4a5/6805d36620e2aad6e552bb0d_SPECSHEET_V3.3%20Black%2005-06-24%20(1)_1736981609615.pdf",
+    "art": "Datenblatt"
+   }
+  ]
+ },
+ "xiaomi-cyberdog": {
+  "aktoren": "12 von Xiaomi entwickelte Antriebe (3 je Bein) aus bürstenlosem Motor und Planetengetriebe",
+  "aktoren_anzahl": 12,
+  "max_drehmoment_nm": null,
+  "akku_wh": 97.2,
+  "akku_spannung_v": null,
+  "akku_chemie": "Lithium-Ionen",
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "NVIDIA-Rechner (Jetson-Xavier-NX-Klasse: 6 ARM-Kerne, 384 Grafikkerne), 8 GB Arbeitsspeicher, 16 GB Speicher; zwei weitere Hilfsprozessoren",
+  "kameras": "Tiefenkamera Intel RealSense D430, KI-Kamera (RGB) und Fischaugenkamera",
+  "sensoren": [
+   "LiDAR (YDLIDAR TG30)",
+   "ToF-Abstandssensoren",
+   "Ultraschallsensor",
+   "UWB (Ortung per Funk)",
+   "IMU",
+   "Berührungssensoren",
+   "Winkelgeber in den Beinen",
+   "4 Mikrofone"
+  ],
+  "software": "Ubuntu Linux und ROS 2, weitgehend quelloffen; Python, Handy-App, Sprachsteuerung",
+  "schnittstellen": "WLAN (802.11ac), Bluetooth 5.0, USB-C (Laden)",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Kohlefaser, Aluminium, ABS-Kunststoff",
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "Der Akku reicht laut Hersteller etwa 90 Minuten. Xiaomi spricht von 19 Sensoren; Drehmoment und Ladezeit sind in den Quellen nicht genannt.",
+  "quellen": [
+   {
+    "titel": "CyberDog 2 – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/cyberdog2",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Xiaomi CyberDog 2 (New Atlas, 2023)",
+    "url": "https://newatlas.com/robotics/xiaomi-cyberdog-2/",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "rethink-baxter": {
+  "aktoren": "Seriell-elastische Antriebe: bürstenlose Motoren mit Getriebe und einer Feder in jedem Gelenk; 7 Gelenke je Arm, dazu 2 für den Kopf",
+  "aktoren_anzahl": 16,
+  "max_drehmoment_nm": 50,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "Intel Core i7-3770 (3,4 GHz), 4 GB Arbeitsspeicher, 128 GB SSD; ARM-Steuerplatinen in den Armen",
+  "kameras": "5 Kameras (1 im Kopf, 2 in der Brust, 1 in jedem Unterarm), bis 1280 × 800 Pixel, 30 Bilder/s",
+  "sensoren": [
+   "Kraft-, Positions- und Drehmomentmessung in jedem Gelenk",
+   "Ultraschall-Ring am Kopf (erkennt Menschen in der Nähe)",
+   "Infrarot-Abstandssensoren (4 bis 40 cm)"
+  ],
+  "software": "Linux mit ROS; Anlernen durch Führen des Arms, SDK für Forschung",
+  "schnittstellen": null,
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Aluminiumguss, Thermoplast, Teile aus Pulvermetall",
+  "zertifizierungen": null,
+  "wartung": "Für Dauerbetrieb rund um die Uhr ausgelegt; Hersteller empfiehlt eine unterbrechungsfreie Stromversorgung",
+  "hinweis": "Kein Akku: Netzbetrieb 90 bis 264 V, höchstens 720 W. Die Genauigkeit ist mit ±5 mm angegeben (keine Wiederholgenauigkeit). Traglast je Arm 2,2 kg; mit Sockel wiegt Baxter 135 kg.",
+  "quellen": [
+   {
+    "titel": "Baxter – Hardware Specifications (Rethink-SDK-Wiki, archiviert)",
+    "url": "https://web.archive.org/web/2016/http://sdk.rethinkrobotics.com/wiki/Hardware_Specifications",
+    "art": "Handbuch"
+   },
+   {
+    "titel": "Baxter – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/baxter",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "rethink-sawyer": {
+  "aktoren": "7 Gelenke mit seriell-elastischen Antrieben (Feder zwischen Motor und Arm)",
+  "aktoren_anzahl": 7,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": null,
+  "kameras": "2 Kameras: 1 im Kopf, 1 Cognex-Kamera im Arm",
+  "sensoren": [
+   "Drehmomentsensoren in jedem Gelenk (Kraftregelung)"
+  ],
+  "software": "Intera (Anlernen durch Vormachen, Bedienung ohne Programmierkenntnisse, Steuerung anderer Geräte)",
+  "schnittstellen": "Modbus TCP, TCP/IP; Steuerung mit 8 digitalen Ein- und 8 Ausgängen, am Arm 4 digitale und 2 analoge Eingänge, 2 digitale Ausgänge",
+  "schutzklasse": "IP54",
+  "reichweite_mm": 1260,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": "5 bis 40 °C",
+  "material": "Aluminium",
+  "zertifizierungen": "ISO 10218-1:2011, Sicherheitsniveau PL d Kat. 3 (TÜV Rheinland)",
+  "wartung": "BLACK Edition mit haltbareren und leiseren Bauteilen; Greifer mit ClickSmart ohne Werkzeug wechselbar",
+  "hinweis": "Netzbetrieb (100 bis 240 V), kein Akku. Bis 80 % Luftfeuchte. Material und Antriebsart stammen vom normalen Sawyer; eine Wiederholgenauigkeit steht nicht in der Broschüre.",
+  "quellen": [
+   {
+    "titel": "Sawyer BLACK Edition – Broschüre (PDF, archiviert)",
+    "url": "https://web.archive.org/web/2020/https://www.rethinkrobotics.com/fileadmin/user_upload/sawyer/rr-blackedition-brochure_low.pdf",
+    "art": "Datenblatt"
+   },
+   {
+    "titel": "Sawyer BLACK Edition – HAHN Rethink Robotics (archiviert, 2019)",
+    "url": "https://web.archive.org/web/20191228175049/https://www.rethinkrobotics.com/sawyer",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Sawyer – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/sawyer",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "kuka-lbr-iiwa": {
+  "aktoren": "7 elektrisch angetriebene Achsen",
+  "aktoren_anzahl": 7,
+  "max_drehmoment_nm": 320,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "Steuerung KUKA Sunrise Cabinet mit 4-Kern-Prozessor und SSD",
+  "kameras": null,
+  "sensoren": [
+   "Drehmomentsensor in jeder der 7 Achsen (±2 % genau)"
+  ],
+  "software": "KUKA Sunrise.OS",
+  "schnittstellen": "USB, Ethernet, DVI-I; EtherCAT und digitale Ein-/Ausgänge je nach Flansch, Luft- und Stromleitungen innen im Arm",
+  "schutzklasse": "IP54",
+  "reichweite_mm": 820,
+  "wiederholgenauigkeit_mm": 0.1,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": "Im Datenblatt sind 30.000 Betriebsstunden angegeben",
+  "hinweis": "Werte für die große Version LBR iiwa 14 R820 (14 kg Traglast, 29,9 kg Eigengewicht). Die kleine LBR iiwa 7 R800: 7 kg Traglast, 800 mm Reichweite, 176 Nm. Netzbetrieb, Schaltschrank nur IP20; auch als Reinraum-Version erhältlich.",
+  "quellen": [
+   {
+    "titel": "LBR iiwa – Produktseite (KUKA)",
+    "url": "https://www.kuka.com/en-de/products/robotics-systems/industrial-robots/lbr-iiwa",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "LBR iiwa – Technical data (KUKA-Datenblatt, PDF, archiviert)",
+    "url": "https://web.archive.org/web/2022/https://www.reeco.co.uk/wp-content/uploads/2020/05/KUKA-LBR-iiwa-technical-data.pdf",
+    "art": "Datenblatt"
+   },
+   {
+    "titel": "LBR iiwa – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/lbriiwa",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "abb-yumi": {
+  "aktoren": "14 wartungsfreie Wechselstrommotoren mit Getrieben (7 Achsen je Arm)",
+  "aktoren_anzahl": 14,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "Eingebaute Steuerung auf Basis der ABB IRC5",
+  "kameras": "Optional Kameras in den Servogreifern",
+  "sensoren": [],
+  "software": "ABB RobotWare",
+  "schnittstellen": "Ethernet und weitere Industrie-Schnittstellen",
+  "schutzklasse": "IP30",
+  "reichweite_mm": 559,
+  "wiederholgenauigkeit_mm": 0.02,
+  "betriebstemperatur": "5 bis 40 °C",
+  "material": "Arme außen gepolstert, um Stöße abzufangen",
+  "zertifizierungen": "Ausgelegt nach ISO 10218-1:2011 (mit dokumentierten Abweichungen); Reinraum-Version ISO 5",
+  "wartung": "Wenig Wartung nötig: wartungsfreie Motoren, Getriebe mit Fettschmierung, Warnung bei schwacher Speicherbatterie; Abstände hängen von der Nutzung ab",
+  "hinweis": "Netzbetrieb 100 bis 240 V, kein Akku. Unter 10 °C empfiehlt ABB eine Aufwärmphase.",
+  "quellen": [
+   {
+    "titel": "Product specification IRB 14000 YuMi (ABB, PDF)",
+    "url": "https://search.abb.com/library/Download.aspx?DocumentID=3HAC052982-001&LanguageCode=en&DocumentPartId=&Action=Launch",
+    "art": "Datenblatt"
+   },
+   {
+    "titel": "Dual-arm YuMi (IRB 14000) – Produktseite (ABB)",
+    "url": "https://www.abb.com/global/en/areas/robotics/products/robots/collaborative-robots/dual-arm-yumi",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "YuMi – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/yumi",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "amazon-kiva": {
+  "aktoren": "Elektrische Radantriebe; bei Kiva hebt eine große, von einem Motor gedrehte Kugelgewindespindel das Regal an",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "Bordrechner in jedem Roboter, dazu ein zentraler Server für die ganze Flotte",
+  "kameras": "Kiva: 1 Kamera nach unten (liest Codes am Boden) und 1 nach oben (liest Codes am Regal); Proteus: zusätzlich Kameras für die Umgebung",
+  "sensoren": [
+   "Kiva: Infrarotsensoren und Stoßleisten",
+   "Proteus: hochgenauer LiDAR",
+   "Proteus: weitere Sensoren gegen Zusammenstöße"
+  ],
+  "software": "Eigene Amazon-Steuerung mit Flottenverwaltung, verbunden mit dem Lagersystem; Proteus versteht seit 2026 Aufträge in normaler Sprache",
+  "schnittstellen": "Funknetz zum zentralen Rechner",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": "Proteus: Sicherheitsnorm R15.08 für mobile Industrieroboter",
+  "wartung": "Kiva-Roboter wurden für 10 Jahre Betrieb ausgelegt; Proteus mit eigener Ladestation und automatischer Diagnose",
+  "hinweis": "Gemischte Angaben: Der Eintrag umfasst die ursprünglichen Kiva-Roboter (bis 454 kg Last, große Version 1.362 kg, ca. 1,3 m/s) und Proteus (18 cm hoch, bewegt Wagen bis fast 400 kg). Akkudaten sind nicht veröffentlicht.",
+  "quellen": [
+   {
+    "titel": "Kiva – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/kiva",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Proteus – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/proteus",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Kiva: Three Engineers, Hundreds of Robots, One Warehouse (IEEE Spectrum)",
+    "url": "https://spectrum.ieee.org/three-engineers-hundreds-of-robots-one-warehouse",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Amazon updates Proteus robot (The Robot Report)",
+    "url": "https://www.therobotreport.com/amazon-updates-proteus-robot-invests-in-european-fulfillment-expansion/",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "boston-dynamics-handle": {
+  "aktoren": "Elektromotoren; 10 Gelenke, zwei Beine mit Rädern und ein Gegengewicht zum Ausbalancieren; Vakuumgreifer",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": null,
+  "kameras": "Tiefenkameras",
+  "sensoren": [],
+  "software": "Eigene Software von Boston Dynamics (Bildverarbeitung findet Kartons und markierte Paletten; Kraftregelung beim Ablegen)",
+  "schnittstellen": null,
+  "schutzklasse": null,
+  "reichweite_mm": 2800,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "Reichweite 2,8 m laut IEEE Robots Guide. Beim Gewicht widersprechen sich die Quellen: 105 kg (Boston Dynamics, 2019) oder 150 kg (Robots Guide). Der Akku ist belegt, seine Kapazität nicht.",
+  "quellen": [
+   {
+    "titel": "Handle – Boston Dynamics (archiviert, 2019)",
+    "url": "https://web.archive.org/web/20190601/https://www.bostondynamics.com/handle",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Handle – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/handle",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "irobot-packbot": {
+  "aktoren": "Elektrischer Kettenantrieb mit drehbaren Vorketten (Flippern) und Greifarm",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": "2 oder 4 Militär-Akkus vom Typ BB-2590",
+  "ladezeit_h": null,
+  "akku_wechselbar": true,
+  "rechner": null,
+  "kameras": "3 HD-Kameras mit LED-Licht, dazu 1 Wärmebildkamera",
+  "sensoren": [
+   "Laser-Entfernungsmesser",
+   "Mikrofon und Lautsprecher (Gegensprechen)",
+   "Zusatzsensoren für chemische, biologische und radioaktive Stoffe sowie Sprengstoff"
+  ],
+  "software": "uPoint Multi-Robot Control: Bedienung mehrerer Roboter über ein Tablet mit Touchscreen, auf Wunsch mit Handsteuergeräten",
+  "schnittstellen": "MPU5-Funkgerät im vermaschten Funknetz (Wave Relay MANET), mehrere Anschlüsse für Zubehör",
+  "schutzklasse": null,
+  "reichweite_mm": 1870,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": "Akkus können auf Wunsch im Roboter geladen und überwacht werden; in unter 2 Minuten einsatzbereit",
+  "hinweis": "Reichweite des Greifarms bei vollem Ausstrecken (dann bis 5 kg Last, nah am Körper 20 kg). Mit 2 Akkus bis 4 Stunden, mit 4 Akkus bis 8 Stunden Betrieb.",
+  "quellen": [
+   {
+    "titel": "PackBot 525 – Produktseite (Teledyne FLIR)",
+    "url": "https://defense.flir.com/defense-products/packbot-525/",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "PackBot 525 Unmanned Ground Vehicle (Army Technology)",
+    "url": "https://www.army-technology.com/projects/packbot-525-unmanned-ground-vehicle-ugv-usa/",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "PackBot – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/packbot",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "irobot-roomba": {
+  "aktoren": "Elektrische Antriebe für Räder, Saugmotor (35.000 Pa, 20 Liter Luft pro Sekunde), Wischwalze (300 Umdrehungen/min, 18 N Anpressdruck) und anhebbaren Wischmopp",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": null,
+  "kameras": "KI-Kamera (PrecisionVision AI, erkennt über 300 Haushaltsgegenstände)",
+  "sensoren": [
+   "LiDAR mit zwei Laserlinien (ClearView Pro)",
+   "automatische Teppicherkennung"
+  ],
+  "software": "Roomba Home App: Zeitpläne, einzelne Räume, Tierbereiche und Sprachbefehle",
+  "schnittstellen": "Bedienung per App und Sprache",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": "Station leert den Staub bis zu 90 Tage selbst, wäscht die Walze mit 80 °C heißem Wasser und trocknet sie mit 55 °C warmer Luft",
+  "hinweis": "Akkukapazität, Laufzeit und Ladezeit nennt iRobot in der Pressemitteilung nicht.",
+  "quellen": [
+   {
+    "titel": "iRobot stellt den Roomba Max 875 Combo vor (Pressemitteilung, 2. September 2026)",
+    "url": "https://media.irobot.com/2026-09-02-iRobot-Redefines-Hands-Free-Cleaning-with-its-Most-Powerful-Robot-Ever,-the-Roomba-R-Max-875-Combo",
+    "art": "Herstellerseite"
+   }
+  ]
+ },
+ "willow-garage-pr2": {
+  "aktoren": "32 Gleichstrommotoren; Arme mit Federn gegen das Eigengewicht ausbalanciert, Basis mit 4 lenkbaren und angetriebenen Rollen",
+  "aktoren_anzahl": 32,
+  "max_drehmoment_nm": null,
+  "akku_wh": 1300,
+  "akku_spannung_v": null,
+  "akku_chemie": "Lithium-Ionen",
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "2 Server mit je 4-Kern-Prozessor (Intel Xeon i7), 24 GB Arbeitsspeicher, 1,5 TB Wechselfestplatte",
+  "kameras": "Stereokameras mit weitem und engem Blickwinkel, 5-Megapixel-Kamera und Microsoft Kinect im Kopf, je 1 Kamera in den Unterarmen",
+  "sensoren": [
+   "2 Laserscanner Hokuyo UTM-30LX (1 kippbar am Rumpf, 1 in der Basis)",
+   "IMU (Microstrain 3DM-GX2)",
+   "Drucksensoren in den Fingerspitzen",
+   "Beschleunigungssensoren in den Greifern"
+  ],
+  "software": "ROS mit OpenCV und PCL (alles quelloffen)",
+  "schnittstellen": "WLAN, Bluetooth, Gigabit-Ethernet, USB; intern EtherCAT",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Hartplastik und Metall, Arme mit Schaumstoff gepolstert",
+  "zertifizierungen": null,
+  "wartung": "Modular: Arme, Unterarme und Greifer einzeln abnehmbar; lädt und arbeitet gleichzeitig am Netz, kabelloser Not-Halt",
+  "hinweis": "Der Akku reicht etwa 2 Stunden. Als Drehmoment ist nur das Handgelenk mit 4 Nm angegeben, nicht das stärkste Gelenk.",
+  "quellen": [
+   {
+    "titel": "PR2 – Hardware Specs (Willow Garage, archiviert)",
+    "url": "https://web.archive.org/web/20130106/http://www.willowgarage.com/pages/pr2/specs",
+    "art": "Datenblatt"
+   },
+   {
+    "titel": "PR2 – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/pr2",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "starship-delivery": {
+  "aktoren": "Elektrischer Radantrieb mit Akku",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": null,
+  "kameras": "12 Kameras rundum (darunter Stereo- und ToF-Tiefenkameras); erkennen Objekte bis etwa 60 m Entfernung",
+  "sensoren": [
+   "Radar",
+   "Ultraschallsensoren",
+   "ToF-Abstandssensoren",
+   "GPS"
+  ],
+  "software": "Eigene Fahr- und Kartensoftware mit kleinen neuronalen Netzen direkt im Roboter (über 2.000 Bilder pro Sekunde); Menschen überwachen aus der Ferne; Kunden öffnen den Deckel per App",
+  "schnittstellen": "Funkverbindung zur Fernüberwachung und zur Kunden-App",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": "Fährt bei fast jedem Wetter, auch bei Regen; bei starkem Schnee pausiert der Dienst, bis die Gehwege geräumt sind",
+  "hinweis": "Beim Gewicht widersprechen sich die Quellen: ca. 38 kg leer (Starship-FAQ), 25 kg (Wikipedia) oder 20 kg (IEEE Robots Guide). Akkudaten und Rechner sind nicht veröffentlicht. Auf LiDAR verzichtete Starship laut Technikblog aus Kostengründen.",
+  "quellen": [
+   {
+    "titel": "Starship – Häufige Fragen (FAQ)",
+    "url": "https://www.starship.xyz/faq/",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "How Neural Networks Power Robots at Starship (Starship-Technikblog)",
+    "url": "https://medium.com/starshiptechnologies/how-neural-networks-power-robots-at-starship-3262cd317ec0",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Starship Technologies – Herstellerseite",
+    "url": "https://www.starship.xyz/",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Starship – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/starship",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "lego-mindstorms": {
+  "aktoren": "4 mittlere Motoren mit eingebautem Drehwinkel-Sensor (aus dem SPIKE-Prime-System)",
+  "aktoren_anzahl": 4,
+  "max_drehmoment_nm": null,
+  "akku_wh": 15.3,
+  "akku_spannung_v": 7.3,
+  "akku_chemie": "Lithium-Ionen-Polymer, 2.100 mAh",
+  "ladezeit_h": null,
+  "akku_wechselbar": true,
+  "rechner": "Hub mit 100-MHz-Mikrocontroller (ARM Cortex-M4), 320 KB Arbeitsspeicher, 32 MB Speicher für Programme und Töne",
+  "kameras": null,
+  "sensoren": [
+   "Abstandssensor",
+   "Farb- und Lichtsensor",
+   "6-Achsen-Bewegungssensor im Hub (Beschleunigung und Drehung)"
+  ],
+  "software": "LEGO-App mit Blöcken auf Scratch-Basis; auf dem Hub läuft MicroPython",
+  "schnittstellen": "Bluetooth 4.2 (Classic und Low Energy), Micro-USB, 6 Anschlüsse für Motoren und Sensoren",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Kunststoff (über 900 LEGO-Technic-Teile)",
+  "zertifizierungen": null,
+  "wartung": "Akku ohne Werkzeug herausnehmbar; hält über 500 Ladungen (danach mindestens 30 % Restkapazität). Ladezeit hängt vom Ladegerät ab",
+  "hinweis": "Hub- und Akkudaten stammen vom baugleichen LEGO-Education-Set SPIKE Prime. Akkuenergie aus 7,3 V × 2.100 mAh berechnet. LEGO versprach App-Unterstützung nur bis 2024.",
+  "quellen": [
+   {
+    "titel": "Technic Large Hub – Technische Daten (LEGO Education, PDF)",
+    "url": "https://education.lego.com/v3/assets/blt293eea581807678a/bltf512a371e82f6420/5f8801baf4f4cf0fa39d2feb/techspecs_techniclargehub.pdf",
+    "art": "Datenblatt"
+   },
+   {
+    "titel": "Akku des Technic Large Hub – Technische Daten (LEGO Education, PDF)",
+    "url": "https://education.lego.com/v3/assets/blt293eea581807678a/bltb87f4ba8db36994a/5f8801b918967612e58a69a6/techspecs_techniclargehubrechargeablebattery.pdf",
+    "art": "Datenblatt"
+   },
+   {
+    "titel": "Lego Mindstorms (Wikipedia, englisch)",
+    "url": "https://en.wikipedia.org/wiki/Lego_Mindstorms",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "anki-cozmo": {
+  "aktoren": "4 kleine Motoren: 2 für die Raupenketten, 1 für den Kopf, 1 für den Hebearm",
+  "aktoren_anzahl": 4,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "Kleiner Bordrechner; die aufwendigen Berechnungen laufen auf dem Smartphone",
+  "kameras": "1 VGA-Kamera (30 Bilder/s)",
+  "sensoren": [
+   "Absturzsensor nach unten (Tischkante)",
+   "Gyroskop",
+   "Beschleunigungssensor",
+   "Winkelgeber für die Bewegungen",
+   "Bewegungssensoren in den 3 Leuchtwürfeln"
+  ],
+  "software": "Handy-App; Programmieren mit Code Lab (Scratch-Blöcke) oder dem Python-SDK",
+  "schnittstellen": "WLAN (Roboter öffnet ein eigenes Netz für das Handy), Funk zu Würfeln und Ladestation",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "Laut iFixit reicht eine Akkuladung etwa 45 Minuten; Akkukapazität und Ladezeit sind in den Quellen nicht genannt. Technik-Angaben stammen nicht vom Hersteller.",
+  "quellen": [
+   {
+    "titel": "Anki Cozmo – Technische Daten (iFixit)",
+    "url": "https://www.ifixit.com/Device/Anki_Cozmo",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "PyCozmo – unabhängige Python-Bibliothek mit Hardware-Übersicht",
+    "url": "https://github.com/zayfod/pycozmo",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Cozmo (Wikipedia, englisch)",
+    "url": "https://en.wikipedia.org/wiki/Cozmo",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "jibo": {
+  "aktoren": "3 leise Gleichstrommotoren mit Riemenantrieb drehen Fuß, Körper und Kopf gegeneinander, jeweils endlos drehbar",
+  "aktoren_anzahl": 3,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "ARM-Prozessor mit 2 Lüftern",
+  "kameras": "Hochauflösende Stereokameras",
+  "sensoren": [
+   "6 Mikrofone",
+   "Berührungssensoren",
+   "Touch-Display",
+   "hochauflösende Winkelgeber"
+  ],
+  "software": "Linux, Programmierschnittstelle (SDK) für JavaScript; Spracherkennung in der Cloud",
+  "schnittstellen": "WLAN, Bluetooth",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Aluminium, ABS-Kunststoff, Glas",
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "Netzteil mit 18 V und eingebauter Akku; dessen Kapazität ist nicht angegeben.",
+  "quellen": [
+   {
+    "titel": "Jibo – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/jibo",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Bericht über Jibo mit Blick ins Innere (IEEE Spectrum)",
+    "url": "https://spectrum.ieee.org/jibo-is-as-good-as-social-robots-get-but-is-that-good-enough",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Jibo – Herstellerseite (archiviert, Januar 2018)",
+    "url": "https://web.archive.org/web/20180105094416/https://www.jibo.com/",
+    "art": "Herstellerseite"
+   }
+  ]
+ },
+ "omron-forpheus": {
+  "aktoren": "Roboterarm mit Tischtennisschläger, gebaut aus Omrons eigenen Industrierobotern und Steuerungen (2018: 5-Achsen-Motorsystem)",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": null,
+  "kameras": "Mehrere Kameras für Ball und Spieler (2018: 2 Kameras als Stereopaar für den Ball, bis zu 80 Messungen pro Sekunde, 1 weitere für den Spieler)",
+  "sensoren": [
+   "Kameras zur Messung von Bewegung, Gesichtsausdruck und Herzschlag des Spielers"
+  ],
+  "software": "KI schätzt Können und Gefühle der Spieler ein; die 9. Generation nutzt große Sprachmodelle (LLMs) für Vorschläge in Echtzeit",
+  "schnittstellen": null,
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "Omron veröffentlicht kein Datenblatt. Achsen- und Kamerazahl gelten für die Version von 2018, für die 9. Generation gibt es dazu keine Angaben.",
+  "quellen": [
+   {
+    "titel": "Omron: 9. Generation FORPHEUS (Pressemitteilung 2024, archiviert)",
+    "url": "https://web.archive.org/web/2025/https://www.omron.com/global/en/media/2024/11/c1119.html",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "FORPHEUS – Technologieseite (Omron, archiviert)",
+    "url": "https://web.archive.org/web/2020/https://www.omron.com/global/en/technology/information/forpheus/",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Omron’s ping-pong bot (The Robot Report, 2018)",
+    "url": "https://www.therobotreport.com/omrons-ping-pong-bot-wants-soften-robot-human-interaction/",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "suidobashi-kuratas": {
+  "aktoren": null,
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": null,
+  "kameras": null,
+  "sensoren": [
+   "Kinect-Sensor (erkennt die Bewegungen des Piloten)"
+  ],
+  "software": "Steuerung durch den Piloten im Cockpit oder aus der Ferne über ein Smartphone mit Touchscreen",
+  "schnittstellen": "3G-Mobilfunk (Fernsteuerung per Smartphone)",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "Belegt sind nur ca. 4.500 kg, 4 m Höhe, 4 Räder und 30 Gelenke. Zu Antrieb, Energieversorgung und Rechner fehlen verlässliche Herstellerangaben.",
+  "quellen": [
+   {
+    "titel": "Kuratas (Wikipedia, englisch)",
+    "url": "https://en.wikipedia.org/wiki/Kuratas",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "クラタス (Wikipedia, japanisch)",
+    "url": "https://ja.wikipedia.org/wiki/%E3%82%AF%E3%83%A9%E3%82%BF%E3%82%B9",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "megabots-eagle-prime": {
+  "aktoren": "V8-Verbrennungsmotor (LS3, 430 PS) als Kraftquelle",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": null,
+  "kameras": null,
+  "sensoren": [],
+  "software": "Keine KI: zwei Personen an Bord steuern den Roboter",
+  "schnittstellen": null,
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "MegaBots hat kein Datenblatt veröffentlicht. Die Kickstarter-Kampagne von 2015 plante stärkere Hydraulik, ein Kettenfahrwerk und Stahlpanzerung für den Umbau des Vorgängers Mk. II; das sind Pläne, keine Messwerte für Eagle Prime.",
+  "quellen": [
+   {
+    "titel": "Riesenroboter-Duell USA gegen Japan (CNBC, 2017)",
+    "url": "https://www.cnbc.com/2017/10/16/robots-face-off-us-megabots-vs-japans-suidobashi.html",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "MegaBots Kickstarter-Kampagne (archiviert)",
+    "url": "https://web.archive.org/web/2016/https://www.kickstarter.com/projects/megabots/support-team-usa-in-the-giant-robot-duel",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "MegaBots Inc. (Wikipedia, englisch)",
+    "url": "https://en.wikipedia.org/wiki/MegaBots_Inc.",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "battlebots-tombstone": {
+  "aktoren": "Waffe: waagerecht rotierender Balken (Horizontal-Spinner)",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": null,
+  "kameras": null,
+  "sensoren": [],
+  "software": "Keine KI: ferngesteuert durch Ray Billings",
+  "schnittstellen": null,
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": null,
+  "hinweis": "BattleBots und das Team nennen keine Technik-Daten zu Motoren, Akku oder Drehzahl. Belegt ist die Kampfbilanz: 25 Siege in 35 Kämpfen, davon 20 durch K.o. (im Schnitt nach 84 Sekunden).",
+  "quellen": [
+   {
+    "titel": "Tombstone (2019) – Roboterprofil (BattleBots)",
+    "url": "https://battlebots.com/robot/tombstone-2019/",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "BattleBots Season 7 (Wikipedia, englisch)",
+    "url": "https://en.wikipedia.org/wiki/BattleBots_season_7",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "paro": {
+  "aktoren": "7 Motoren: 2 für den Hals, je 1 pro Vorderflosse, 1 für den Schwanz, je 1 pro Augenlid",
+  "aktoren_anzahl": 7,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": "Nickel-Metallhydrid (NiMH)",
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "2 × 32-Bit-RISC-Prozessor",
+  "kameras": null,
+  "sensoren": [
+   "Tastsensoren am Körper und in den Schnurrhaaren",
+   "Lichtsensor",
+   "Mikrofone (erkennen Richtung der Stimme, Namen, Grüße und Lob)",
+   "Temperatursensor",
+   "Lagesensor (merkt, wenn er gehalten wird)"
+  ],
+  "software": "Eigene Software; lernt neue Namen und bevorzugtes Verhalten",
+  "schnittstellen": null,
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Kunststoffskelett, weiches künstliches Fell (antibakteriell, schmutzabweisend)",
+  "zertifizierungen": "USA: Medizinprodukt der Klasse 2 (seit 2009)",
+  "wartung": "Handgefertigt; Dauertests mit Stürzen und über 100.000 Streichelbewegungen",
+  "hinweis": "Durch eine elektromagnetische Abschirmung laut Hersteller auch für Menschen mit Herzschrittmacher geeignet. Eine Akkuladung reicht etwa 1,5 Stunden, die Kapazität ist nicht angegeben.",
+  "quellen": [
+   {
+    "titel": "PARO Therapeutic Robot – offizielle Seite",
+    "url": "http://www.parorobots.com/",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Paro’s Functions (Intelligent System, englisch)",
+    "url": "http://www.paro.jp/english/function.html",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "PARO – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/paro",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Paro (Wikipedia, englisch)",
+    "url": "https://en.wikipedia.org/wiki/Paro_(robot)",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "cyberdyne-hal": {
+  "aktoren": "Elektromotoren (Gleichstrom) an Hüfte und Knie, unterstützen je Gelenk nach Körpersignal",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": 40,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": "Lithium-Ionen (eigener Spezialakku)",
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": null,
+  "kameras": null,
+  "sensoren": [
+   "Hautelektroden für schwache bioelektrische Signale der Muskeln",
+   "Winkelsensoren in den Gelenken",
+   "Bodenkontakt-Sensoren in den Schuhen"
+  ],
+  "software": "Drei Betriebsarten: nach dem Willen des Trägers (CVC), automatisch (CAC) und nur reibungsausgleichend (CIC); HAL-Monitor zeigt Signale und Gangphasen",
+  "schnittstellen": null,
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": "10 bis 30 °C",
+  "material": null,
+  "zertifizierungen": "CE nach EU-Medizinprodukteverordnung MDR 2017/745 (Klasse IIa); in Japan Medizinprodukt",
+  "wartung": "Fachpersonal muss vor der Nutzung ein Sicherheitstraining absolvieren; größenverstellbar und mit Schuhen von 18 bis 30 cm",
+  "hinweis": "Werte für HAL-ML08 (40 bis 100 kg Körpergewicht); die kleinere ML07 hat 20 Nm. Die US-Freigabe (FDA 510(k)) nennt Cyberdyne nur für ML05 und ML07. Der Akkutyp ist für das ältere Modell in den FDA-Unterlagen belegt.",
+  "quellen": [
+   {
+    "titel": "HAL-ML07/ML08 – Produktinformation nach EU-Medizinprodukterecht (PDF, 2025)",
+    "url": "https://www.cyberdyne.jp/media/23659/HT040000A-R11_r2.pdf",
+    "art": "Datenblatt"
+   },
+   {
+    "titel": "Medical HAL Lower Limb Type – Produktseite (Cyberdyne)",
+    "url": "https://www.cyberdyne.jp/en/products/hal-lowerlimb-medical",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "FDA-Zulassungsunterlagen K171909 (HAL, PDF)",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf17/K171909.pdf",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "HAL – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/hal",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "ekso-bionics-ekso": {
+  "aktoren": "4 elektrische Antriebe an beiden Hüft- und Kniegelenken, Fußgelenke ohne Motor",
+  "aktoren_anzahl": 4,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": 48.1,
+  "akku_chemie": "Lithium-Ionen",
+  "ladezeit_h": 1,
+  "akku_wechselbar": true,
+  "rechner": "Bordrechner im Rumpfteil",
+  "kameras": null,
+  "sensoren": [
+   "über 30 Sensoren für Position, Kraft und weitere Werte"
+  ],
+  "software": "Eigene Steuersoftware; Therapeut stellt Schritte und Unterstützung am Handgerät ein",
+  "schnittstellen": "Handgerät für den Therapeuten, drahtlose Nutzungsaufzeichnung",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": "-12 bis 35 °C",
+  "material": "Aluminium und Verbundwerkstoffe",
+  "zertifizierungen": "FDA 510(k) (K200574); geprüft nach IEC 60601-1 und Akkunorm IEC 62133",
+  "wartung": "Erwartete Nutzungsdauer 4 Jahre; bei Stromausfall sperren die Knie, damit der Patient nicht einsackt",
+  "hinweis": "Pro Ladung etwa 1 Stunde Dauerbetrieb. Sensorzahl, Material, Akkuwechsel und drahtlose Aufzeichnung stammen aus Angaben zum älteren Ekso; dort ist der Akku noch als Lithium-Polymer beschrieben.",
+  "quellen": [
+   {
+    "titel": "FDA-Zulassungsunterlagen K200574 (EksoNR, PDF)",
+    "url": "https://www.accessdata.fda.gov/cdrh_docs/pdf20/K200574.pdf",
+    "art": "Datenblatt"
+   },
+   {
+    "titel": "EksoNR – Produktseite (Ekso Bionics)",
+    "url": "https://eksobionics.com/eksonr/",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Ekso – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/ekso",
+    "art": "Fachartikel"
+   }
+  ]
+ },
+ "hocoma-lokomat": {
+  "aktoren": "Motorisch geführtes Bein-Exoskelett (Hüfte und Knie) über einem Laufband, dazu eine dynamische Gewichtsentlastung; das FreeD-Modul lässt das Becken zur Seite gleiten und sich drehen",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": null,
+  "kameras": null,
+  "sensoren": [
+   "Kraftsensoren im Exoskelett (messen die Eigenleistung des Patienten)"
+  ],
+  "software": "Spielerische Übungen am Bildschirm (Augmented Performance Feedback); Tempo, Entlastung und Unterstützung einstellbar",
+  "schnittstellen": null,
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": null,
+  "zertifizierungen": null,
+  "wartung": "Gurte und Beinschienen müssen vor jeder Therapie genau angepasst werden; Aufsicht durch medizinisches Fachpersonal nötig",
+  "hinweis": "Geeignet für Patienten von 10 bis 135 kg und bis 2 m Größe (je nach Version 1,95 m). Drehmomente und Motordaten veröffentlicht Hocoma auf den Produktseiten nicht; das Gerät steht fest in der Klinik.",
+  "quellen": [
+   {
+    "titel": "Lokomat – Produktseite (Hocoma)",
+    "url": "https://www.hocoma.com/solutions/lokomat/",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Lokomat – Module mit FreeD (Hocoma)",
+    "url": "https://www.hocoma.com/solutions/lokomat/modules/",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Hinweise zur sicheren Nutzung des Lokomat (Hocoma)",
+    "url": "https://www.hocoma.com/legal-notes/",
+    "art": "Handbuch"
+   }
+  ]
+ },
+ "diligent-moxi": {
+  "aktoren": "Fahrbare Basis mit nachgiebigem Greifarm und Hand (Moxi 1: Arm Kinova Jaco2, Greifer von Robotiq, Motoren von Maxon und Dynamixel)",
+  "aktoren_anzahl": null,
+  "max_drehmoment_nm": null,
+  "akku_wh": null,
+  "akku_spannung_v": null,
+  "akku_chemie": null,
+  "ladezeit_h": null,
+  "akku_wechselbar": null,
+  "rechner": "NVIDIA A2000 (10-fache Rechenleistung von Moxi 1)",
+  "kameras": "Erweiterte Kameraausstattung (Anzahl nicht veröffentlicht; Moxi 1: Intel-RealSense-Tiefenkamera)",
+  "sensoren": [
+   "Erweiterte Sensorausstattung mit 3D-Umgebungserfassung (Typen nicht genannt)",
+   "Hindernissensor von Hokuyo (Moxi 1)"
+  ],
+  "software": "Alle Sicherheits- und Fahrfunktionen laufen im Roboter; entwickelt mit NVIDIA Isaac Sim und Cosmos (Moxi 1: Ubuntu Linux und ROS)",
+  "schnittstellen": "WLAN, bei Funklöchern Mobilfunk",
+  "schutzklasse": null,
+  "reichweite_mm": null,
+  "wiederholgenauigkeit_mm": null,
+  "betriebstemperatur": null,
+  "material": "Aluminium und 3D-gedruckte Teile (Moxi 1)",
+  "zertifizierungen": null,
+  "wartung": "Lernt laufend aus den Daten der ganzen Flotte; Diligent begleitet Einrichtung und Betrieb",
+  "hinweis": "Mit „Moxi 1“ gekennzeichnete Angaben gelten nur für die erste Version. Ein anderer Bericht nennt für Moxi 2.0 den Rechner NVIDIA IGX Thor statt A2000. Laufzeit bis 9 Stunden am Stück, Laden 30 % schneller als früher; Akkudaten fehlen. Ein 3D-LiDAR wird im Bericht nur im Zusammenhang mit der Software erwähnt, nicht als Bauteil.",
+  "quellen": [
+   {
+    "titel": "Moxi 2.0: fünf Jahre Betrieb prägen die neue Version (The Robot Report)",
+    "url": "https://www.therobotreport.com/five-years-operation-shape-diligent-robotics-rollout-moxi-2-0/",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Diligent Robotics: Moxi 2.0 mit NVIDIA-Technik (The Robot Report)",
+    "url": "https://www.therobotreport.com/diligent-robotics-moxi-2-0/",
+    "art": "Fachartikel"
+   },
+   {
+    "titel": "Moxi – Produktseite (Diligent Robotics)",
+    "url": "https://www.diligentrobots.com/moxi",
+    "art": "Herstellerseite"
+   },
+   {
+    "titel": "Moxi – Technische Daten (IEEE Robots Guide)",
+    "url": "https://robotsguide.com/robots/moxi",
+    "art": "Fachartikel"
+   }
+  ]
  }
 };

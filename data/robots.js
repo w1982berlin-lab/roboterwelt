@@ -1610,8 +1610,8 @@ window.ROBOTS = [
     status: "Eingestellt",
     preis_usd: null,
     specs: {
-      hoehe_cm: null, gewicht_kg: null, dof: 31, nutzlast_kg: 15,
-      laufzeit_h: null, geschwindigkeit_kmh: null,
+      hoehe_cm: 170, gewicht_kg: 80, dof: 31, nutzlast_kg: 15,
+      laufzeit_h: 4, geschwindigkeit_kmh: null,
       hand_dof: null,
       ki: "Vom Bedienteam überwacht, einzelne Aufgaben teilautonom (DARPA-Wettbewerb mit gestörter Funkverbindung)",
       sensoren: "LIDAR auf schwenkbarer Halterung, feste und bewegliche Kameras, 6-Achsen-Kraft-Momenten-Sensoren an den Knöcheln, optische Bewegungssensoren an den Schienbeinen, IMU",
@@ -1754,7 +1754,7 @@ window.ROBOTS = [
     status: "Pilotbetrieb",
     preis_usd: null,
     specs: {
-      hoehe_cm: null, gewicht_kg: null, dof: 74, nutzlast_kg: null,
+      hoehe_cm: 167, gewicht_kg: 20, dof: 74, nutzlast_kg: null,
       laufzeit_h: null, geschwindigkeit_kmh: null,
       hand_dof: null,
       ki: "Gesprächssystem (Chatbot mit Entscheidungsbaum, zeitweise OpenCog), Gesichtsverfolgung und Emotionserkennung, Sprachausgabe von CereProc; Hanson-SDK für „kognitive KI“",
@@ -1826,7 +1826,7 @@ window.ROBOTS = [
     status: "Eingestellt",
     preis_usd: null,
     specs: {
-      hoehe_cm: 175, gewicht_kg: 80, dof: null, nutzlast_kg: null,
+      hoehe_cm: 175, gewicht_kg: 80, dof: 29, nutzlast_kg: null,
       laufzeit_h: null, geschwindigkeit_kmh: 7,
       hand_dof: null,
       ki: null,
@@ -1851,7 +1851,7 @@ window.ROBOTS = [
     preis_usd: null,
     specs: {
       hoehe_cm: 110, gewicht_kg: 31, dof: 10, nutzlast_kg: null,
-      laufzeit_h: null, geschwindigkeit_kmh: null,
+      laufzeit_h: 5, geschwindigkeit_kmh: null,
       hand_dof: null,
       ki: "Lauf- und Rennsteuerung per Deep Reinforcement Learning, in der Simulation trainiert (ein Jahr Training in einer Woche)",
       sensoren: "Läuft „blind“ ohne Kameras (nur eingebaute Sensoren); Kameras/Wahrnehmung als Option",
@@ -2018,8 +2018,8 @@ window.ROBOTS = [
     status: "Verkauf",
     preis_usd: null,
     specs: {
-      hoehe_cm: 48, gewicht_kg: 8.9, dof: null, nutzlast_kg: null,
-      laufzeit_h: null, geschwindigkeit_kmh: 5.8,
+      hoehe_cm: 48, gewicht_kg: 8.9, dof: 12, nutzlast_kg: null,
+      laufzeit_h: 1.5, geschwindigkeit_kmh: 5.8,
       hand_dof: null,
       ki: "Sprachsteuerung mit KI-Spracherkennung",
       sensoren: "19 Sensoren: RealSense-Tiefenkamera, RGB- und Fischaugenkamera, ToF- und Lasersensor, 4 Mikrofone",
@@ -2042,7 +2042,7 @@ window.ROBOTS = [
     status: "Eingestellt",
     preis_usd: 22000,
     specs: {
-      hoehe_cm: 91, gewicht_kg: 75, dof: 14, nutzlast_kg: null,
+      hoehe_cm: 91, gewicht_kg: 75, dof: 14, nutzlast_kg: 2.2,
       laufzeit_h: null, geschwindigkeit_kmh: null,
       hand_dof: null,
       ki: "Lernt Aufgaben durch Vormachen (Arm führen), läuft mit dem Robot Operating System (ROS)",
@@ -2090,7 +2090,7 @@ window.ROBOTS = [
     status: "Verkauf",
     preis_usd: null,
     specs: {
-      hoehe_cm: null, gewicht_kg: null, dof: 7, nutzlast_kg: 14,
+      hoehe_cm: null, gewicht_kg: 29.9, dof: 7, nutzlast_kg: 14,
       laufzeit_h: null, geschwindigkeit_kmh: null,
       hand_dof: null,
       ki: null,
@@ -2162,7 +2162,7 @@ window.ROBOTS = [
     status: "Eingestellt",
     preis_usd: null,
     specs: {
-      hoehe_cm: null, gewicht_kg: null, dof: null, nutzlast_kg: 13.6,
+      hoehe_cm: null, gewicht_kg: null, dof: 10, nutzlast_kg: 13.6,
       laufzeit_h: null, geschwindigkeit_kmh: null,
       hand_dof: null,
       ki: "Erkennt Kartons per Kamera und stapelt selbstständig gemischte Paletten",
@@ -2258,15 +2258,15 @@ window.ROBOTS = [
     status: "Serienproduktion",
     preis_usd: null,
     specs: {
-      hoehe_cm: null, gewicht_kg: 25, dof: null, nutzlast_kg: 9.1,
-      laufzeit_h: 18, geschwindigkeit_kmh: 6,
+      hoehe_cm: null, gewicht_kg: 38, dof: null, nutzlast_kg: 9.1,
+      laufzeit_h: 18, geschwindigkeit_kmh: 6.4,
       hand_dof: null,
       ki: "Autonomes Fahren auf SAE-Level 4: Mix aus klassischer Bildverarbeitung und kleinen neuronalen Netzen direkt im Roboter; Menschen helfen nur im Ausnahmefall per Fernsteuerung",
-      sensoren: "10 Kameras (Stereo und Time-of-Flight), Radar, Ultraschallsensoren, GPS, Inertialsensoren",
-      antrieb: "Elektrisch (Akku, fährt auf Gehwegen mit höchstens 6 km/h)"
+      sensoren: "12 Kameras (Stereo und Time-of-Flight), Radar, Ultraschallsensoren, GPS, Inertialsensoren",
+      antrieb: "Elektrisch (Akku, fährt auf Gehwegen mit höchstens 6,4 km/h)"
     },
     bewertung: { technik: 6, ki: 6, reife: 9, verfuegbarkeit: 6 },
-    kurz: "Kleiner autonomer Lieferroboter der Skype-Mitgründer Ahti Heinla und Janus Friis, der Essen und Einkäufe über Gehwege bringt und sich per App öffnen lässt. Er wiegt leer rund 25 kg, trägt etwa 9 kg und fährt Schritttempo; Ende 2025 waren über 2.700 Roboter an mehr als 270 Orten in sieben Ländern unterwegs.",
+    kurz: "Kleiner autonomer Lieferroboter der Skype-Mitgründer Ahti Heinla und Janus Friis, der Essen und Einkäufe über Gehwege bringt und sich per App öffnen lässt. Er wiegt leer rund 38 kg, trägt etwa 9 kg und fährt Schritttempo; Ende 2025 waren über 2.700 Roboter an mehr als 270 Orten in sieben Ländern unterwegs.",
     neu: "Im April 2026 meldete Starship mehr als 10 Millionen Lieferungen; 2026 kamen Partnerschaften mit Just Eat und Uber Eats in Großbritannien hinzu. Im Oktober 2026 verursachte ein Roboter in Tallinn einen Unfall, bei dem Buspassagiere verletzt wurden.",
     quelle: "https://www.starship.xyz/"
   },
@@ -2550,7 +2550,7 @@ window.ROBOTS = [
       laufzeit_h: 9, geschwindigkeit_kmh: null,
       hand_dof: null,
       ki: "Physical-AI-'Robotic World Model', das aus den Daten der ganzen Flotte lernt; NVIDIA-A2000-Rechner mit 10-facher Rechenleistung und 10–15-mal schnellerer Wahrnehmung als Moxi 1; fährt selbst Aufzug und öffnet Türen",
-      sensoren: "Erweitertes Kamera- und Sensorpaket mit 3D-LiDAR (Moxi 1: Intel-RealSense-Tiefenkamera, Hokuyo-Hindernissensor)",
+      sensoren: "Erweitertes Kamera- und Sensorpaket (Moxi 1: Intel-RealSense-Tiefenkamera, Hokuyo-Hindernissensor)",
       antrieb: "Elektrisch (fahrbare Basis, ursprünglich von Fetch Robotics; Greifarm; bis 9 h am Stück und bis 18 h pro Tag, 30 % schnelleres Laden)"
     },
     bewertung: { technik: 7, ki: 7, reife: 7, verfuegbarkeit: 5 },
