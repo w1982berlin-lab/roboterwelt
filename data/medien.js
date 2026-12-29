@@ -1,4 +1,4 @@
-// Automatisch zusammengestellt am 2026-12-28 – Bilder: Wikimedia Commons (freie Lizenzen), Videos: YouTube-Links
+// Zusammengestellt am 2026-12-29 – Bilder: Wikimedia Commons und Flickr (nur freie Lizenzen), Videos: YouTube-Links
 window.ROBOT_MEDIA = {
   "tesla-optimus": {
     "bilder": [
@@ -168,7 +168,41 @@ window.ROBOT_MEDIA = {
     ]
   },
   "agility-digit": {
-    "bilder": [],
+    "bilder": [
+      {
+        "thumb": "https://live.staticflickr.com/65535/54200066301_b37de6ce16_b.jpg",
+        "url": "https://live.staticflickr.com/65535/54200066301_b37de6ce16_b.jpg",
+        "titel": "Digit (Vorgängergeneration von Digit 5) auf der Bühne des Web Summit Lissabon (2024)",
+        "autor": "Web Summit",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://www.flickr.com/photos/websummit/54200066301/",
+        "vorgaenger": true,
+        "manuell": true
+      },
+      {
+        "thumb": "https://live.staticflickr.com/65535/54136775156_c456dfef6f_b.jpg",
+        "url": "https://live.staticflickr.com/65535/54136775156_c456dfef6f_b.jpg",
+        "titel": "Digit (Vorgängergeneration) sortiert Kisten auf der Centre Stage des Web Summit Lissabon (2024)",
+        "autor": "Carlos Rodrigues/Web Summit via Sportsfile",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://www.flickr.com/photos/websummit/54136775156/",
+        "vorgaenger": true,
+        "manuell": true
+      },
+      {
+        "thumb": "https://live.staticflickr.com/65535/51863923028_ec3b4c8e69_b.jpg",
+        "url": "https://live.staticflickr.com/65535/51863923028_ec3b4c8e69_b.jpg",
+        "titel": "Frühere Digit-Version (Vorgänger von Digit 5) beim Balance-Test, Playground Global (2022)",
+        "autor": "Steve Jurvetson",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://www.flickr.com/photos/jurvetson/51863923028/",
+        "vorgaenger": true,
+        "manuell": true
+      }
+    ],
     "videos": [
       {
         "youtube": "oyq9BOwK5XI",
@@ -575,6 +609,16 @@ window.ROBOT_MEDIA = {
         "lizenz": "CC BY-SA 4.0",
         "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "quelle": "https://commons.wikimedia.org/wiki/File:AGIBot_at_Center_Stage_at_2026_Web_Summit.jpg"
+      },
+      {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/AGIBot_A3_at_2026_Web_Summit.jpg/960px-AGIBot_A3_at_2026_Web_Summit.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/AGIBot_A3_at_2026_Web_Summit.jpg",
+        "titel": "AGIBOT A3 beim Web Summit Lissabon (2026)",
+        "autor": "Runawaymo",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:AGIBot_A3_at_2026_Web_Summit.jpg",
+        "manuell": true
       }
     ],
     "videos": [
@@ -734,6 +778,16 @@ window.ROBOT_MEDIA = {
         "lizenz": "CC BY-SA 4.0",
         "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "quelle": "https://commons.wikimedia.org/wiki/File:Ameca_Generation_1.jpg"
+      },
+      {
+        "thumb": "https://live.staticflickr.com/65535/52023220709_25f2bcf084_b.jpg",
+        "url": "https://live.staticflickr.com/65535/52023220709_25f2bcf084_b.jpg",
+        "titel": "Ameca von Engineered Arts bei einer Vorführung (2022)",
+        "autor": "Steve Jurvetson",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://www.flickr.com/photos/jurvetson/52023220709/",
+        "manuell": true
       }
     ],
     "videos": [
@@ -948,7 +1002,19 @@ window.ROBOT_MEDIA = {
     ]
   },
   "booster-t2": {
-    "bilder": [],
+    "bilder": [
+      {
+        "thumb": "https://live.staticflickr.com/65535/54920272077_c8d05905bd_b.jpg",
+        "url": "https://live.staticflickr.com/65535/54920272077_c8d05905bd_b.jpg",
+        "titel": "Booster-Robotics-Humanoid (vermutlich Booster T1, Vorgänger des T2) am Stand des IST beim Web Summit Lissabon (2025)",
+        "autor": "Web Summit",
+        "lizenz": "CC BY 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+        "quelle": "https://www.flickr.com/photos/websummit/54920272077/",
+        "vorgaenger": true,
+        "manuell": true
+      }
+    ],
     "videos": [
       {
         "youtube": "yyAgPHg4VS4",
@@ -1123,6 +1189,17 @@ window.ROBOT_MEDIA = {
         "lizenz": "CC0",
         "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/",
         "quelle": "https://commons.wikimedia.org/wiki/File:SoftBank_pepper.JPG"
+      },
+      {
+        "thumb": "https://live.staticflickr.com/962/41827930972_273f8980ee_b.jpg",
+        "url": "https://live.staticflickr.com/962/41827930972_273f8980ee_b.jpg",
+        "titel": "Pepper (Vorgänger von Pepper+) winkt auf der Collision-Konferenz in New Orleans (2018)",
+        "autor": "Stephen McCarthy/Collision via Sportsfile",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://www.flickr.com/photos/collisionconf/41827930972/",
+        "vorgaenger": true,
+        "manuell": true
       }
     ],
     "videos": [
@@ -1298,7 +1375,19 @@ window.ROBOT_MEDIA = {
     ]
   },
   "x-humanoid-tiangong-ultra": {
-    "bilder": [],
+    "bilder": [
+      {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/WAIC_2025_-_Robots_16.jpg/960px-WAIC_2025_-_Robots_16.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/WAIC_2025_-_Robots_16.jpg",
+        "titel": "Humanoid aus der Tiangong-Familie am Stand von X-Humanoid auf der WAIC Shanghai (2025) – nicht die Ultra-Version",
+        "autor": "Xuthoria",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "quelle": "https://commons.wikimedia.org/wiki/File:WAIC_2025_-_Robots_16.jpg",
+        "vorgaenger": true,
+        "manuell": true
+      }
+    ],
     "videos": [
       {
         "youtube": "-Ytr6VOiojk",
@@ -1747,7 +1836,30 @@ window.ROBOT_MEDIA = {
     ]
   },
   "petoi-bittle-x": {
-    "bilder": [],
+    "bilder": [
+      {
+        "thumb": "https://live.staticflickr.com/65535/52104868821_90c9fe7ba9_b.jpg",
+        "url": "https://live.staticflickr.com/65535/52104868821_90c9fe7ba9_b.jpg",
+        "titel": "Petoi Bittle (Vorgängermodell des Bittle X V2), Seitenansicht (2022)",
+        "autor": "Ian Hughes",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://www.flickr.com/photos/epredator/52104868821/",
+        "vorgaenger": true,
+        "manuell": true
+      },
+      {
+        "thumb": "https://live.staticflickr.com/65535/52103844917_58ef434fee_b.jpg",
+        "url": "https://live.staticflickr.com/65535/52103844917_58ef434fee_b.jpg",
+        "titel": "Petoi Bittle (Vorgängermodell) mit Steuerplatine, Draufsicht (2022)",
+        "autor": "Ian Hughes",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://www.flickr.com/photos/epredator/52103844917/",
+        "vorgaenger": true,
+        "manuell": true
+      }
+    ],
     "videos": [
       {
         "youtube": "bvZ3PwpkvzU",
@@ -2495,6 +2607,28 @@ window.ROBOT_MEDIA = {
         "lizenz": "CC BY-SA 4.0",
         "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0",
         "quelle": "https://commons.wikimedia.org/wiki/File:223_MNACTEC,_exposici%C3%B3_Robots,_rob%C3%B2tica_per_a_la_llar,_LOVOT,_Buddy,_Moxie_i_Aibo.jpg"
+      },
+      {
+        "thumb": "https://live.staticflickr.com/65535/51892810308_b062b5d13d_b.jpg",
+        "url": "https://live.staticflickr.com/65535/51892810308_b062b5d13d_b.jpg",
+        "titel": "LOVOT in orangefarbener Kleidung (frühere Generation, Vorgänger von LOVOT 3.0), 2022",
+        "autor": "MIKI Yoshihito",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://www.flickr.com/photos/mujitra/51892810308/",
+        "vorgaenger": true,
+        "manuell": true
+      },
+      {
+        "thumb": "https://live.staticflickr.com/65535/49098947658_e1db1bac9d_b.jpg",
+        "url": "https://live.staticflickr.com/65535/49098947658_e1db1bac9d_b.jpg",
+        "titel": "LOVOT (frühere Generation) auf einer Messe (2019)",
+        "autor": "contri",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://www.flickr.com/photos/contri/49098947658/",
+        "vorgaenger": true,
+        "manuell": true
       }
     ],
     "videos": [
@@ -2985,7 +3119,18 @@ window.ROBOT_MEDIA = {
     ]
   },
   "wandercraft-eve": {
-    "bilder": [],
+    "bilder": [
+      {
+        "thumb": "https://live.staticflickr.com/65535/54918189927_3579802196_b.jpg",
+        "url": "https://live.staticflickr.com/65535/54918189927_3579802196_b.jpg",
+        "titel": "Para-Tennisspielerin Charlotte Fairbank im persönlichen Wandercraft-Exoskelett, Web Summit Lissabon (2025)",
+        "autor": "Sam Barnes/Web Summit via Sportsfile",
+        "lizenz": "CC BY 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+        "quelle": "https://www.flickr.com/photos/websummit/54918189927/",
+        "manuell": true
+      }
+    ],
     "videos": [
       {
         "youtube": "4a_l2U_fods",
@@ -3016,6 +3161,1986 @@ window.ROBOT_MEDIA = {
         "geprueft": true
       }
     ]
+  },
+  "honda-asimo": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Honda_ASIMO_%28ver._2011%29_2011_Tokyo_Motor_Show.jpg/960px-Honda_ASIMO_%28ver._2011%29_2011_Tokyo_Motor_Show.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Honda_ASIMO_%28ver._2011%29_2011_Tokyo_Motor_Show.jpg",
+        "titel": "ASIMO (Version 2011) auf der Tokyo Motor Show (2011)",
+        "autor": "Morio",
+        "lizenz": "CC BY-SA 3.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Honda_ASIMO_(ver._2011)_2011_Tokyo_Motor_Show.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/ASIMO_right_profile_-_Honda_Heritage_Museum_%28Marysville%2C_Ohio%29.jpg/960px-ASIMO_right_profile_-_Honda_Heritage_Museum_%28Marysville%2C_Ohio%29.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/ASIMO_right_profile_-_Honda_Heritage_Museum_%28Marysville%2C_Ohio%29.jpg",
+        "titel": "ASIMO der 3. Generation im Honda Heritage Museum, Marysville, Ohio (2026)",
+        "autor": "Nheyob",
+        "lizenz": "CC0 1.0",
+        "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:ASIMO_right_profile_-_Honda_Heritage_Museum_(Marysville,_Ohio).jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/ASIMO_4.28.11.jpg/960px-ASIMO_4.28.11.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/ASIMO_4.28.11.jpg",
+        "titel": "ASIMO der 2. Generation (ab 2005) bei Honda (2011)",
+        "autor": "Vanillase",
+        "lizenz": "CC BY-SA 3.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:ASIMO_4.28.11.jpg",
+        "vorgaenger": true
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "7tqcr5dNDuY",
+        "titel": "All-New ASIMO from Honda",
+        "kanal": "Honda Cars Ireland",
+        "offiziell": true,
+        "datum": "2014-08-27"
+      },
+      {
+        "youtube": "Bmglbk_Op64",
+        "titel": "Honda's All-New ASIMO Running, Jumping",
+        "kanal": "IEEE Spectrum",
+        "offiziell": false,
+        "datum": "2011-11-10"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "ASIMO – offizielle Seite (Honda Global)",
+        "url": "https://global.honda/en/ASIMO/",
+        "typ": "seite",
+        "geprueft": true
+      },
+      {
+        "titel": "Honda Robotics (Nachfolgeforschung)",
+        "url": "https://global.honda/en/robotics/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "sony-qrio": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Sony_Qrio_Robot.jpg/960px-Sony_Qrio_Robot.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Sony_Qrio_Robot.jpg",
+        "titel": "QRIO bei einer Vorführung auf dem RoboCup 2004 in Lissabon",
+        "autor": "Dschen Reinecke",
+        "lizenz": "CC BY-SA 3.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Sony_Qrio_Robot.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/QRIO_watch_AIBOs_at_Robocup.jpg/960px-QRIO_watch_AIBOs_at_Robocup.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/QRIO_watch_AIBOs_at_Robocup.jpg",
+        "titel": "QRIO schaut AIBO-Robotern beim RoboCup 2006 in Bremen zu",
+        "autor": "Jan Hoffmann",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:QRIO_watch_AIBOs_at_Robocup.jpg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "6IdPYL3kFmU",
+        "titel": "Sony QRIO Robot Conducts Beethoven's Symphony No. 5,  Tokyo, Japan,  2006",
+        "kanal": "Journeyman Footage",
+        "offiziell": false,
+        "datum": "2021-05-14"
+      },
+      {
+        "youtube": "3B80AmnoA2Y",
+        "titel": "Giggling robot becomes one of the kids",
+        "kanal": "New Scientist",
+        "offiziell": false,
+        "datum": "2007-11-05"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "QRIO – Sony Global (archivierte Herstellerseite, 2006)",
+        "url": "https://web.archive.org/web/20061217171026/http://www.sony.net/SonyInfo/QRIO/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "aist-hrp": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/HRP-2_front_Science_Museum_Tokyo.jpg/960px-HRP-2_front_Science_Museum_Tokyo.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b8/HRP-2_front_Science_Museum_Tokyo.jpg",
+        "titel": "HRP-2 „Promet“ im Wissenschaftsmuseum Tokio (2010)",
+        "autor": "Morio",
+        "lizenz": "CC BY-SA 3.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:HRP-2_front_Science_Museum_Tokyo.jpg",
+        "vorgaenger": true
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Vocaloid_%2B_HRP-4C_Miim_collaboration%2C_Yamaha_booth%2C_CEATEC_JAPAN_2009.jpg/960px-Vocaloid_%2B_HRP-4C_Miim_collaboration%2C_Yamaha_booth%2C_CEATEC_JAPAN_2009.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Vocaloid_%2B_HRP-4C_Miim_collaboration%2C_Yamaha_booth%2C_CEATEC_JAPAN_2009.jpg",
+        "titel": "HRP-4C „Miim“ singt mit Vocaloid am Yamaha-Stand, CEATEC Japan (2009)",
+        "autor": "takuma mori",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Vocaloid_%2B_HRP-4C_Miim_collaboration,_Yamaha_booth,_CEATEC_JAPAN_2009.jpg",
+        "vorgaenger": true
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/HRP-4C_-_SIGGRAPH_Asia_2009_%282009-12-18_15.06.02%29.jpg/960px-HRP-4C_-_SIGGRAPH_Asia_2009_%282009-12-18_15.06.02%29.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/HRP-4C_-_SIGGRAPH_Asia_2009_%282009-12-18_15.06.02%29.jpg",
+        "titel": "HRP-4C auf der SIGGRAPH Asia in Yokohama (2009)",
+        "autor": "yoggy0 from Yokohama, Japan",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:HRP-4C_-_SIGGRAPH_Asia_2009_(2009-12-18_15.06.02).jpg",
+        "vorgaenger": true
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "ARpd5J5gDMk",
+        "titel": "【HRP-5P】Humanoid Robot【産総研公式】",
+        "kanal": "産総研チャンネル",
+        "offiziell": true,
+        "datum": "2018-09-27"
+      },
+      {
+        "youtube": "LjbyxekEo6s",
+        "titel": "HRP-4C Miim dance demonstration【AIST OFFICIAL】",
+        "kanal": "産総研チャンネル",
+        "offiziell": true,
+        "datum": "2010-11-07"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "AIST: Vorstellung des HRP-5P (2018, englisch)",
+        "url": "https://www.aist.go.jp/aist_e/list/latest_research/2018/20181116/en20181116.html",
+        "typ": "seite",
+        "geprueft": false
+      },
+      {
+        "titel": "AIST: Vorstellung des HRP-4C (2009, englisch)",
+        "url": "https://www.aist.go.jp/aist_e/list/latest_research/2009/20090513/20090513.html",
+        "typ": "seite",
+        "geprueft": false
+      }
+    ]
+  },
+  "kaist-hubo": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2015_DARPA_Robotics_Challenge_150605-N-PO203-866.jpg/960px-2015_DARPA_Robotics_Challenge_150605-N-PO203-866.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/2015_DARPA_Robotics_Challenge_150605-N-PO203-866.jpg",
+        "titel": "DRC-HUBO von Team KAIST durchquert das Trümmerfeld, DARPA Robotics Challenge in Pomona (2015)",
+        "autor": "Master Chief Petty Officer John Williams",
+        "lizenz": "Public domain",
+        "lizenz_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:2015_DARPA_Robotics_Challenge_150605-N-PO203-866.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/2015_DARPA_Robotics_Challenge_150605-N-PO203-784.jpg/960px-2015_DARPA_Robotics_Challenge_150605-N-PO203-784.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/61/2015_DARPA_Robotics_Challenge_150605-N-PO203-784.jpg",
+        "titel": "DRC-HUBO nach dem Treppenaufstieg am Ende des Parcours, DRC-Finale Pomona (2015)",
+        "autor": "Master Chief Petty Officer John Williams",
+        "lizenz": "Public domain",
+        "lizenz_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:2015_DARPA_Robotics_Challenge_150605-N-PO203-784.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/150605-N-PO203-837_%2817911035264%29.jpg/960px-150605-N-PO203-837_%2817911035264%29.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/150605-N-PO203-837_%2817911035264%29.jpg",
+        "titel": "DRC-HUBO schneidet ein Loch in eine Wand, DRC-Finale Pomona (2015)",
+        "autor": "Office of Naval Research from Arlington, United States",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:150605-N-PO203-837_(17911035264).jpg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "PomkJ4l9CMU",
+        "titel": "[DRC 2015] Team KAIST Full Video",
+        "kanal": "HuboLab KAIST",
+        "offiziell": true,
+        "datum": "2015-06-16"
+      },
+      {
+        "youtube": "UjASpfHwAyg",
+        "titel": "Team KAIST's DRC-HUBO Robot Completes Tasks at DARPA Robotics Challenge",
+        "kanal": "IEEE Spectrum",
+        "offiziell": false,
+        "datum": "2019-06-03"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "HuboLab KAIST (archivierte Laborseite, 2015)",
+        "url": "https://web.archive.org/web/20151110062813/http://hubolab.kaist.ac.kr/",
+        "typ": "seite",
+        "geprueft": true
+      },
+      {
+        "titel": "Rainbow Robotics (Hersteller der HUBO-Plattform)",
+        "url": "https://rainbow-robotics.com/",
+        "typ": "seite",
+        "geprueft": true
+      },
+      {
+        "titel": "DARPA Robotics Challenge (Programmseite)",
+        "url": "https://www.darpa.mil/research/programs/darpa-robotics-challenge",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "toyota-partner-robot": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Toyotasangyoukinen2.JPG/960px-Toyotasangyoukinen2.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Toyotasangyoukinen2.JPG",
+        "titel": "Violinen-Roboter im Toyota-Museum für Industrie und Technik, Nagoya (2015)",
+        "autor": "Bariston",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Toyotasangyoukinen2.JPG"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Toyota_partner_Robot.JPG/960px-Toyota_partner_Robot.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Toyota_partner_Robot.JPG",
+        "titel": "Trompete spielender Toyota Partner Robot (erste Version von 2004), Aufnahme 2012",
+        "autor": "Tokumeigakarinoaoshima",
+        "lizenz": "CC0 1.0",
+        "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Toyota_partner_Robot.JPG",
+        "vorgaenger": true
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Tekniska_museet_-_BugWarp_%2864%29.jpg/960px-Tekniska_museet_-_BugWarp_%2864%29.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Tekniska_museet_-_BugWarp_%2864%29.jpg",
+        "titel": "Trompeten-Roboter von Toyota im Tekniska museet, Stockholm (2019)",
+        "autor": "BugWarp",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Tekniska_museet_-_BugWarp_(64).jpg",
+        "vorgaenger": true
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "o0CjkOSA7og",
+        "titel": "【Toyota Commemorative Museum of Industry and Technology】Partner Robot Violin Performance",
+        "kanal": "トヨタ産業技術記念館",
+        "offiziell": false,
+        "datum": "2019-10-28"
+      },
+      {
+        "youtube": "qyPAIpXm-nU",
+        "titel": "Toyota shows off violin-playing humanoid robot",
+        "kanal": "ITworld",
+        "offiziell": false,
+        "datum": "2007-12-06"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Toyota Commemorative Museum of Industry and Technology (hier spielt der Violinen-Roboter)",
+        "url": "https://www.tcmit.org/english/",
+        "typ": "seite",
+        "geprueft": true
+      },
+      {
+        "titel": "Toyota: Partner-Robot-Forschung (japanisch)",
+        "url": "https://www.toyota.co.jp/jpn/tech/partner_robot/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "toyota-t-hr3": {
+    "bilder": [],
+    "videos": [
+      {
+        "youtube": "d7AwwbQFg0s",
+        "titel": "B-roll of T-HR3 (2)",
+        "kanal": "Toyota Motor Corporation",
+        "offiziell": true,
+        "datum": "2017-11-20"
+      },
+      {
+        "youtube": "6lWsFFw4zTM",
+        "titel": "T-HR3機能紹介",
+        "kanal": "トヨタ自動車コーポレート",
+        "offiziell": true,
+        "datum": "2019-12-12"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Toyota: Vorstellung des T-HR3 (Pressemitteilung 2017)",
+        "url": "https://global.toyota/en/detail/19666346",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "nasa-robonaut-2": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/ISS_34_-_Robonaut.jpg/960px-ISS_34_-_Robonaut.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/ISS_34_-_Robonaut.jpg",
+        "titel": "Robonaut 2 im Destiny-Labor der Internationalen Raumstation (2013)",
+        "autor": "NASA",
+        "lizenz": "Public domain",
+        "lizenz_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:ISS_34_-_Robonaut.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/R2_climb_legs_demo.jpg/960px-R2_climb_legs_demo.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/R2_climb_legs_demo.jpg",
+        "titel": "Robonaut 2 mit den neu entwickelten Kletterbeinen (NASA, 2013)",
+        "autor": "Bill Stafford",
+        "lizenz": "Public domain",
+        "lizenz_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:R2_climb_legs_demo.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Robonaut_2_on_display_at_NASM_%28NHQ202410240001%29.jpg/960px-Robonaut_2_on_display_at_NASM_%28NHQ202410240001%29.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Robonaut_2_on_display_at_NASM_%28NHQ202410240001%29.jpg",
+        "titel": "Robonaut 2 im Steven F. Udvar-Hazy Center des Smithsonian, Chantilly (2024)",
+        "autor": "NASA Headquarters / NASA/Keegan Barber",
+        "lizenz": "Public domain",
+        "lizenz_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Robonaut_2_on_display_at_NASM_(NHQ202410240001).jpg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "_5My7CmbrJw",
+        "titel": "R2 on Space Station",
+        "kanal": "NASA Video",
+        "offiziell": true,
+        "datum": "2013-08-12"
+      },
+      {
+        "youtube": "IvWvQCYl_FE",
+        "titel": "Robonaut 2 Maps The Way For Human Exploration",
+        "kanal": "NASA Video",
+        "offiziell": true,
+        "datum": "2013-05-20"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "NASA: Robonaut 2 (offizielle Projektseite)",
+        "url": "https://www.nasa.gov/robonaut2/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "nasa-valkyrie": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Valkyrie-robot-3.jpg/960px-Valkyrie-robot-3.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/34/Valkyrie-robot-3.jpg",
+        "titel": "Valkyrie (R5) im Valkyrie-Labor des Johnson Space Center, Houston (2013)",
+        "autor": "NASA/Bill Stafford, James Blair, Regan Geeseman",
+        "lizenz": "Public domain",
+        "lizenz_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Valkyrie-robot-3.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Valkyrie-robot-1.jpg/960px-Valkyrie-robot-1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Valkyrie-robot-1.jpg",
+        "titel": "Valkyrie bei den Vorrunden der DARPA Robotics Challenge in Miami (2013)",
+        "autor": "NASA/JPL-Caltech",
+        "lizenz": "Public domain",
+        "lizenz_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Valkyrie-robot-1.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/DSCN8687_Bayes_Centre%2C_Edinburgh_University.jpg/960px-DSCN8687_Bayes_Centre%2C_Edinburgh_University.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/43/DSCN8687_Bayes_Centre%2C_Edinburgh_University.jpg",
+        "titel": "Valkyrie im Bayes Centre der Universität Edinburgh (2022)",
+        "autor": "AlasdairW",
+        "lizenz": "CC BY-SA 3.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:DSCN8687_Bayes_Centre,_Edinburgh_University.jpg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "yTGSy-79eHc",
+        "titel": "Meet R5: Valkyrie",
+        "kanal": "NASA Johnson",
+        "offiziell": true,
+        "datum": "2015-11-30"
+      },
+      {
+        "youtube": "IE-YBaYjbqY",
+        "titel": "Valkyrie: NASA's Superhero Robot",
+        "kanal": "IEEE Spectrum",
+        "offiziell": false,
+        "datum": "2013-12-10"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "NASA-Podcast „Houston We Have a Podcast“: Valkyrie",
+        "url": "https://www.nasa.gov/podcasts/houston-we-have-a-podcast/valkyrie/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "aldebaran-nao": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Nao_-_Vivatech_2019_%2832924388687%29.jpg/960px-Nao_-_Vivatech_2019_%2832924388687%29.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Nao_-_Vivatech_2019_%2832924388687%29.jpg",
+        "titel": "NAO auf der VivaTech in Paris (2019)",
+        "autor": "Jérémy Barande",
+        "lizenz": "CC BY-SA 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Nao_-_Vivatech_2019_(32924388687).jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Nao_Robot_%28Robocup_2016%29.jpg/960px-Nao_Robot_%28Robocup_2016%29.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/Nao_Robot_%28Robocup_2016%29.jpg",
+        "titel": "NAO beim RoboCup 2016 in Leipzig",
+        "autor": "ubahnverleih",
+        "lizenz": "CC0 1.0",
+        "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Nao_Robot_(Robocup_2016).jpg",
+        "vorgaenger": true
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Innorobo_2015_-_NAO_%28cropped%29.JPG/960px-Innorobo_2015_-_NAO_%28cropped%29.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/23/Innorobo_2015_-_NAO_%28cropped%29.JPG",
+        "titel": "NAO auf der Messe Innorobo in Lyon (2015)",
+        "autor": "This picture belongs to Xavier Caré . Please credit : Xavier Caré / Wikimedia Commons / CC-BY-SA . If you would like spe",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Innorobo_2015_-_NAO_(cropped).JPG",
+        "vorgaenger": true
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "RlAhM2lu1XE",
+        "titel": "Discover NAO⁶ robot",
+        "kanal": "NAO by Maxtronics",
+        "offiziell": true,
+        "datum": "2018-10-30"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "NAO6 – Produktseite (Maxtronics)",
+        "url": "https://maxtronics.com/en/nao6/",
+        "typ": "seite",
+        "geprueft": true
+      },
+      {
+        "typ": "anleitung",
+        "titel": "NAO-Bedienungsanleitung (Maxtronics)",
+        "url": "https://maxtronics.com/en/nao-robot-user-guide/",
+        "format": "web",
+        "sprache": "en",
+        "geprueft": true
+      },
+      {
+        "typ": "anleitung",
+        "titel": "NAO V6 – technische Entwicklerdokumentation (Aldebaran)",
+        "url": "https://doc.aldebaran.com/2-8/family/nao_technical/index_naov6.html",
+        "format": "web",
+        "sprache": "en",
+        "geprueft": true
+      }
+    ]
+  },
+  "hanson-sophia": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Sophia_at_the_AI_for_Good_Global_Summit_2018_%2827254369347%29_%28cropped%29.jpg/960px-Sophia_at_the_AI_for_Good_Global_Summit_2018_%2827254369347%29_%28cropped%29.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Sophia_at_the_AI_for_Good_Global_Summit_2018_%2827254369347%29_%28cropped%29.jpg",
+        "titel": "Sophia beim AI for Good Global Summit in Genf (2018)",
+        "autor": "ITU Pictures from Geneva, Switzerland",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Sophia_at_the_AI_for_Good_Global_Summit_2018_(27254369347)_(cropped).jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Sophia_with_her_creator_David_Hanson_at_Digital_World_2017_conference%2C_Dhaka%2C_Bangladesh_in_December_2017.jpg/960px-Sophia_with_her_creator_David_Hanson_at_Digital_World_2017_conference%2C_Dhaka%2C_Bangladesh_in_December_2017.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Sophia_with_her_creator_David_Hanson_at_Digital_World_2017_conference%2C_Dhaka%2C_Bangladesh_in_December_2017.jpg",
+        "titel": "Sophia mit ihrem Erfinder David Hanson, Konferenz Digital World in Dhaka (2017)",
+        "autor": "SazzadHossain",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Sophia_with_her_creator_David_Hanson_at_Digital_World_2017_conference,_Dhaka,_Bangladesh_in_December_2017.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Web_Summit_2017_-_Centre_Stage_Day_1_SM0_5670_%2824369196118%29.jpg/960px-Web_Summit_2017_-_Centre_Stage_Day_1_SM0_5670_%2824369196118%29.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Web_Summit_2017_-_Centre_Stage_Day_1_SM0_5670_%2824369196118%29.jpg",
+        "titel": "Sophia mit Ben Goertzel auf dem Web Summit in Lissabon (2017)",
+        "autor": "Web Summit",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Web_Summit_2017_-_Centre_Stage_Day_1_SM0_5670_(24369196118).jpg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "BhU9hOo5Cuc",
+        "titel": "Sophia the Robot by Hanson Robotics",
+        "kanal": "Hanson Robotics Limited",
+        "offiziell": true,
+        "datum": "2018-09-05"
+      },
+      {
+        "youtube": "qNoTjrgMUcs",
+        "titel": "UN Deputy Chief Interviews Social Robot Sophia",
+        "kanal": "United Nations",
+        "offiziell": false,
+        "datum": "2017-10-11"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Sophia – Hanson Robotics",
+        "url": "https://www.hansonrobotics.com/sophia/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "iit-icub": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/P058324-119830_%28cropped%29.jpg/960px-P058324-119830_%28cropped%29.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/P058324-119830_%28cropped%29.jpg",
+        "titel": "iCub im iCub-Produktionslabor des IIT, Genua (2022)",
+        "autor": "Piero Cruciatti - European Commission",
+        "lizenz": "CC BY 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:P058324-119830_(cropped).jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/ICub_-_Festival_Economia_2018_1.jpg/960px-ICub_-_Festival_Economia_2018_1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/39/ICub_-_Festival_Economia_2018_1.jpg",
+        "titel": "iCub beim Festival dell’Economia in Trient (2018)",
+        "autor": "Niccolò Caranti",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:ICub_-_Festival_Economia_2018_1.jpg",
+        "vorgaenger": true
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/ICub_Innorobo_Lyon_2014_debout.JPG/960px-ICub_Innorobo_Lyon_2014_debout.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/ICub_Innorobo_Lyon_2014_debout.JPG",
+        "titel": "iCub auf der Messe Innorobo in Lyon (2014)",
+        "autor": "This picture belongs to Xavier Caré . Please credit : Xavier Caré / Wikimedia Commons / CC-BY-SA . If you would like spe",
+        "lizenz": "CC BY-SA 3.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:ICub_Innorobo_Lyon_2014_debout.JPG",
+        "vorgaenger": true
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "r6bFwUPStOA",
+        "titel": "iCub 3 Avatar System - Tele esistenza",
+        "kanal": "Istituto Italiano di Tecnologia",
+        "offiziell": true,
+        "datum": "2022-03-16"
+      },
+      {
+        "youtube": "ZcTwO2dpX8A",
+        "titel": "iCub - Humanoid Platform",
+        "kanal": "iCub HumanoidRobot",
+        "offiziell": true,
+        "datum": "2011-12-06"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "iCub – offizielle Projektseite (IIT)",
+        "url": "https://icub.iit.it/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "schaft-s-one": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/President_Obama_Poses_for_a_Photo_with_SCHAFT_Robot_Designers.jpg/960px-President_Obama_Poses_for_a_Photo_with_SCHAFT_Robot_Designers.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/President_Obama_Poses_for_a_Photo_with_SCHAFT_Robot_Designers.jpg",
+        "titel": "SCHAFT-Roboter (links) mit seinen Entwicklern und US-Präsident Barack Obama im Miraikan, Tokio (2014)",
+        "autor": "U.S. Department of State",
+        "lizenz": "Public domain",
+        "lizenz_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:President_Obama_Poses_for_a_Photo_with_SCHAFT_Robot_Designers.jpg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "diaZFIUBMBQ",
+        "titel": "SCHAFT : DARPA Robotics Challenge 8 Tasks + Special Walking",
+        "kanal": "SCHAFT Inc.",
+        "offiziell": true,
+        "datum": "2013-12-18"
+      },
+      {
+        "youtube": "Z9_hegb_JJE",
+        "titel": "Meet DRC Team Schaft",
+        "kanal": "DARPAtv",
+        "offiziell": false,
+        "datum": "2013-12-21"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "DARPA Robotics Challenge (Programmseite; S-One gewann die Vorrunde 2013)",
+        "url": "https://www.darpa.mil/research/programs/darpa-robotics-challenge",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "boston-dynamics-petman": {
+    "bilder": [],
+    "videos": [
+      {
+        "youtube": "mclbVTIYG8E",
+        "titel": "PETMAN",
+        "kanal": "Boston Dynamics",
+        "offiziell": true,
+        "datum": "2011-10-30"
+      },
+      {
+        "youtube": "tFrjrgBV8K0",
+        "titel": "Petman Tests Camo",
+        "kanal": "Boston Dynamics",
+        "offiziell": true,
+        "datum": "2013-04-05"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Boston Dynamics: Geschichte und frühere Roboter",
+        "url": "https://bostondynamics.com/about/history/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "agility-cassie": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Cassie_the_robot_01.jpg/960px-Cassie_the_robot_01.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Cassie_the_robot_01.jpg",
+        "titel": "Cassie mit Entwickler Mikhail Jones im Forschungswald der Oregon State University (2017)",
+        "autor": "Oregon State University",
+        "lizenz": "CC BY-SA 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Cassie_the_robot_01.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Cassie_the_robot_02.jpg/960px-Cassie_the_robot_02.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Cassie_the_robot_02.jpg",
+        "titel": "Cassie in Nahaufnahme: Hüfte mit den Antrieben, Oregon State University (2017)",
+        "autor": "Oregon State University",
+        "lizenz": "CC BY-SA 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Cassie_the_robot_02.jpg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "CVcfNBYBYqA",
+        "titel": "Meet Cassie",
+        "kanal": "Agility",
+        "offiziell": true,
+        "datum": "2017-02-09"
+      },
+      {
+        "youtube": "DdojWYOK0Nc",
+        "titel": "Cassie Sets World Record for 100M Run",
+        "kanal": "Agility",
+        "offiziell": true,
+        "datum": "2022-09-27"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Agility Robotics: Roboter-Übersicht mit Cassie (archiviert, 2018)",
+        "url": "https://web.archive.org/web/20181229005515/http://www.agilityrobotics.com/robots",
+        "typ": "seite",
+        "geprueft": true
+      },
+      {
+        "titel": "Agility Robotics (Hersteller)",
+        "url": "https://www.agilityrobotics.com/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "kondo-khr": {
+    "bilder": [],
+    "videos": [
+      {
+        "youtube": "Cd3TaG6pynw",
+        "titel": "KHR3HV Promotion",
+        "kanal": "KONDO ROBOT",
+        "offiziell": true,
+        "datum": "2014-08-19"
+      },
+      {
+        "youtube": "Keki5qTETWc",
+        "titel": "KHR 3HV Normal Demo",
+        "kanal": "KONDO ROBOT",
+        "offiziell": true,
+        "datum": "2013-11-05"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "KHR-3HV Ver.3.1 (22-Achsen-Version) – Produktseite",
+        "url": "https://kondo-robot.com/product/03243",
+        "typ": "seite",
+        "geprueft": true
+      },
+      {
+        "titel": "KHR-Serie – Übersicht (Kondo Kagaku)",
+        "url": "https://kondo-robot.com/product-category/robot/khrseries",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "robotis-darwin-op": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/DARwIn-OP.jpg/960px-DARwIn-OP.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/DARwIn-OP.jpg",
+        "titel": "DARwIn-OP (erste Generation) an der University of Minnesota (2015)",
+        "autor": "KaputJonny",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:DARwIn-OP.jpg",
+        "vorgaenger": true
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "HqZa0LVjk2Y",
+        "titel": "[ROBOTIS OP3] 두발로 걷는 로봇(ROBOT) 휴머노이드",
+        "kanal": "ROBOTIS",
+        "offiziell": true,
+        "datum": "2017-07-27"
+      },
+      {
+        "youtube": "6Rle7U84vHM",
+        "titel": "ROBOTIS OP3 Read Write Demo",
+        "kanal": "ROBOTIS",
+        "offiziell": true,
+        "datum": "2018-06-28"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "ROBOTIS OP3 – Produktseite (ROBOTIS America)",
+        "url": "https://robotis.us/products/robotis-op3us",
+        "typ": "seite",
+        "geprueft": true
+      },
+      {
+        "typ": "anleitung",
+        "titel": "ROBOTIS OP3 e-Manual",
+        "url": "https://emanual.robotis.com/docs/en/platform/op3/introduction/",
+        "format": "web",
+        "sprache": "en",
+        "geprueft": true
+      }
+    ]
+  },
+  "boston-dynamics-bigdog": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Big_dog_military_robots.jpg/960px-Big_dog_military_robots.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Big_dog_military_robots.jpg",
+        "titel": "Zwei BigDog-Roboter vor einer MV-22 Osprey (US Marine Corps, 2006)",
+        "autor": "U.S. Marine Corps photo by Lance Cpl. M. L. Meier.",
+        "lizenz": "Public domain",
+        "lizenz_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Big_dog_military_robots.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Legged_squad_support_system_demonstration_held_120910-M-LU710-074.jpg/960px-Legged_squad_support_system_demonstration_held_120910-M-LU710-074.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Legged_squad_support_system_demonstration_held_120910-M-LU710-074.jpg",
+        "titel": "LS3 bei einer Vorführung auf der Joint Base Myer-Henderson Hall, Virginia (2012)",
+        "autor": "Sgt. Mallory Vanderschans",
+        "lizenz": "Public domain",
+        "lizenz_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Legged_squad_support_system_demonstration_held_120910-M-LU710-074.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Big_Dog_robot_-_D60_Symposium_-_Defense_Advanced_Research_Projects_Agency_-_DSC05557.jpg/960px-Big_Dog_robot_-_D60_Symposium_-_Defense_Advanced_Research_Projects_Agency_-_DSC05557.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Big_Dog_robot_-_D60_Symposium_-_Defense_Advanced_Research_Projects_Agency_-_DSC05557.jpg",
+        "titel": "BigDog als Ausstellungsstück beim DARPA-Symposium D60 (2018)",
+        "autor": "Daderot",
+        "lizenz": "CC0 1.0",
+        "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Big_Dog_robot_-_D60_Symposium_-_Defense_Advanced_Research_Projects_Agency_-_DSC05557.jpg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "cNZPRsrwumQ",
+        "titel": "BigDog Overview (Updated March 2010)",
+        "kanal": "Boston Dynamics",
+        "offiziell": true,
+        "datum": "2010-04-22"
+      },
+      {
+        "youtube": "R7ezXBEBE6U",
+        "titel": "LS3 - Legged Squad Support System",
+        "kanal": "Boston Dynamics",
+        "offiziell": true,
+        "datum": "2012-09-10"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Boston Dynamics: Geschichte und frühere Roboter",
+        "url": "https://bostondynamics.com/about/history/",
+        "typ": "seite",
+        "geprueft": true
+      },
+      {
+        "titel": "DARPA: Legged Squad Support System (LS3)",
+        "url": "https://www.darpa.mil/research/programs/legged-squad-support-system",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "mit-mini-cheetah": {
+    "bilder": [],
+    "videos": [
+      {
+        "youtube": "xNeZWP5Mx9s",
+        "titel": "Backflipping MIT Mini Cheetah",
+        "kanal": "Massachusetts Institute of Technology (MIT)",
+        "offiziell": true,
+        "datum": "2019-02-28"
+      },
+      {
+        "youtube": "-BqNl3AtPVw",
+        "titel": "MIT's Mini Cheetah robot runs faster than ever",
+        "kanal": "MIT CSAIL",
+        "offiziell": true,
+        "datum": "2022-03-17"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "MIT News: Mini Cheetah macht als erster Vierbeiner einen Rückwärtssalto (2019)",
+        "url": "https://news.mit.edu/2019/mit-mini-cheetah-first-four-legged-robot-to-backflip-0304",
+        "typ": "seite",
+        "geprueft": true
+      },
+      {
+        "titel": "MIT Biomimetic Robotics Lab",
+        "url": "https://biomimetics.mit.edu/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "unitree-a1": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/220_MNACTEC_%28Terrassa%29%2C_exposici%C3%B3_temporal_Robots%2C_Diablo%2C_RB_Summit_i_Unitree_A1.jpg/960px-220_MNACTEC_%28Terrassa%29%2C_exposici%C3%B3_temporal_Robots%2C_Diablo%2C_RB_Summit_i_Unitree_A1.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/220_MNACTEC_%28Terrassa%29%2C_exposici%C3%B3_temporal_Robots%2C_Diablo%2C_RB_Summit_i_Unitree_A1.jpg",
+        "titel": "Unitree A1 (rechts, mit Polizei-Aufschrift) in der Ausstellung „Robots“ im MNACTEC, Terrassa (2026)",
+        "autor": "Enric",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:220_MNACTEC_(Terrassa),_exposici%C3%B3_temporal_Robots,_Diablo,_RB_Summit_i_Unitree_A1.jpg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "2H3dzZEi-qw",
+        "titel": "Quadruped robot A1 walk with you to the future",
+        "kanal": "Unitree Robotics",
+        "offiziell": true,
+        "datum": "2020-04-28"
+      },
+      {
+        "youtube": "emF9BW0DHoc",
+        "titel": "The Preview of Unitree A1",
+        "kanal": "Unitree Robotics",
+        "offiziell": true,
+        "datum": "2020-01-07"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Unitree A1 – Produktseite",
+        "url": "https://www.unitree.com/a1/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "ghost-robotics-vision-60": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/A_Ghost_Robotics_Vision_60_prototype_walks_with_a_security_forces_Airman_at_a_simulated_austere_base_during_the_Advanced_Battle_Management_System_exercise_on_Nellis_Air_Force_Base%2C_Nevada%2C_Sept._1%2C_2020.jpg/960px-thumbnail.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/A_Ghost_Robotics_Vision_60_prototype_walks_with_a_security_forces_Airman_at_a_simulated_austere_base_during_the_Advanced_Battle_Management_System_exercise_on_Nellis_Air_Force_Base%2C_Nevada%2C_Sept._1%2C_2020.jpg",
+        "titel": "Vision-60-Prototyp mit einem Soldaten der US Air Force, Nellis Air Force Base, Nevada (2020)",
+        "autor": "Airman 1st Class Zachary Rufus",
+        "lizenz": "Public domain",
+        "lizenz_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:A_Ghost_Robotics_Vision_60_prototype_walks_with_a_security_forces_Airman_at_a_simulated_austere_base_during_the_Advanced_Battle_Management_System_exercise_on_Nellis_Air_Force_Base,_Nevada,_Sept._1,_2020.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/A_Vision_60_Q-UGV_ground_robot_does_a_simulated_route_mission_at_Holloman_Air_Force_Base%2C_New_Mexico%2C_April_17%2C_2023.jpg/960px-A_Vision_60_Q-UGV_ground_robot_does_a_simulated_route_mission_at_Holloman_Air_Force_Base%2C_New_Mexico%2C_April_17%2C_2023.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/A_Vision_60_Q-UGV_ground_robot_does_a_simulated_route_mission_at_Holloman_Air_Force_Base%2C_New_Mexico%2C_April_17%2C_2023.jpg",
+        "titel": "Vision 60 bei einer Patrouillen-Übung auf der Holloman Air Force Base, New Mexico (2023)",
+        "autor": "Air Force Airman 1st Class Isaiah Pedrazzini",
+        "lizenz": "Public domain",
+        "lizenz_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:A_Vision_60_Q-UGV_ground_robot_does_a_simulated_route_mission_at_Holloman_Air_Force_Base,_New_Mexico,_April_17,_2023.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Ghost_Robotics_Vision_60_Q-UGV_Demo_%287351259%29.jpeg/960px-Ghost_Robotics_Vision_60_Q-UGV_Demo_%287351259%29.jpeg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Ghost_Robotics_Vision_60_Q-UGV_Demo_%287351259%29.jpeg",
+        "titel": "Vision-60-Roboter auf der Cape Canaveral Space Force Station, Florida (2022)",
+        "autor": "U.S. Space Force photo by Senior Airman samuel becker",
+        "lizenz": "Public domain",
+        "lizenz_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Ghost_Robotics_Vision_60_Q-UGV_Demo_(7351259).jpeg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "BQ5G011RLy0",
+        "titel": "Vision 60 4th Gen Q-UGV: Ultrafast Control Core Balancing On Ice",
+        "kanal": "Ghost Robotics",
+        "offiziell": true,
+        "datum": "2021-01-22"
+      },
+      {
+        "youtube": "hDSXD_cB_Hc",
+        "titel": "Vision 60 Swamp Dog Q-UGV: Tyndall AFB 24x7 Perimeter Autonomous Patrol",
+        "kanal": "Ghost Robotics",
+        "offiziell": true,
+        "datum": "2021-09-12"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Vision 60 – Produktseite (Ghost Robotics)",
+        "url": "https://www.ghostrobotics.io/vision-60",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "xiaomi-cyberdog": {
+    "bilder": [],
+    "videos": [
+      {
+        "youtube": "t1iby0wEE4k",
+        "titel": "Will we be replaced? | CyberDog 2",
+        "kanal": "Xiaomi",
+        "offiziell": true,
+        "datum": "2023-08-26"
+      },
+      {
+        "youtube": "bK-05HVRR3I",
+        "titel": "Xiaomi Reveals CyberDog 2 (Full Presentation)",
+        "kanal": "CNET Highlights",
+        "offiziell": false,
+        "datum": "2023-08-14"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "CyberDog 2 – Produktseite (Xiaomi, chinesisch)",
+        "url": "https://www.mi.com/cyberdog2",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "rethink-baxter": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Rethink_Robotics_%E2%80%94_Brooks_and_Baxter_%288000143255%29.jpg/960px-Rethink_Robotics_%E2%80%94_Brooks_and_Baxter_%288000143255%29.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Rethink_Robotics_%E2%80%94_Brooks_and_Baxter_%288000143255%29.jpg",
+        "titel": "Rodney Brooks mit Baxter bei Rethink Robotics (2012)",
+        "autor": "Steve Jurvetson from Los Altos, USA",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Rethink_Robotics_%E2%80%94_Brooks_and_Baxter_(8000143255).jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Innorobo_2015_-_Rethink_Robotics_-_Baxter.JPG/960px-Innorobo_2015_-_Rethink_Robotics_-_Baxter.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Innorobo_2015_-_Rethink_Robotics_-_Baxter.JPG",
+        "titel": "Baxter (Software Intera 3) auf der Messe Innorobo in Lyon (2015)",
+        "autor": "This picture belongs to Xavier Caré . Please credit : Xavier Caré / Wikimedia Commons / CC-BY-SA . If you would like spe",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Innorobo_2015_-_Rethink_Robotics_-_Baxter.JPG"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "gXOkWuSCkRI",
+        "titel": "How Baxter Robot Works",
+        "kanal": "IEEE Spectrum",
+        "offiziell": false,
+        "datum": "2012-09-17"
+      },
+      {
+        "youtube": "erLhkpkffHg",
+        "titel": "Robot in Manufacturing: Is Friendly 'Baxter' a Breakthrough?",
+        "kanal": "Bloomberg Originals",
+        "offiziell": false,
+        "datum": "2013-06-10"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Baxter – Rethink Robotics (archivierte Herstellerseite, Januar 2016)",
+        "url": "https://web.archive.org/web/20160101134746/http://www.rethinkrobotics.com/baxter",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "rethink-sawyer": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Der_kollaborative_Roboter_Sawyer_von_Rethink_Robotics_beim_Einsatz_in_der_Industrie.jpg/960px-Der_kollaborative_Roboter_Sawyer_von_Rethink_Robotics_beim_Einsatz_in_der_Industrie.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Der_kollaborative_Roboter_Sawyer_von_Rethink_Robotics_beim_Einsatz_in_der_Industrie.jpg",
+        "titel": "Sawyer im Industrieeinsatz (HAHN Group, 2016)",
+        "autor": "HAHN Group",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Der_kollaborative_Roboter_Sawyer_von_Rethink_Robotics_beim_Einsatz_in_der_Industrie.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Schramberg_-_Sawyer_3.jpg/960px-Schramberg_-_Sawyer_3.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Schramberg_-_Sawyer_3.jpg",
+        "titel": "Sawyer-Roboter in einer Fabrik in Schramberg (2017)",
+        "autor": "Jeff Green/Rethink Robotics",
+        "lizenz": "CC BY 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Schramberg_-_Sawyer_3.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Robot_colaborativo_Sawyer.jpg/960px-Robot_colaborativo_Sawyer.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Robot_colaborativo_Sawyer.jpg",
+        "titel": "Sawyer auf einer Messe in Querétaro, Mexiko (2018)",
+        "autor": "Mizael Contreras",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Robot_colaborativo_Sawyer.jpg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "S4mULTknb2I",
+        "titel": "Sawyer - The Smart, Collaborative Robot from Rethink Robotics",
+        "kanal": "Rethink Robotics GmbH",
+        "offiziell": true,
+        "datum": "2015-03-18"
+      },
+      {
+        "youtube": "-kiq2onigm4",
+        "titel": "Sixty Seconds with Sawyer: Let's Rethink Automation",
+        "kanal": "Rethink Robotics GmbH",
+        "offiziell": true,
+        "datum": "2016-08-26"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Sawyer – HAHN Rethink Robotics (archivierte Herstellerseite, 2019)",
+        "url": "https://web.archive.org/web/20191228175049/https://www.rethinkrobotics.com/sawyer",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "kuka-lbr-iiwa": {
+    "bilder": [
+      {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/b/b0/KUKA_LBR_iiwa.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b0/KUKA_LBR_iiwa.jpg",
+        "titel": "LBR iiwa in mehreren Gelenkstellungen (Herstellerfoto KUKA, 2012)",
+        "autor": "KUKA Laboratories GmbH",
+        "lizenz": "CC BY-SA 3.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:KUKA_LBR_iiwa.jpg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "ppSIj_hvKRU",
+        "titel": "KUKA LBR iiwa",
+        "kanal": "KUKA Aktiengesellschaft",
+        "offiziell": true,
+        "datum": "2015-03-26"
+      },
+      {
+        "youtube": "7tOF5OzwSw8",
+        "titel": "LBR iiwa - Collision Detection with High Sensitivity",
+        "kanal": "KUKA Group",
+        "offiziell": true,
+        "datum": "2014-06-05"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "LBR iiwa – Produktseite (KUKA, deutsch)",
+        "url": "https://www.kuka.com/de-de/produkte-leistungen/robotersysteme/industrieroboter/lbr-iiwa",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "abb-yumi": {
+    "bilder": [],
+    "videos": [
+      {
+        "youtube": "2KfXY2SvlmQ",
+        "titel": "The world's first truly collaborative robot - YuMi",
+        "kanal": "ABB Robotics",
+        "offiziell": true,
+        "datum": "2015-04-13"
+      },
+      {
+        "youtube": "UluhIJXIkBA",
+        "titel": "ABB Robotics - YuMi. Technical details.",
+        "kanal": "ABB Robotics",
+        "offiziell": true,
+        "datum": "2015-04-13"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Dual-arm YuMi (IRB 14000) – Produktseite (ABB)",
+        "url": "https://www.abb.com/global/en/areas/robotics/products/robots/collaborative-robots/dual-arm-yumi",
+        "typ": "seite",
+        "geprueft": true
+      },
+      {
+        "titel": "Produktspezifikation IRB 14000 (ABB-Dokumentenbibliothek)",
+        "url": "https://search.abb.com/library/Download.aspx?DocumentID=3HAC052982-001&LanguageCode=en&DocumentPartId=&Action=Launch",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "amazon-kiva": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/BRS2_Amazon_fulfilment_centre_drive_unit_robot.jpg/960px-BRS2_Amazon_fulfilment_centre_drive_unit_robot.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/BRS2_Amazon_fulfilment_centre_drive_unit_robot.jpg",
+        "titel": "Antriebseinheit im Amazon-Logistikzentrum Swindon, England (2025)",
+        "autor": "Auledas",
+        "lizenz": "CC BY 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:BRS2_Amazon_fulfilment_centre_drive_unit_robot.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Amazon_warehouse_robot_2020.JPG/960px-Amazon_warehouse_robot_2020.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Amazon_warehouse_robot_2020.JPG",
+        "titel": "Amazon-Robotics-Antriebseinheit (Nachfolger der Kiva-Roboter) als Ausstellungsstück (2023)",
+        "autor": "Geni",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Amazon_warehouse_robot_2020.JPG"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "AmmEbYkYfHY",
+        "titel": "Meet Amazon's First Fully Autonomous Mobile Robot | Amazon News",
+        "kanal": "Amazon News",
+        "offiziell": true,
+        "datum": "2022-08-01"
+      },
+      {
+        "youtube": "6KRjuuEVEZs",
+        "titel": "A Day in the Life of a Kiva Robot",
+        "kanal": "FORA.tv",
+        "offiziell": false,
+        "datum": "2011-05-11"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Amazon: Rückblick auf 10 Jahre Amazon Robotics",
+        "url": "https://www.aboutamazon.com/news/operations/10-years-of-amazon-robotics-how-robots-help-sort-packages-move-product-and-improve-safety",
+        "typ": "seite",
+        "geprueft": true
+      },
+      {
+        "titel": "Kiva Systems (archivierte Herstellerseite, 2013)",
+        "url": "https://web.archive.org/web/20130114215250/http://www.kivasystems.com/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "boston-dynamics-handle": {
+    "bilder": [],
+    "videos": [
+      {
+        "youtube": "-7xvqQeoA8c",
+        "titel": "Introducing Handle",
+        "kanal": "Boston Dynamics",
+        "offiziell": true,
+        "datum": "2017-02-27"
+      },
+      {
+        "youtube": "5iV_hB08Uns",
+        "titel": "Handle Robot Reimagined for Logistics",
+        "kanal": "Boston Dynamics",
+        "offiziell": true,
+        "datum": "2019-03-28"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Boston Dynamics: Geschichte und frühere Roboter",
+        "url": "https://bostondynamics.com/about/history/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "irobot-packbot": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/German_Army_Teledyne_FLIR_PackBot_525_Parow_2024.jpg/960px-German_Army_Teledyne_FLIR_PackBot_525_Parow_2024.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/German_Army_Teledyne_FLIR_PackBot_525_Parow_2024.jpg",
+        "titel": "PackBot 525 der Bundeswehr beim Tag der offenen Tür der Marinetechnikschule Parow (2024)",
+        "autor": "Boevaya mashina",
+        "lizenz": "CC BY-SA 3.0 de",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/de/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:German_Army_Teledyne_FLIR_PackBot_525_Parow_2024.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Flickr_-_The_U.S._Army_-_iRobot_PackBot.jpg/960px-Flickr_-_The_U.S._Army_-_iRobot_PackBot.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Flickr_-_The_U.S._Army_-_iRobot_PackBot.jpg",
+        "titel": "iRobot PackBot hebt ein Übungsobjekt an, Bagdad, Irak (2009)",
+        "autor": "The U.S. Army",
+        "lizenz": "Public domain",
+        "lizenz_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_iRobot_PackBot.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/PackBot%2C_AHM%2C_2024-04-28.jpg/960px-PackBot%2C_AHM%2C_2024-04-28.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/PackBot%2C_AHM%2C_2024-04-28.jpg",
+        "titel": "PackBot 510 im American Heritage Museum, Hudson, Massachusetts (2024)",
+        "autor": "Joshbaumgartner",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:PackBot,_AHM,_2024-04-28.jpg",
+        "vorgaenger": true
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "1H3cMRoiTt8",
+        "titel": "Teledyne FLIR PACKBOT® 525",
+        "kanal": "Teledyne FLIR",
+        "offiziell": true,
+        "datum": "2022-06-14"
+      },
+      {
+        "youtube": "kV0GwG269xQ",
+        "titel": "PackBot® 510 | Unmanned Ground Systems",
+        "kanal": "Teledyne FLIR",
+        "offiziell": true,
+        "datum": "2021-12-13"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "PackBot 525 – Produktseite (Teledyne FLIR)",
+        "url": "https://defense.flir.com/defense-products/packbot-525/",
+        "typ": "seite",
+        "geprueft": false
+      }
+    ]
+  },
+  "irobot-roomba": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Roomba_Combo_2_Essential.jpg/960px-Roomba_Combo_2_Essential.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Roomba_Combo_2_Essential.jpg",
+        "titel": "Roomba Combo 2 Essential auf der Ladestation (2025)",
+        "autor": "Piperpet",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Roomba_Combo_2_Essential.jpg",
+        "vorgaenger": true
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/IRobot_Roomba_i7%2B.jpg/960px-IRobot_Roomba_i7%2B.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/IRobot_Roomba_i7%2B.jpg",
+        "titel": "Roomba i7+ mit Absaugstation (Aufnahme 2022)",
+        "autor": "Auledas",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:IRobot_Roomba_i7%2B.jpg",
+        "vorgaenger": true
+      },
+      {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Roomba_original.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Roomba_original.jpg",
+        "titel": "Roomba der ersten Generation (2002), Aufnahme 2006",
+        "autor": "Larry D. Moore",
+        "lizenz": "CC BY 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Roomba_original.jpg",
+        "vorgaenger": true
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "OHk16zFDQ5w",
+        "titel": "Let's meet the Roomba® Max 875 Combo Robot + AutoWash™ Dock.",
+        "kanal": "iRobot",
+        "offiziell": true,
+        "datum": "2026-11-17"
+      },
+      {
+        "youtube": "LOj8LD4EzB8",
+        "titel": "Roomba® Max 875 - 877 Combo Robot + AutoWash™ Dock Product Overview",
+        "kanal": "iRobot",
+        "offiziell": true,
+        "datum": "2026-11-09"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "iRobot – Hersteller-Website",
+        "url": "https://www.irobot.com/",
+        "typ": "seite",
+        "geprueft": false
+      }
+    ]
+  },
+  "willow-garage-pr2": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/PR2_robot_reads_the_Mythical_Man-Month.jpg/960px-PR2_robot_reads_the_Mythical_Man-Month.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/da/PR2_robot_reads_the_Mythical_Man-Month.jpg",
+        "titel": "PR2 bei Willow Garage in Menlo Park, Kalifornien (2011)",
+        "autor": "Troy Straszheim",
+        "lizenz": "CC BY-SA 3.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:PR2_robot_reads_the_Mythical_Man-Month.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/PR2_at_Maker_Faire.jpg/960px-PR2_at_Maker_Faire.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/57/PR2_at_Maker_Faire.jpg",
+        "titel": "PR2 von Willow Garage auf der Maker Faire (2011)",
+        "autor": "Timothy Vollmer",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:PR2_at_Maker_Faire.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/PR2_robot_with_advanced_grasping_hands.JPG/960px-PR2_robot_with_advanced_grasping_hands.JPG",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/22/PR2_robot_with_advanced_grasping_hands.JPG",
+        "titel": "PR2 mit weiterentwickelten Greifhänden (2013)",
+        "autor": "Oleg Alexandrov",
+        "lizenz": "CC BY-SA 3.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:PR2_robot_with_advanced_grasping_hands.JPG"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "UyLq4lfBsI0",
+        "titel": "PR2 Beta Program",
+        "kanal": "WillowGaragevideo",
+        "offiziell": true,
+        "datum": "2010-03-01"
+      },
+      {
+        "youtube": "c3Cq0sy4TBs",
+        "titel": "PR2 Robot Fetches Beer from the Refrigerator",
+        "kanal": "WillowGaragevideo",
+        "offiziell": true,
+        "datum": "2010-07-06"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "PR2 – Willow Garage (archivierte Herstellerseite, 2013)",
+        "url": "https://web.archive.org/web/20130106220714/http://www.willowgarage.com/pages/pr2/overview",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "starship-delivery": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Starship_Technologies_delivery_robot.jpg/960px-Starship_Technologies_delivery_robot.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/Starship_Technologies_delivery_robot.jpg",
+        "titel": "Starship-Lieferroboter in Kakumäe, Tallinn (2017)",
+        "autor": "Ohpuu",
+        "lizenz": "CC0 1.0",
+        "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Starship_Technologies_delivery_robot.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Starship_food_delivery_robot_in_Otaniemi_in_April_2025.jpg/960px-Starship_food_delivery_robot_in_Otaniemi_in_April_2025.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Starship_food_delivery_robot_in_Otaniemi_in_April_2025.jpg",
+        "titel": "Starship-Lieferroboter in Otaniemi, Espoo, Finnland (2025)",
+        "autor": "JIP",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Starship_food_delivery_robot_in_Otaniemi_in_April_2025.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Starship_robots_Haukipudas_Oulu_20261025.jpg/960px-Starship_robots_Haukipudas_Oulu_20261025.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Starship_robots_Haukipudas_Oulu_20261025.jpg",
+        "titel": "Starship-Roboter vor einem Supermarkt in Haukipudas, Oulu (2026)",
+        "autor": "Estormiz",
+        "lizenz": "CC0 1.0",
+        "lizenz_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Starship_robots_Haukipudas_Oulu_20261025.jpg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "Z417CncwQsg",
+        "titel": "A Day in the Life of a Starship Robot",
+        "kanal": "Starship Technologies ",
+        "offiziell": true,
+        "datum": "2022-04-21"
+      },
+      {
+        "youtube": "P_zRwq9c8LY",
+        "titel": "Starship Campus Delivery Service with Robots",
+        "kanal": "Starship Technologies ",
+        "offiziell": true,
+        "datum": "2018-04-30"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Starship Technologies (Hersteller)",
+        "url": "https://www.starship.xyz/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "lego-mindstorms": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Lego_Mindstorms_EV3_Robot.jpg/960px-Lego_Mindstorms_EV3_Robot.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Lego_Mindstorms_EV3_Robot.jpg",
+        "titel": "Roboter aus LEGO Mindstorms EV3 (Vorgänger-Generation von 2013), Aufnahme 2020",
+        "autor": "Javier Leiva",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Lego_Mindstorms_EV3_Robot.jpg",
+        "vorgaenger": true
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Lego_Mindstorms_Nxt-FLL.jpg/960px-Lego_Mindstorms_Nxt-FLL.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Lego_Mindstorms_Nxt-FLL.jpg",
+        "titel": "Roboter aus LEGO Mindstorms NXT bei einem FIRST-LEGO-League-Treffen in Aarhus (2006)",
+        "autor": "Eirik Refsdal from Trondheim, NORWAY",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Lego_Mindstorms_Nxt-FLL.jpg",
+        "vorgaenger": true
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "ntBkg2x3EJ0",
+        "titel": "What is LEGO MINDSTORMS? Robot Inventor Explained! 51515 | Coding & Building LEGO Robots",
+        "kanal": "LEGO",
+        "offiziell": true,
+        "datum": "2021-02-03"
+      },
+      {
+        "youtube": "5Fa4m1XzlCA",
+        "titel": "LEGO MINDSTORMS Robot Inventor 5in1 | Designer Video | FIVE new LEGO Robots 2020",
+        "kanal": "LEGO",
+        "offiziell": true,
+        "datum": "2020-10-17"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Robot Inventor 51515 – Produktseite (LEGO)",
+        "url": "https://www.lego.com/en-us/product/robot-inventor-51515",
+        "typ": "seite",
+        "geprueft": true
+      },
+      {
+        "typ": "anleitung",
+        "titel": "Bauanleitungen Robot Inventor 51515 (LEGO)",
+        "url": "https://www.lego.com/en-us/service/building-instructions/51515",
+        "format": "web",
+        "sprache": "en",
+        "geprueft": true
+      }
+    ]
+  },
+  "anki-cozmo": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Anki_Cozmo.png/960px-Anki_Cozmo.png",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Anki_Cozmo.png",
+        "titel": "Cozmo von Anki, freigestellt (Aufnahme 2022)",
+        "autor": "DecafPotato",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Anki_Cozmo.png"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "W4o7xQKXUwM",
+        "titel": "Anki Cozmo | Robot Feeding Time!",
+        "kanal": "Digital Dream Labs",
+        "offiziell": true,
+        "datum": "2017-10-05"
+      },
+      {
+        "youtube": "DHY5kpGTsDE",
+        "titel": "Meet Cozmo, the AI robot with emotions",
+        "kanal": "CNET",
+        "offiziell": false,
+        "datum": "2016-07-11"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Cozmo – Herstellerseite (Anki)",
+        "url": "https://anki.bot/pages/cozmo",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "jibo": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/BenedictChenWithJibo.jpg/960px-BenedictChenWithJibo.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/BenedictChenWithJibo.jpg",
+        "titel": "Jibo mit Softwareentwickler Benedict Chen, der das Emotionssystem mitentwarf",
+        "autor": "Benettimedia",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:BenedictChenWithJibo.jpg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "FB53BIrTFdw",
+        "titel": "Meet Jibo, a Social Robot for the Home",
+        "kanal": "IEEE Spectrum",
+        "offiziell": false,
+        "datum": "2014-07-16"
+      },
+      {
+        "youtube": "XS0Alc7cZ2Q",
+        "titel": "Raising a Robot: A One-Month Review of Jibo",
+        "kanal": "The Wall Street Journal",
+        "offiziell": false,
+        "datum": "2017-12-01"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Jibo – archivierte Herstellerseite (Januar 2018)",
+        "url": "https://web.archive.org/web/20180105094416/https://www.jibo.com/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "omron-forpheus": {
+    "bilder": [],
+    "videos": [
+      {
+        "youtube": "dF-Z_Ebv40E",
+        "titel": "OMRON at CES 2018: The human experience with Forpheus",
+        "kanal": "Omron Automation Americas",
+        "offiziell": true,
+        "datum": "2018-01-15"
+      },
+      {
+        "youtube": "Kp83h4hFlw4",
+        "titel": "Omron at Hannover Messe 2017 - Forpheus, the intelligent table tennis robot",
+        "kanal": "Omron Industrial Automation EMEA",
+        "offiziell": true,
+        "datum": "2017-05-11"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "FORPHEUS – Technologieseite (Omron)",
+        "url": "https://www.omron.com/global/en/technology/information/forpheus/",
+        "typ": "seite",
+        "geprueft": false
+      },
+      {
+        "titel": "FORPHEUS – Omron-Innovationsseite (archiviert, Januar 2018)",
+        "url": "https://web.archive.org/web/20180113062825/https://www.omron.com/innovation/forpheus.html",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "suidobashi-kuratas": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/%E3%82%AF%E3%83%A9%E3%82%BF%E3%82%B9%E3%83%BBMaker_Faire_Tokyo_2012_%284%29.jpg/960px-%E3%82%AF%E3%83%A9%E3%82%BF%E3%82%B9%E3%83%BBMaker_Faire_Tokyo_2012_%284%29.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/%E3%82%AF%E3%83%A9%E3%82%BF%E3%82%B9%E3%83%BBMaker_Faire_Tokyo_2012_%284%29.jpg",
+        "titel": "KURATAS auf der Maker Faire Tokyo im Miraikan, Tokio (2012)",
+        "autor": "Kazuyoshi Kato",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:%E3%82%AF%E3%83%A9%E3%82%BF%E3%82%B9%E3%83%BBMaker_Faire_Tokyo_2012_(4).jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/KURATAS_-_his_head.jpg/960px-KURATAS_-_his_head.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/KURATAS_-_his_head.jpg",
+        "titel": "Kopf und Cockpit von KURATAS, Maker Faire Tokyo im Miraikan (2012)",
+        "autor": "OiMax",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:KURATAS_-_his_head.jpg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "29MD29ekoKI",
+        "titel": "KURATAS - Suidobashi heavy industry",
+        "kanal": "水道橋重工",
+        "offiziell": true,
+        "datum": "2012-07-28"
+      },
+      {
+        "youtube": "n5StQLCtRTM",
+        "titel": "Kuratas robot unveiled in Japan",
+        "kanal": "AFP News Agency",
+        "offiziell": false,
+        "datum": "2012-07-31"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Suidobashi Heavy Industry – KURATAS (archivierte Herstellerseite, Januar 2014)",
+        "url": "https://web.archive.org/web/20140102205836/http://suidobashijuko.jp/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "megabots-eagle-prime": {
+    "bilder": [],
+    "videos": [
+      {
+        "youtube": "ePINYZK4p5Y",
+        "titel": "AMERICA'S GIANT FIGHTING ROBOT",
+        "kanal": "GoGun",
+        "offiziell": true,
+        "datum": "2017-08-02"
+      },
+      {
+        "youtube": "Z-ouLX8Q9UM",
+        "titel": "THE GIANT ROBOT DUEL",
+        "kanal": "GoGun",
+        "offiziell": true,
+        "datum": "2017-10-17"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "MegaBots Inc. (archivierte Herstellerseite, Januar 2019)",
+        "url": "https://web.archive.org/web/20190102164503/https://www.megabots.com/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "battlebots-tombstone": {
+    "bilder": [],
+    "videos": [
+      {
+        "youtube": "x0nsGkld_a8",
+        "titel": "Tombstone at BattleBots Pro League - Test Drive",
+        "kanal": "Ray Billings",
+        "offiziell": true,
+        "datum": "2026-04-16"
+      },
+      {
+        "youtube": "Pw1xaQcLE5M",
+        "titel": "Tombstone’s Most BRUTAL Fights | BATTLEBOTS",
+        "kanal": "BattleBots",
+        "offiziell": false,
+        "datum": "2022-11-26"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Tombstone – Roboterprofil (BattleBots)",
+        "url": "https://battlebots.com/robot/tombstone-2019/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "paro": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Dr_Takanori_Shibata_and_PARO_2.jpg/960px-Dr_Takanori_Shibata_and_PARO_2.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Dr_Takanori_Shibata_and_PARO_2.jpg",
+        "titel": "Erfinder Takanori Shibata mit PARO (2018)",
+        "autor": "Geraldshields11",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Dr_Takanori_Shibata_and_PARO_2.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Robots%C3%A4len_Paro_TEKS0057912.jpg/960px-Robots%C3%A4len_Paro_TEKS0057912.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Robots%C3%A4len_Paro_TEKS0057912.jpg",
+        "titel": "PARO in der Sammlung des Tekniska museet, Stockholm (2018)",
+        "autor": "Tekniska museet/Peter Häll",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Robots%C3%A4len_Paro_TEKS0057912.jpg"
+      },
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Paro_robot.jpg/960px-Paro_robot.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/60/Paro_robot.jpg",
+        "titel": "PARO auf der Wired NextFest in Chicago (2005)",
+        "autor": "Aaron Biggs, Flickr user ehjayb",
+        "lizenz": "CC BY-SA 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Paro_robot.jpg",
+        "vorgaenger": true
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "keOYh7Zwo7A",
+        "titel": "Meet Paro, furry friend to dementia patients",
+        "kanal": "Toronto Star",
+        "offiziell": false,
+        "datum": "2015-10-02"
+      },
+      {
+        "youtube": "njDLO1jyrHs",
+        "titel": "Robotic seal helps treat people with Alzheimer's and dementia",
+        "kanal": "KSNT News",
+        "offiziell": false,
+        "datum": "2016-04-11"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "PARO Therapeutic Robot (offizielle Seite)",
+        "url": "http://www.parorobots.com/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "cyberdyne-hal": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Hybrid_Assistive_Limb%2C_CYBERDYNE.jpg/960px-Hybrid_Assistive_Limb%2C_CYBERDYNE.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Hybrid_Assistive_Limb%2C_CYBERDYNE.jpg",
+        "titel": "HAL-Exoskelett (Beinteil) im Cyberdyne Studio, Tsukuba (2010)",
+        "autor": "Yuichiro C. Katsumoto from Shonan, Japan",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Hybrid_Assistive_Limb,_CYBERDYNE.jpg",
+        "vorgaenger": true
+      },
+      {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Hybrid_Assistive_Limb.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Hybrid_Assistive_Limb.jpg",
+        "titel": "Früher HAL-Prototyp beim World Technology Summit (2005)",
+        "autor": "Steve Jurvetson",
+        "lizenz": "CC BY 2.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by/2.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Hybrid_Assistive_Limb.jpg",
+        "vorgaenger": true
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "C6YHhLlgqHM",
+        "titel": "HAL Motion Principle, How it works.",
+        "kanal": "CYBERDYNE USA Inc.",
+        "offiziell": true,
+        "datum": "2020-09-10"
+      },
+      {
+        "youtube": "E32-9eDJpPE",
+        "titel": "Cyberdyne Hybrid Assistive Limb Overview | Brooks Rehabilitation",
+        "kanal": "Brooks Rehabilitation",
+        "offiziell": false,
+        "datum": "2021-07-09"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Medical HAL Lower Limb Type – Produktseite (Cyberdyne, englisch)",
+        "url": "https://www.cyberdyne.jp/en/products/hal-lowerlimb-medical",
+        "typ": "seite",
+        "geprueft": true
+      },
+      {
+        "titel": "医療用HAL下肢タイプ – Produktseite (Cyberdyne, japanisch)",
+        "url": "https://www.cyberdyne.jp/products/hal-lowerlimb-medical",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "ekso-bionics-ekso": {
+    "bilder": [
+      {
+        "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/EksoNR.jpg/960px-EksoNR.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/EksoNR.jpg",
+        "titel": "Patient beim Gehen im EksoNR mit Therapeut (2023)",
+        "autor": "AriceEB",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:EksoNR.jpg"
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "ZmETRhEHfeI",
+        "titel": "EksoNR Exoskelett -  Neueste Generation (GERMAN)",
+        "kanal": "Ekso Bionics",
+        "offiziell": true,
+        "datum": "2019-10-08"
+      },
+      {
+        "youtube": "YcJLtvki7hk",
+        "titel": "EksoNR //  What's New",
+        "kanal": "Ekso Bionics",
+        "offiziell": true,
+        "datum": "2019-08-19"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "EksoNR – Produktseite (Ekso Bionics)",
+        "url": "https://eksobionics.com/eksonr/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "hocoma-lokomat": {
+    "bilder": [
+      {
+        "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Rehabilita%C4%8Dn%C3%BD_pr%C3%ADstroj_Lokomat_19_Slovakia.jpg",
+        "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Rehabilita%C4%8Dn%C3%BD_pr%C3%ADstroj_Lokomat_19_Slovakia.jpg",
+        "titel": "Lokomat beim Gehtraining eines Kindes in der Slowakei (2008)",
+        "autor": "Ing.Mgr.Jozef Kotulič",
+        "lizenz": "CC BY-SA 4.0",
+        "lizenz_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "quelle": "https://commons.wikimedia.org/wiki/File:Rehabilita%C4%8Dn%C3%BD_pr%C3%ADstroj_Lokomat_19_Slovakia.jpg",
+        "vorgaenger": true
+      }
+    ],
+    "videos": [
+      {
+        "youtube": "wao9z6X8Nfg",
+        "titel": "Lokomat Product Pitch",
+        "kanal": "Hocoma",
+        "offiziell": true,
+        "datum": "2023-06-20"
+      },
+      {
+        "youtube": "FRDM_GUyGmo",
+        "titel": "Innovation Empowering Robotic Rehabilitation - Lokomat®Pro Sensation",
+        "kanal": "Hocoma",
+        "offiziell": true,
+        "datum": "2021-05-20"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Lokomat – Produktseite (Hocoma, deutsch)",
+        "url": "https://www.hocoma.com/de/losungen/lokomat/",
+        "typ": "seite",
+        "geprueft": true
+      },
+      {
+        "titel": "Lokomat – Produktseite (Hocoma, englisch)",
+        "url": "https://www.hocoma.com/solutions/lokomat/",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
+  },
+  "diligent-moxi": {
+    "bilder": [],
+    "videos": [
+      {
+        "youtube": "TAS0LpNR-Gw",
+        "titel": "Meet Moxi the Robot from Diligent Robotics",
+        "kanal": "Diligent Robotics",
+        "offiziell": true,
+        "datum": "2024-11-04"
+      },
+      {
+        "youtube": "I0qoQvKWaTo",
+        "titel": "Meet Moxi 2.0: The hospital robot helping nurses with everyday tasks",
+        "kanal": "LOCAL 12",
+        "offiziell": false,
+        "datum": "2026-11-28"
+      }
+    ],
+    "katalog": [
+      {
+        "titel": "Moxi – Produktseite (Diligent Robotics)",
+        "url": "https://www.diligentrobots.com/moxi",
+        "typ": "seite",
+        "geprueft": true
+      }
+    ]
   }
 };
-window.ROBOT_MEDIA_STAND = "2026-12-28";
+window.ROBOT_MEDIA_STAND = "2026-12-29";

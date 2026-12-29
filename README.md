@@ -29,5 +29,7 @@ Punkte = (Technik × 30 % + KI × 30 % + Reife × 20 % + Verfügbarkeit × 20 %)
 | `data/infos.js` | Wikipedia-Zusammenfassungen je Roboter (CC BY-SA) | `news-sammeln.bat` (7 Tage zwischengespeichert; `python tools/sammler.py --frisch` = neu holen) |
 | `data/medien.js` | Fotos (Wikimedia Commons, freie Lizenz), YouTube-Videos, Datenblätter, Bedienungsanleitungen (`typ: "anleitung"`) | `python tools/medien.py` (~5 Min.) |
 | `data/wettkaempfe.js` | Roboter-Sport: Wettkämpfe & Kämpfe mit Quellen | von Hand / per Recherche |
+| `data/technik.js` | Technik im Detail je Roboter (Aktoren, Akku, Rechner, Sensoren …) mit Quellen | per Recherche |
+| `data/versionen.js` | Geschichte: alle Versionen je Roboter seit 2000 mit Quellen | per Recherche |
 
 Neuer Roboter = neuer Eintrag in `window.ROBOTS` in `data/robots.js`. Die Rangliste sortiert sich selbst.

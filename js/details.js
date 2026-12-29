@@ -31,7 +31,7 @@
   U.techBlock = r => {
     const t = U.tech(r.id);
     if (!window.ROBOT_TECH) return "";
-    if (!t) return `<h3 style="margin:24px 0 8px">🔧 Technik im Detail</h3><p class="sub">Für diesen Roboter wurden noch keine Detaildaten gefunden.</p>`;
+    if (!t) return `<h3 style="margin:24px 0 8px">🔧 Technik im Detail</h3><p class="sub">Die Detaildaten für diesen Roboter werden noch gesammelt.</p>`;
     const known = FIELDS.filter(([k]) => has(t[k]));
     const missing = FIELDS.filter(([k]) => !has(t[k]));
     const srcs = (t.quellen || []).filter(q => q && U.safeUrl(q.url));

@@ -991,6 +991,9 @@ def main():
 
     medien = {}
     for rid in ids:
+        if rid not in AUSWAHL and rid in alt:   # von Hand ergänzte Roboter unverändert behalten
+            medien[rid] = alt[rid]
+            continue
         a = AUSWAHL.get(rid, {})
         log("•", rid)
         bilder = []
@@ -1004,6 +1007,8 @@ def main():
                 bilder.append({"thumb": info["thumb"], "url": info["url"], "titel": titel,
                                "autor": info["autor"], "lizenz": info["lizenz"],
                                "lizenz_url": info["lizenz_url"], "quelle": info["quelle"]})
+        # von Hand ergänzte Fotos (z.B. Flickr) behalten
+        bilder += [b for b in alt.get(rid, {}).get("bilder", []) if b.get("manuell")]
         videos = []
         for vid in a.get("videos", [])[:MAX_VIDEOS]:
             v = video_info(vid, a.get("kanaele", []))

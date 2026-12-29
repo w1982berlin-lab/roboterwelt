@@ -32,6 +32,7 @@ NEWS_JS = ROOT / "data" / "news.js"
 INFOS_JS = ROOT / "data" / "infos.js"
 
 MAX_ITEMS = 600          # so viele Meldungen behalten
+MIN_GENERAL = 100        # davon mindestens so viele allgemeine Meldungen (ohne Roboter-Zuordnung)
 MAX_AGE_DAYS = 365       # ältere Meldungen fliegen raus
 MAX_PER_ROBOT = 8        # neueste Treffer pro Roboter aus der Roboter-Suche
 INFO_CACHE_DAYS = 7      # Wikipedia-Infos so lange wiederverwenden
@@ -241,6 +242,136 @@ ROBOT_RULES = {
         q='"Sony aibo" robot dog', q_de='Sony aibo Roboterhund',
         strict=[(r"\baibo\b", None)],
         wiki=[("de", "Aibo"), ("en", "AIBO")], kw=["aibo", "AIBO"]),
+    # ---- Geschichte: Roboter seit 2000 ----
+    "honda-asimo": dict(
+        q='Honda ASIMO robot', strict=[('\\bASIMO\\b', 'Honda|robot|Roboter')],
+        wiki=[('de', 'ASIMO'), ('en', 'ASIMO')], kw=['ASIMO']),
+    "sony-qrio": dict(
+        q='Sony QRIO robot', strict=[('\\bQRIO\\b', 'Sony|robot|Roboter')],
+        wiki=[('de', 'QRIO'), ('en', 'QRIO')], kw=['QRIO']),
+    "aist-hrp": dict(
+        q='AIST "HRP-5P" OR "HRP-4C" robot', strict=[('\\bHRP-\\d', None)],
+        wiki=[('en', 'Humanoid Robotics Project'), ('en', 'HRP-4C')], kw=['HRP', 'Humanoid Robotics Project']),
+    "kaist-hubo": dict(
+        q='KAIST HUBO robot', strict=[('\\bHUBO\\b', 'KAIST|robot|Roboter|DARPA')],
+        wiki=[('de', 'HUBO'), ('en', 'HUBO')], kw=['HUBO']),
+    "toyota-partner-robot": dict(
+        q='"Toyota Partner Robot"', strict=[('Toyota.*Partner Robot|Partner Robot.*Toyota', None)],
+        wiki=[('en', 'Toyota Partner Robot'), ('en', 'Toyota Partner Robots')], kw=['Partner Robot']),
+    "toyota-t-hr3": dict(
+        q='Toyota "T-HR3"', strict=[('T-HR3', None)],
+        wiki=[('en', 'T-HR3')], kw=['T-HR3']),
+    "nasa-robonaut-2": dict(
+        q='NASA Robonaut', strict=[('\\bRobonaut', None)],
+        wiki=[('de', 'Robonaut'), ('en', 'Robonaut')], kw=['Robonaut']),
+    "nasa-valkyrie": dict(
+        q='NASA Valkyrie humanoid robot', strict=[('\\bValkyrie\\b', 'NASA|humanoid')],
+        wiki=[('en', 'Valkyrie (robot)')], kw=['Valkyrie']),
+    "aldebaran-nao": dict(
+        q='Aldebaran NAO robot', strict=[('\\bNAO\\b', 'robot|Roboter|Aldebaran|RoboCup'), ('\\bAldebaran\\b', 'robot|Roboter')],
+        wiki=[('de', 'Nao (Roboter)'), ('en', 'Nao (robot)')], kw=['Nao']),
+    "hanson-sophia": dict(
+        q='"Hanson Robotics" Sophia', strict=[('\\bSophia\\b', 'robot|Roboter|Hanson'), ('Hanson Robotics', None)],
+        wiki=[('de', 'Sophia (Roboter)'), ('en', 'Sophia (robot)')], kw=['Sophia']),
+    "iit-icub": dict(
+        q='iCub robot IIT', strict=[('\\biCub\\b|\\bironCub\\b', None)],
+        wiki=[('de', 'ICub'), ('en', 'ICub')], kw=['iCub']),
+    "schaft-s-one": dict(
+        q='SCHAFT robot DARPA Google', strict=[('\\bSCHAFT\\b', 'robot|Roboter|Google|SoftBank|DARPA')],
+        wiki=[('en', 'Schaft (company)'), ('en', 'SCHAFT Inc.')], kw=['Schaft']),
+    "boston-dynamics-petman": dict(
+        q='"Boston Dynamics" PETMAN', strict=[('\\bPETMAN\\b', None)],
+        wiki=[('en', 'PETMAN')], kw=['PETMAN']),
+    "agility-cassie": dict(
+        q='"Agility Robotics" Cassie robot', strict=[('\\bCassie\\b', 'robot|Roboter|Agility|biped')],
+        wiki=[('en', 'Cassie (robot)')], kw=['Cassie']),
+    "kondo-khr": dict(
+        q='Kondo "KHR-3HV"', strict=[('\\bKHR-\\d|Kondo Kagaku', None)],
+        wiki=[], kw=['Kondo', 'KHR']),
+    "robotis-darwin-op": dict(
+        q='ROBOTIS "OP3" OR "DARwIn-OP" robot', strict=[('DARwIn-OP|Robotis OP\\d', None)],
+        wiki=[('en', 'DARwIn-OP')], kw=['DARwIn-OP']),
+    "boston-dynamics-bigdog": dict(
+        q='"Boston Dynamics" BigDog', strict=[('\\bBig ?Dog\\b', 'Boston Dynamics|robot|Roboter')],
+        wiki=[('de', 'BigDog'), ('en', 'BigDog')], kw=['BigDog']),
+    "mit-mini-cheetah": dict(
+        q='MIT "Mini Cheetah" robot', strict=[('Mini[- ]Cheetah', None), ('\\bCheetah\\b', 'MIT.*robot|robot.*MIT')],
+        wiki=[('en', 'Cheetah (robot)'), ('en', 'MIT Cheetah')], kw=['Cheetah']),
+    "unitree-a1": dict(
+        q='Unitree A1 robot dog', strict=[('Unitree.*\\bA1\\b', None)],
+        wiki=[], kw=['Unitree A1']),
+    "ghost-robotics-vision-60": dict(
+        q='"Ghost Robotics" Vision 60', strict=[('Ghost Robotics|Vision 60', None)],
+        wiki=[('en', 'Ghost Robotics')], kw=['Ghost Robotics']),
+    "xiaomi-cyberdog": dict(
+        q='Xiaomi CyberDog', strict=[('\\bCyber ?Dog\\b', None)],
+        wiki=[], kw=['CyberDog']),
+    "rethink-baxter": dict(
+        q='"Rethink Robotics" Baxter', strict=[('\\bBaxter\\b', 'Rethink|cobot|robot|Roboter')],
+        wiki=[('en', 'Baxter (robot)'), ('en', 'Rethink Robotics'), ('de', 'Rethink Robotics')], kw=['Baxter', 'Rethink']),
+    "rethink-sawyer": dict(
+        q='"Rethink Robotics" Sawyer', strict=[('\\bSawyer\\b', 'Rethink|cobot|Roboter'), ('Rethink Robotics', None)],
+        wiki=[('de', 'Rethink Robotics'), ('en', 'Rethink Robotics')], kw=['Rethink']),
+    "kuka-lbr-iiwa": dict(
+        q='KUKA "LBR iiwa"', strict=[('\\biiwa\\b', None)],
+        wiki=[('de', 'KUKA'), ('en', 'KUKA')], kw=['KUKA']),
+    "abb-yumi": dict(
+        q='ABB YuMi robot', strict=[('\\bYuMi\\b', 'ABB|robot|Roboter|cobot')],
+        wiki=[('de', 'YuMi'), ('en', 'ABB YuMi')], kw=['YuMi']),
+    "amazon-kiva": dict(
+        q='Amazon Proteus warehouse robot', strict=[('\\bProteus\\b', 'Amazon'), ('Kiva Systems', None), ('Amazon Robotics', None)],
+        wiki=[('en', 'Amazon Robotics'), ('de', 'Amazon Robotics')], kw=['Amazon Robotics']),
+    "boston-dynamics-handle": dict(
+        q='"Boston Dynamics" Handle robot', strict=[(r"Boston Dynamics.{0,3} Handle\b(?! with)|\bHandle robot\b", None)],
+        wiki=[('en', 'Handle (robot)')], kw=['Handle']),
+    "irobot-packbot": dict(
+        q='PackBot robot', strict=[('\\bPackBot', None)],
+        wiki=[('de', 'PackBot'), ('en', 'PackBot')], kw=['PackBot']),
+    "irobot-roomba": dict(
+        q='iRobot Roomba', strict=[('\\bRoomba\\b|\\biRobot\\b', None)],
+        wiki=[('de', 'Roomba'), ('en', 'Roomba')], kw=['Roomba']),
+    "willow-garage-pr2": dict(
+        q='"Willow Garage" PR2 robot', strict=[('Willow Garage|\\bPR2\\b.*robot|robot.*\\bPR2\\b', None)],
+        wiki=[('en', 'Willow Garage'), ('de', 'Willow Garage')], kw=['Willow Garage']),
+    "starship-delivery": dict(
+        q='"Starship Technologies" delivery robot', strict=[('Starship Technologies', None), ('\\bStarship\\b', 'delivery robot|Lieferroboter|sidewalk')],
+        wiki=[('de', 'Starship Technologies'), ('en', 'Starship Technologies')], kw=['Starship Technologies']),
+    "lego-mindstorms": dict(
+        q='LEGO Mindstorms', strict=[('\\bMindstorms\\b', None)],
+        wiki=[('de', 'Lego Mindstorms'), ('en', 'Lego Mindstorms')], kw=['Mindstorms']),
+    "anki-cozmo": dict(
+        q='Anki Cozmo robot', strict=[('\\bCozmo\\b', 'Anki|robot|Roboter|Digital Dream Labs')],
+        wiki=[('en', 'Cozmo'), ('en', 'Anki (American company)')], kw=['Cozmo', 'Anki']),
+    "jibo": dict(
+        q='Jibo social robot', strict=[('\\bJibo\\b', None)],
+        wiki=[('en', 'Jibo')], kw=['Jibo']),
+    "omron-forpheus": dict(
+        q='Omron FORPHEUS table tennis robot', strict=[('\\bFORPHEUS\\b', None)],
+        wiki=[('en', 'FORPHEUS'), ('de', 'Omron'), ('en', 'Omron')], kw=['Forpheus', 'Omron']),
+    "suidobashi-kuratas": dict(
+        q='Suidobashi Kuratas robot', strict=[('\\bKuratas\\b|Suidobashi Heavy', None)],
+        wiki=[('en', 'Kuratas')], kw=['Kuratas']),
+    "megabots-eagle-prime": dict(
+        q='MegaBots "Eagle Prime"', strict=[('\\bMegaBots\\b', 'robot|Roboter|Eagle|Kuratas'), ('Eagle Prime', None)],
+        wiki=[('en', 'MegaBots')], kw=['MegaBots']),
+    "battlebots-tombstone": dict(
+        q='BattleBots Tombstone robot', strict=[('\\bTombstone\\b', 'BattleBots|combat robot')],
+        wiki=[('en', 'BattleBots')], kw=['BattleBots']),
+    "paro": dict(
+        q='PARO therapeutic robot seal', strict=[('\\bPARO\\b', 'seal|Robbe|robot|therap')],
+        wiki=[('en', 'Paro (robot)'), ('de', 'Paro (Roboter)')], kw=['Paro']),
+    "cyberdyne-hal": dict(
+        q='Cyberdyne HAL exoskeleton', strict=[('\\bCyberdyne\\b', 'HAL|exo|Exo|robot|Robot'), ('\\bHAL\\b', 'exoskelet')],
+        wiki=[('en', 'Hybrid Assistive Limb'), ('en', 'Cyberdyne Inc.')], kw=['Hybrid Assistive Limb', 'Cyberdyne']),
+    "ekso-bionics-ekso": dict(
+        q='"Ekso Bionics"', strict=[('\\bEkso(NR| Bionics)?\\b', None)],
+        wiki=[('en', 'Ekso Bionics')], kw=['Ekso']),
+    "hocoma-lokomat": dict(
+        q='Hocoma Lokomat', strict=[('\\bLokomat\\b|\\bHocoma\\b', None)],
+        wiki=[('de', 'Lokomat'), ('en', 'Hocoma'), ('de', 'Hocoma')], kw=['Lokomat', 'Hocoma']),
+    "diligent-moxi": dict(
+        q='"Diligent Robotics" Moxi', strict=[('Diligent Robotics', None), ('\\bMoxi\\b', 'hospital|robot|nurse')],
+        wiki=[('en', 'Diligent Robotics')], kw=['Diligent']),
 }
 
 
@@ -758,8 +889,9 @@ def main():
         merged.append(it)
     # Obergrenze: Meldungen mit Roboter-Zuordnung zuerst behalten, Rest mit den neuesten allgemeinen auffüllen
     merged.sort(key=lambda x: x.get("datum", ""), reverse=True)
-    with_robot = [x for x in merged if x.get("robotId")][:MAX_ITEMS]
-    others = [x for x in merged if not x.get("robotId")][:MAX_ITEMS - len(with_robot)]
+    others = [x for x in merged if not x.get("robotId")]
+    with_robot = [x for x in merged if x.get("robotId")][:MAX_ITEMS - min(MIN_GENERAL, len(others))]
+    others = others[:MAX_ITEMS - len(with_robot)]
     merged = sorted(with_robot + others, key=lambda x: x.get("datum", ""), reverse=True)
 
     stamp = datetime.now().strftime("%Y-%m-%d %H:%M")
